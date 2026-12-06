@@ -144,8 +144,8 @@ class LearningPipelineTests(unittest.TestCase):
 
         score = DialogRetriever._score(
             _tokens("apel pisang mangga jeruk"),
-            ["apel", "pisang", "mangga"] + ["pengisi"] * 7,
-            {"apel": 1.0, "pisang": 1.0, "mangga": 1.0},
+            ["apel", "pisang"] + ["pengisi"] * 8,
+            {"apel": 1.0, "pisang": 1.0},
             1,
             10,
         )
