@@ -103,6 +103,45 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertEqual(results[0]["title"], "Menghadapi tugas yang menumpuk")
         self.assertIn("tugas_mendadak", results[0]["matched_issues"])
 
+    def test_menghubungkan_perselisihan_dengan_dialog_pertengkaran(self):
+        search = self.make_search([
+            {"id": 1, "title": "Pulang setelah bertengkar", "theme": "Saudara",
+             "turns": [{"speaker": "A", "text": "Masih marah soal tadi pagi?"},
+                       {"speaker": "B", "text": "Gue kesal karena lo pergi tanpa bilang."}]},
+        ])
+        results = search.search("Bagaimana supaya kakak dan adik tidak terus berselisih?")
+        self.assertTrue(results)
+        self.assertIn("perselisihan_kakak_adik", results[0]["matched_issues"])
+
+    def test_menghubungkan_kerja_sama_dengan_salah_paham_rekan(self):
+        search = self.make_search([
+            {"id": 1, "title": "Menyelesaikan salah paham", "theme": "Pekerjaan",
+             "turns": [{"speaker": "A", "text": "Gue dengar lo kesal karena tugas dialihkan."},
+                       {"speaker": "B", "text": "Seandainya dijelaskan dari awal, gue nggak akan salah paham."}]},
+        ])
+        results = search.search("Aku kesulitan bekerja sama dengan kolega di kantor")
+        self.assertTrue(results)
+        self.assertIn("kerja_sama_kolega", results[0]["matched_issues"])
+
+    def test_mencocokkan_materi_dengan_dialog_tidak_paham_pelajaran(self):
+        search = self.make_search([
+            {"id": 1, "title": "Tidak paham pelajaran", "theme": "Sekolah",
+             "turns": [{"speaker": "A", "text": "Bagian tentang gaya gesek masih membingungkan."}]},
+        ])
+        results = search.search("Bagaimana membantu anak memahami materi yang diajarkan wali kelas?")
+        self.assertTrue(results)
+        self.assertIn("kesulitan_memahami_pelajaran", results[0]["matched_issues"])
+
+    def test_mencocokkan_potongan_dengan_pembelian_banyak(self):
+        search = self.make_search([
+            {"id": 1, "title": "Meminta potongan harga karena membeli banyak", "theme": "Perdagangan",
+             "turns": [{"speaker": "A", "text": "Saya ambil lima belas kilogram pisang."},
+                       {"speaker": "B", "text": "Kalau sebanyak itu saya bisa kurangi lima ribu."}]},
+        ])
+        results = search.search("Apakah pedagang bisa memberi potongan jika membeli banyak?")
+        self.assertTrue(results)
+        self.assertIn("diskon_pembelian_banyak", results[0]["matched_issues"])
+
     def test_pertanyaan_tanpa_tema_dikenal_tidak_mengarang_hasil(self):
         search = self.make_search([{
             "id": 1, "title": "Percakapan keluarga", "theme": "Keluarga",
