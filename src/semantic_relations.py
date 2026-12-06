@@ -49,12 +49,15 @@ class SemanticRelations:
             word_df = self.document_frequency[word]
             for context, count in contexts.items():
                 context_df = self.document_frequency[context]
-                pmi = math.log(
-                    (count * max(1, self.document_count))
-                    / (word_df * context_df)
+                # IDF halus tetap memberi bobot pada konteks yang muncul
+                # di semua dokumen kecil, tanpa menganggapnya sangat khas.
+                idf = math.log(
+                    (self.document_count + 1)
+                    / (context_df + 0.5)
                 )
-                if pmi > 0:
-                    vector[context] = pmi
+                weight = count * idf
+                if weight > 0:
+                    vector[context] = weight
             if vector:
                 self.vectors[word] = vector
 
