@@ -13,7 +13,7 @@ from itertools import combinations
 
 from src.theme_search import _STOPWORDS
 
-_WORDS = re.compile(r"[\\w]+", re.UNICODE)
+_WORDS = re.compile(r"[\w]+", re.UNICODE)
 _EXTRA_STOPWORDS = {
     "gue", "gua", "lo", "lu", "nih", "sih", "dong", "kok", "deh",
     "aku", "saya", "kamu", "anda", "kami", "kita", "mereka", "dia",
