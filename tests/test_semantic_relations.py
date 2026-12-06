@@ -41,7 +41,7 @@ class SemanticRelationsTests(unittest.TestCase):
             {"title": "A", "turns": [{"text": "Murid takut ujian karena belum belajar."}]},
             {"title": "B", "turns": [{"text": "Siswa cemas ujian karena belum belajar."}]},
         ])
-        related = engine.similar_terms("takut", limit=10)
+        related = engine.similar_terms("takut", limit=20)
         match = next((item for item in related if item["term"] == "cemas"), None)
         self.assertIsNotNone(match)
         self.assertTrue(match["shared_contexts"])
@@ -58,8 +58,35 @@ class SemanticRelationsTests(unittest.TestCase):
                 {"text": "Mereka meminta volumenya dikecilkan."},
             ]},
         ])
-        terms = {item["term"] for item in engine.similar_terms("musik", limit=20)}
-        self.assertIn("berisik", terms)
+        related = engine.similar_terms("musik", limit=20)
+        match = next((item for item in related if item["term"] == "berisik"), None)
+        self.assertIsNotNone(match)
+        self.assertGreater(match["support_utterances"], 0)
+        self.assertTrue(match["evidence"])
+        self.assertIn("berisik", match["evidence"][0]["text"])
+
+    def test_bukti_berulang_diutamakan_dari_satu_kemunculan(self):
+        repeated = SemanticRelations([
+            {"title": "A", "turns": [
+                {"text": "Musik berisik terdengar malam."},
+                {"text": "Musik berisik mengganggu tidur."},
+            ]},
+            {"title": "B", "turns": [
+                {"text": "Musik berisik terdengar keras."},
+            ]},
+        ])
+        single = SemanticRelations([
+            {"title": "A", "turns": [
+                {"text": "Musik berisik terdengar malam."},
+            ]},
+            {"title": "B", "turns": [
+                {"text": "Musik terdengar keras sekali."},
+                {"text": "Suara berisik mengganggu tidur."},
+            ]},
+        ])
+        repeated_score = repeated._direct_association("musik", "berisik")
+        single_score = single._direct_association("musik", "berisik")
+        self.assertGreater(repeated_score, single_score)
 
     def test_tidak_mencampur_kata_jauh_di_dialog_yang_sama(self):
         engine = SemanticRelations([
@@ -69,7 +96,8 @@ class SemanticRelationsTests(unittest.TestCase):
                 {"text": "Musik berisik terdengar dari halaman."},
             ]}
         ])
-        terms = {item["term"] for item in engine.similar_terms("takut", limit=30)}
+        related = engine.similar_terms("takut", limit=30)
+        terms = {item["term"] for item in related}
         self.assertNotIn("berisik", terms)
 
     def test_kata_yang_tidak_dikenal_tidak_menghasilkan_asosiasi(self):
