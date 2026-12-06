@@ -108,3 +108,13 @@ Skrip `scripts/evaluasi_asosiasi_korpus.py` memeriksa apakah beberapa pasangan
 kata yang secara manual dianggap berkaitan muncul sebagai tetangga konteks
 dalam hasil pembelajaran korpus. Pemeriksaan ini bersifat eksploratif: hubungan
 asosiasi tidak otomatis berarti sinonim, dan hasilnya belum mengubah pencarian.
+
+
+### Perbaikan pembelajaran asosiasi kata
+
+Versi awal membentuk konteks dari seluruh dialog dan memakai stemming ringan.
+Evaluasi korpus menunjukkan kandidat yang bising dan bentuk kata yang rusak.
+Versi berikutnya mempertahankan bentuk kata asli dan membentuk konteks dari
+ujaran, pasangan ujaran berurutan, serta judul dialog. Ini mempersempit konteks
+agar kata-kata yang hanya kebetulan muncul jauh di dalam dialog tidak terlalu
+mendominasi. Hasil tetap merupakan asosiasi kontekstual, bukan bukti sinonim.
