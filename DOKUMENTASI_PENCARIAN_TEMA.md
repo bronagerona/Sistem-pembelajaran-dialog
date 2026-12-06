@@ -9,8 +9,13 @@ dan tidak membutuhkan model atau layanan eksternal.
 1. Kenali tema dari istilah, kelompok konsep, dan bukti masalah yang spesifik.
 2. Kenali masalah/tujuan yang sedang dibicarakan melalui kelompok ungkapan terkait.
 3. Cari percakapan yang memiliki tema sesuai.
-4. Utamakan kecocokan masalah, lalu kecocokan istilah berbobot frekuensi dokumen dan konsep.
-5. Kembalikan transkrip percakapan utuh sebagai konteks, bukan jawaban siap pakai.
+4. Klasifikasikan bukti hasil:
+   - **langsung** jika pertanyaan dan dialog cocok pada kelompok masalah yang sama;
+   - **berkaitan** jika tidak ada kelompok masalah spesifik, tetapi konsep dan istilah isi cukup kuat cocok;
+   - **ditolak** jika hanya berbagi tema atau kata umum tanpa bukti isi yang memadai.
+5. Untuk pertanyaan yang sudah mengandung masalah spesifik, hasil tanpa bukti masalah yang sama tidak diloloskan sebagai hasil berkaitan.
+6. Hitung kecocokan istilah dengan bentuk kata dasar agar kata berimbuhan dan akarnya tidak dihitung dua kali.
+7. Kembalikan transkrip percakapan utuh sebagai konteks, bukan jawaban siap pakai.
 
 Delapan tema awal: Keluarga, Saudara, Tetangga, Pekerjaan, Sekolah, Kampus,
 Perdagangan, dan Umum.
@@ -24,6 +29,8 @@ Perdagangan, dan Umum.
   pencarian tidak mengembalikan hasil ketika korpus belum memiliki contoh yang sesuai.
 - Pengenalan tema bukan bukti bahwa isi dialog relevan. Hasil top-3 perlu diperiksa
   manusia; skrip diagnostik tidak mengklaim metrik relevansi otomatis.
+- Klasifikasi langsung/berkaitan masih berbasis kelompok isu, konsep, dan ambang
+  kecocokan istilah yang eksplisit; ini belum merupakan pemahaman semantik umum.
 - Normalisasi imbuhan masih ringan dan belum memahami seluruh parafrasa atau konteks
   bahasa Indonesia.
 
