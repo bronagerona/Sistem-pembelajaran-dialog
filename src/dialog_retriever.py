@@ -141,7 +141,7 @@ class DialogRetriever:
         # Minimal tiga istilah isi dan cakupan kueri yang cukup.
         # Ini menahan dokumen umum yang hanya cocok pada sebagian kecil kueri.
         coverage = len(matched) / len(query_terms)
-        if len(matched) < min(3, len(query_terms)) or coverage <= 0.80:
+        if len(matched) < min(3, len(query_terms)) or coverage < 0.55:
             return 0.0
 
         total_docs = max(1, total_docs)
