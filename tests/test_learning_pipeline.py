@@ -132,8 +132,8 @@ class LearningPipelineTests(unittest.TestCase):
             "id": 1,
             "title": "Tanaman dan musim hujan",
             "turns": [
-                {"speaker": "A", "text": "Petani merawat tanaman saat musim hujan."},
-                {"speaker": "B", "text": "Tanaman itu tumbuh subur."},
+                {"speaker": "A", "text": "Tanaman tumbuh saat musim hujan."},
+                {"speaker": "B", "text": "Petani memeriksa sawah setelah hujan."},
             ],
         }])
         results = retriever.search_conversations(
