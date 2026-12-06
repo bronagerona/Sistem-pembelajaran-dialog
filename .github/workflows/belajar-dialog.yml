@@ -29,7 +29,23 @@ jobs:
             --conversation-input data/dialog_suami_istri_alami_joni_batch10.txt \
             --conversation-input data/dialog_suami_istri_alami_joni_batch11.txt \
             --conversation-input data/dialog_istri_tetangga_ngerumpi_alami_joni_batch12.txt \
-            --conversation-input data/dialog_istri_tetangga_ngerumpi_alami_joni_batch13.txt
+            --conversation-input data/dialog_istri_tetangga_ngerumpi_alami_joni_batch13.txt \
+            --conversation-input data/dialog_istri_tetangga_ngerumpi_alami_joni_batch14.txt \
+            --conversation-input data/dialog_random_alami_joni_batch15.txt \
+            --conversation-input data/dialog_antar_saudara_alami_joni_batch16.txt \
+            --conversation-input data/dialog_antar_saudara_alami_joni_batch17.txt \
+            --conversation-input data/dialog_antar_saudara_alami_joni_batch18.txt \
+            --conversation-input data/dialog_antar_saudara_alami_joni_batch19.txt \
+            --conversation-input data/dialog_lingkungan_kerja_alami_joni_batch20.txt \
+            --conversation-input data/dialog_lingkungan_kerja_alami_joni_batch21.txt \
+            --conversation-input data/dialog_murid_sekolah_alami_joni_batch22.txt \
+            --conversation-input data/dialog_murid_sekolah_alami_joni_batch23.txt \
+            --conversation-input data/dialog_mahasiswa_kampus_alami_joni_batch24.txt \
+            --conversation-input data/dialog_mahasiswa_kampus_alami_joni_batch25.txt \
+            --conversation-input data/dialog_mahasiswa_kampus_alami_joni_batch26.txt \
+            --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch27.txt \
+            --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch28.txt \
+            --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch29.txt
       - name: Pastikan jumlah data minimal 5.000
         run: |
           python - <<'PY'
