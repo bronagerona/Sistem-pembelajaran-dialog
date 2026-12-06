@@ -2,7 +2,7 @@ name: Tes Sistem Pembelajaran Dialog Joni
 
 on:
   push:
-    branches: [main, migrasi-sistem-pembelajaran]
+    branches: [main, migrasi-sistem-pembelajaran, eksperimen/pencarian-tema]
     paths-ignore:
       - 'data/**'
   pull_request:
