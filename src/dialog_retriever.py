@@ -7,6 +7,8 @@ import re
 from pathlib import Path
 from collections import Counter
 
+from src.neural_mini import NeuralMini
+
 _TOKEN_RE = re.compile(r"[\w]+", re.UNICODE)
 _STOPWORDS = {
     "aku", "saya", "kamu", "kau", "anda", "dia", "kami", "kita", "mereka",
@@ -81,11 +83,13 @@ class DialogRetriever:
 
     def __init__(self, memory_path="data/pengetahuan_dialog.json"):
         data = json.loads(Path(memory_path).read_text(encoding="utf-8"))
-        if data.get("format") != "joni-dialog-memory" or data.get("version") != 1:
-            raise ValueError("Format memori dialog Joni tidak dikenal.")
-        self.idf = data["idf"]
-        self.examples = data["examples"]
-        self.conversations = data.get("conversations", [])
+        if data.get("format") != "joni-neural-memory" or data.get("version") != 1:
+            raise ValueError("Format memori Neural Mini Joni tidak dikenal.")
+        knowledge = data.get("knowledge", {})
+        self.idf = knowledge["idf"]
+        self.examples = knowledge["examples"]
+        self.neural_mini = NeuralMini(data.get("model"))
+        self.conversations = knowledge.get("conversations", [])
         self._example_docs = [
             (item, _tokens(item.get("instruction", "")))
             for item in self.examples
@@ -202,6 +206,36 @@ class DialogRetriever:
         scored.sort(key=lambda row: row["score"], reverse=True)
         return scored[:max(1, int(limit))]
 
+    def search_semantic(self, query: str, corpus: str = "examples", limit: int = 3) -> list[dict]:
+        """Cari berdasarkan embedding Neural Mini tanpa mengubah peringkat BM25."""
+        if not self.neural_mini.embeddings:
+            return []
+        if corpus == "examples":
+            documents = [
+                {"instruction": item["instruction"], "response": item["response"]}
+                for item in self.examples
+            ]
+            texts = [item["instruction"] for item in documents]
+        elif corpus == "conversations":
+            documents = [
+                {"id": item.get("id"), "title": item.get("title"), "turns": item.get("turns", [])}
+                for item in self.conversations
+            ]
+            texts = [
+                " ".join([item.get("title", "")] + [turn.get("text", "") for turn in item.get("turns", [])])
+                for item in documents
+            ]
+        else:
+            raise ValueError("corpus harus bernilai 'examples' atau 'conversations'.")
+
+        scored = []
+        for item, document_text in zip(documents, texts):
+            score = self.neural_mini.similarity(query, document_text)
+            if score > 0:
+                scored.append({"score": round(score, 6), **item})
+        scored.sort(key=lambda row: row["score"], reverse=True)
+        return scored[:max(1, int(limit))]
+
     def context_for(self, query: str, minimum_score: float = 0.12) -> dict:
         """Siapkan contoh dan transkrip relevan untuk membantu generator bahasa."""
         examples = [
@@ -212,4 +246,17 @@ class DialogRetriever:
             item for item in self.search_conversations(query, limit=1)
             if item["score"] >= minimum_score
         ]
-        return {"examples": examples, "conversations": conversations}
+        semantic_examples = [
+            item for item in self.search_semantic(query, "examples", limit=2)
+            if item["score"] >= minimum_score
+        ]
+        semantic_conversations = [
+            item for item in self.search_semantic(query, "conversations", limit=1)
+            if item["score"] >= minimum_score
+        ]
+        return {
+            "examples": examples,
+            "conversations": conversations,
+            "semantic_examples": semantic_examples,
+            "semantic_conversations": semantic_conversations,
+        }
