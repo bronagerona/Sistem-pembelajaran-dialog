@@ -81,7 +81,7 @@ class LearningPipelineTests(unittest.TestCase):
             },
         ])
         results = retriever.search_conversations(
-            "pasar penjual pembeli harga barang", limit=2
+            "pasar pembeli harga", limit=2
         )
         self.assertTrue(results)
         self.assertEqual(results[0]["theme"], "Perdagangan")
@@ -100,7 +100,7 @@ class LearningPipelineTests(unittest.TestCase):
             ],
         }])
         results = retriever.search_conversations(
-            "pasar penjual pembeli harga barang", limit=3
+            "pasar pembeli harga", limit=3
         )
         self.assertEqual(results, [])
 
