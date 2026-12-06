@@ -138,8 +138,9 @@ class DialogRetriever:
         frequencies = Counter(doc_tokens)
         matched = query_terms.intersection(frequencies)
         # Hindari konteks yang hanya kebetulan berbagi satu kata.
-        # Untuk pertanyaan multi-kata, minimal dua istilah isi harus cocok.
-        if len(matched) < min(2, len(query_terms)):
+        # Untuk pertanyaan panjang, dua kata yang kebetulan sama belum cukup.
+        # Maksimal tiga istilah isi diwajibkan agar konteks yang dipilih lebih relevan.
+        if len(matched) < min(3, len(query_terms)):
             return 0.0
 
         total_docs = max(1, total_docs)
