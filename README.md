@@ -26,7 +26,7 @@ python -m unittest discover -s tests -v
 ```
 
 ## Belajar ulang
-Pembelajaran **tidak berjalan otomatis**. Workflow GitHub Actions `Belajar Dialog Joni` hanya dapat dijalankan manual dari tab Actions. Workflow menjaga ambang minimal 5.000 entri dialog sebelum hasil baru disimpan.
+Pembelajaran **tidak berjalan otomatis**. Workflow GitHub Actions `Belajar Dialog Joni` dijalankan secara manual dari tab Actions. Workflow dapat dijalankan kapan pun korpus valid tersedia; **tidak ada syarat minimal 5.000 entri dialog**. Setiap proses membangun ulang file memori dari seluruh sumber korpus yang terhubung.
 
 ## Prinsip pengembangan
 Lihat [ATURAN_PENGEMBANGAN.md](ATURAN_PENGEMBANGAN.md).
