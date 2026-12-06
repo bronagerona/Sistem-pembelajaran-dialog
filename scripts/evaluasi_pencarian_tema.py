@@ -13,7 +13,7 @@ from src.dialog_retriever import DialogRetriever
 
 QUERIES = [
     ("Keluarga", "mengurus anak orang tua dan urusan rumah tangga"),
-    ("Saudara", "hubungan kakak adik sering berbeda pendapat"),
+    ("Saudara", "hubungan abang kakak adik"),
     ("Tetangga", "kerja bakti antar warga rukun lingkungan"),
     ("Pekerjaan", "rekan kantor atasan bawahan rapat karier"),
     ("Sekolah", "murid guru kelas pelajaran ujian belajar"),
