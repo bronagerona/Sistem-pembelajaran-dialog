@@ -23,7 +23,8 @@ jobs:
           python scripts/belajar_dialog.py \
             --input data/dialog_alami_joni_500.txt \
             --conversation-input data/dialog_keluarga_alami_joni_batch6.txt \
-            --conversation-input data/dialog_liburan_keluarga_alami_joni_batch7.txt
+            --conversation-input data/dialog_liburan_keluarga_alami_joni_batch7.txt \
+            --conversation-input data/dialog_tetangga_gotong_royong_alami_joni_batch8.txt
       - name: Pastikan jumlah data minimal 5.000
         run: |
           python - <<'PY'
