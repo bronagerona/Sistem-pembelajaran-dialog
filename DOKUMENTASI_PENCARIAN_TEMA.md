@@ -88,3 +88,18 @@ Uji ini lebih ketat daripada uji parafrasa sebelumnya, tetapi cakupannya masih
 delapan kueri dan dialog acuannya tetap ditetapkan secara manual. Hasilnya harus
 dibaca sebagai pemeriksaan generalisasi awal, bukan bukti pemahaman semantik umum.
 Workflow CI menjalankan uji ini setelah evaluasi tema, relevansi, dan parafrasa.
+
+
+## Eksperimen asosiasi kata dari percakapan
+
+Modul `src/semantic_relations.py` membangun hubungan antarkata berdasarkan
+kata-kata yang muncul dalam konteks percakapan yang sama. Bobot positive PMI
+digunakan agar kata yang sangat umum tidak otomatis dianggap paling berkaitan.
+Skrip `scripts/diagnosa_relasi_semantik.py` menampilkan asosiasi yang dipelajari
+dari memori dialog Joni.
+
+Eksperimen ini **belum terhubung ke mesin pencari tema**. Tujuannya menguji apakah
+korpus yang ada cukup menyediakan bukti hubungan kata sebelum asosiasi dipakai
+untuk memperluas kueri. Kata yang tidak pernah muncul dalam korpus tidak akan
+mendapat asosiasi. Kemiripan konteks juga bukan jaminan sinonim atau kesamaan
+makna; hasilnya perlu diperiksa dan diuji pada kueri tertahan.
