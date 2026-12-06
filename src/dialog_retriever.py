@@ -18,7 +18,7 @@ _STOPWORDS = {
     "lagi", "mau", "ingin", "bisa", "dapat", "harus", "perlu", "lebih",
     "sangat", "cukup", "paling", "saja", "juga", "pun", "nih", "kok",
     "saat", "ketika", "waktu", "sejak", "setelah", "sebelum", "kalau", "jika",
-    "meski", "walau", "tetapi", "tapi", "namun", "serta", "antar",
+    "meski", "walau", "tetapi", "tapi", "namun", "serta", "antar", "terlalu",
 }
 _PREFIXES = (
     ("meny", "s"), ("peny", "s"), ("meng", ""), ("peng", ""),
@@ -141,7 +141,12 @@ class DialogRetriever:
         # Minimal tiga istilah isi dan cakupan kueri yang cukup.
         # Ini menahan dokumen umum yang hanya cocok pada sebagian kecil kueri.
         coverage = len(matched) / len(query_terms)
-        if len(matched) < min(3, len(query_terms)) or coverage <= 0.80:
+        if len(matched) < min(3, len(query_terms)) or coverage < 0.70:
+            return 0.0
+        # Istilah isi yang cukup spesifik tetapi tidak dikenal indeks adalah
+        # sinyal kuat bahwa korpus belum punya topik tersebut. Jangan tutupi
+        # ketidakcocokan itu dengan kata umum seperti "tanaman" atau "musim".
+        if any(len(term) >= 6 and term not in idf for term in query_terms):
             return 0.0
 
         total_docs = max(1, total_docs)
