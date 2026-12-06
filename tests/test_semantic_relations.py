@@ -20,7 +20,7 @@ class SemanticRelationsTests(unittest.TestCase):
         terms = {item["term"] for item in related}
         self.assertIn("cekcok", terms)
 
-    def test_kata_asli_tidak_diubah_menjadi_fragmen_stemming(self):
+    def test_kata_asli_dipertahankan(self):
         engine = SemanticRelations([
             {"title": "Penelitian mahasiswa", "turns": [
                 {"text": "Mahasiswa meneliti penelitian akhir."}
@@ -29,12 +29,12 @@ class SemanticRelationsTests(unittest.TestCase):
                 {"text": "Penelitian mahasiswa membahas topik kampus."}
             ]},
         ])
-        self.assertIn("penelitian", engine.vectors)
+        self.assertIn("penelitian", engine.word_frequency)
         self.assertIn("berisik", SemanticRelations([
             {"title": "Suara berisik", "turns": [
                 {"text": "Musik berisik terdengar sampai malam."}
             ]}
-        ]).vectors)
+        ]).word_frequency)
 
     def test_asosiasi_memiliki_bukti_konteks_bersama(self):
         engine = SemanticRelations([
@@ -61,7 +61,18 @@ class SemanticRelationsTests(unittest.TestCase):
         terms = {item["term"] for item in engine.similar_terms("musik", limit=20)}
         self.assertIn("berisik", terms)
 
-    def test_tidak_mengarang_hubungan_untuk_kata_yang_tidak_dikenal(self):
+    def test_tidak_mencampur_kata_jauh_di_dialog_yang_sama(self):
+        engine = SemanticRelations([
+            {"title": "A", "turns": [
+                {"text": "Aku takut jatuh."},
+                {"text": "Pegang tangan ini."},
+                {"text": "Musik berisik terdengar dari halaman."},
+            ]}
+        ])
+        terms = {item["term"] for item in engine.similar_terms("takut", limit=30)}
+        self.assertNotIn("berisik", terms)
+
+    def test_kata_yang_tidak_dikenal_tidak_menghasilkan_asosiasi(self):
         engine = SemanticRelations([
             {"title": "Percakapan", "turns": [{"text": "Kakak dan adik berbicara."}]}
         ])
