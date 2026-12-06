@@ -14,8 +14,6 @@ import re
 from collections import Counter
 from pathlib import Path
 
-from src.neural_mini import train_neural_mini
-
 TOKEN_RE = re.compile(r"[\w]+", re.UNICODE)
 PAIR_RE = re.compile(
     r"^Instruction:\s*(.*?)\s*\nResponse:\s*(.*)$", re.DOTALL
@@ -125,15 +123,15 @@ def build_index(
         })
 
     full_conversations = conversations or []
-    neural_training_texts = [
-        f"{item['instruction']} {item['response']}" for item in unique
-    ]
-    neural_training_texts.extend(
-        " ".join([item.get("title", "")] + [turn["text"] for turn in item["turns"]])
-        for item in full_conversations
-    )
-    neural_mini = train_neural_mini(neural_training_texts)
-    knowledge = {
+    return {
+        "format": "joni-dialog-memory",
+        "version": 1,
+        "method": "bm25-retrieval-plus-multi-turn-storage",
+        "description": (
+            "Pasangan lama diindeks untuk pencarian BM25. Percakapan multi-giliran "
+            "disimpan utuh dengan urutan pembicara dan digunakan sebagai konteks, "
+            "bukan bank jawaban atau template respons."
+        ),
         "stats": {
             "source_pairs": len(pairs),
             "unique_dialogs": len(unique),
@@ -146,17 +144,6 @@ def build_index(
         "idf": idf,
         "examples": examples,
         "conversations": full_conversations,
-    }
-    return {
-        "format": "joni-neural-memory",
-        "version": 1,
-        "description": (
-            "Satu memori Neural Mini berisi model embedding dan seluruh pengetahuan "
-            "dialog Joni. Indeks BM25 tetap menjadi metode pencarian leksikal "
-            "di atas pengetahuan yang sama."
-        ),
-        "model": neural_mini,
-        "knowledge": knowledge,
     }
 
 
@@ -187,7 +174,7 @@ def main() -> int:
         encoding="utf-8",
     )
     temporary.replace(target)
-    stats = memory["knowledge"]["stats"]
+    stats = memory["stats"]
     print(
         "Belajar dialog selesai: "
         f"{stats['source_pairs']} pasangan dibaca, "
