@@ -29,20 +29,12 @@ class ThemeSearchTests(unittest.TestCase):
 
     def test_mencari_dialog_dari_tema_dan_konsep(self):
         search = self.make_search([
-            {
-                "id": 1, "title": "Dua saudara berbeda pendapat", "theme": "Saudara",
-                "turns": [
-                    {"speaker": "A", "text": "Adik dan kakak sering cekcok."},
-                    {"speaker": "B", "text": "Mereka perlu saling memahami dan berdamai."},
-                ],
-            },
-            {
-                "id": 2, "title": "Belanja sayuran", "theme": "Perdagangan",
-                "turns": [
-                    {"speaker": "A", "text": "Pembeli menanyakan harga sayuran di pasar."},
-                    {"speaker": "B", "text": "Pedagang memberi harga yang murah."},
-                ],
-            },
+            {"id": 1, "title": "Dua saudara berbeda pendapat", "theme": "Saudara",
+             "turns": [{"speaker": "A", "text": "Adik dan kakak sering cekcok."},
+                       {"speaker": "B", "text": "Mereka perlu saling memahami dan berdamai."}]},
+            {"id": 2, "title": "Belanja sayuran", "theme": "Perdagangan",
+             "turns": [{"speaker": "A", "text": "Pembeli menanyakan harga sayuran di pasar."},
+                       {"speaker": "B", "text": "Pedagang memberi harga yang murah."}]},
         ])
         results = search.search("Kenapa adikku sering bertengkar?", limit=2)
         self.assertTrue(results)
@@ -52,12 +44,31 @@ class ThemeSearchTests(unittest.TestCase):
     def test_tidak_memakai_metadata_tema_sebagai_pengganti_isi(self):
         search = self.make_search([{
             "id": 1, "title": "Tanaman cabai", "theme": "Saudara",
-            "turns": [
-                {"speaker": "A", "text": "Tanaman cabai tumbuh subur."},
-                {"speaker": "B", "text": "Besok kita menyiram tanaman."},
-            ],
+            "turns": [{"speaker": "A", "text": "Tanaman cabai tumbuh subur."},
+                      {"speaker": "B", "text": "Besok kita menyiram tanaman."}],
         }])
         self.assertEqual(search.search("Kenapa adikku sering bertengkar?"), [])
+
+    def test_masalah_spesifik_mengungguli_dialog_lain_dalam_tema_yang_sama(self):
+        search = self.make_search([
+            {"id": 1, "title": "Persiapan kunjungan narasumber", "theme": "Sekolah",
+             "turns": [{"speaker": "A", "text": "Guru menyiapkan kunjungan narasumber ke kelas."},
+                       {"speaker": "B", "text": "Murid menyambut tamu sekolah."}]},
+            {"id": 2, "title": "Murid cemas menghadapi ujian", "theme": "Sekolah",
+             "turns": [{"speaker": "A", "text": "Seorang murid takut menghadapi ulangan."},
+                       {"speaker": "B", "text": "Guru membantu murid menenangkan diri sebelum ujian."}]},
+        ])
+        results = search.search("Murid takut menghadapi ulangan minggu depan")
+        self.assertEqual(results[0]["title"], "Murid cemas menghadapi ujian")
+        self.assertIn("kecemasan_ujian", results[0]["matched_issues"])
+
+    def test_tidak_menganggap_satu_kata_umum_sebagai_kecocokan_masalah(self):
+        search = self.make_search([
+            {"id": 1, "title": "Acara sekolah", "theme": "Sekolah",
+             "turns": [{"speaker": "A", "text": "Murid membantu guru menyiapkan acara sekolah."}]},
+        ])
+        results = search.search("Murid takut menghadapi ulangan")
+        self.assertEqual(results, [])
 
     def test_pertanyaan_tanpa_tema_dikenal_tidak_mengarang_hasil(self):
         search = self.make_search([{
