@@ -15,7 +15,7 @@ Aturan ini berlaku untuk seluruh perubahan kode, data, eksperimen, pengujian, da
 
 ## 3. Aturan proses pembelajaran
 - Pembelajaran korpus tidak berjalan otomatis.
-- Workflow pembelajaran hanya dijalankan secara manual setelah jumlah data mencapai sedikitnya 5.000 entri dialog.
+- Workflow pembelajaran dijalankan secara manual dan boleh digunakan kapan pun data valid tersedia; tidak ada batas minimal 5.000 entri.
 - Data sumber tidak boleh dihapus atau ditimpa oleh proses pembentukan indeks.
 - Percakapan multi-giliran harus mempertahankan urutan pembicara dan seluruh giliran yang valid.
 - Kegagalan validasi harus menghentikan proses penyimpanan hasil belajar.
