@@ -30,7 +30,7 @@ class ThemeSearchTests(unittest.TestCase):
     def test_mencari_dialog_dari_tema_dan_konsep(self):
         search = self.make_search([
             {"id": 1, "title": "Dua saudara berbeda pendapat", "theme": "Saudara",
-             "turns": [{"speaker": "A", "text": "Adik dan kakak sering cekcok."},
+             "turns": [{"speaker": "A", "text": "Adik dan kakak sering bertengkar karena salah paham."},
                        {"speaker": "B", "text": "Mereka perlu saling memahami dan berdamai."}]},
             {"id": 2, "title": "Belanja sayuran", "theme": "Perdagangan",
              "turns": [{"speaker": "A", "text": "Pembeli menanyakan harga sayuran di pasar."},
