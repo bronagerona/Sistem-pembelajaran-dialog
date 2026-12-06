@@ -25,3 +25,5 @@ jobs:
           python-version: "3.12"
       - name: Jalankan seluruh tes
         run: python -m unittest discover -s tests -v
+      - name: Evaluasi pencarian tema pada seluruh memori
+        run: PYTHONPATH=. python scripts/evaluasi_mesin_tema.py
