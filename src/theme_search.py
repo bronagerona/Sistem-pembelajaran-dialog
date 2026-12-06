@@ -254,6 +254,8 @@ class ThemeSearch:
             content_tokens = _normalize(content)
             content_issues = _issues_for(content_tokens, theme)
             shared_issues = query_issues[theme].intersection(content_issues)
+            if query_issues[theme] and not shared_issues:
+                continue
             query_concepts = _concepts_for(tokens, THEMES[theme])
             content_concepts = _concepts_for(content_tokens, THEMES[theme])
             shared_concepts = query_concepts.intersection(content_concepts)
@@ -277,8 +279,6 @@ class ThemeSearch:
             theme_score = theme_score / best_theme_score
             # Masalah spesifik menjadi sinyal utama; tema hanya penyaring.
             score = 0.55 * issue_score + 0.25 * word_score + 0.15 * concept_score + 0.05 * theme_score
-            if query_issues[theme] and not shared_issues:
-                score *= 0.35
             ranked.append({
                 "score": round(score, 6),
                 "theme": theme,
