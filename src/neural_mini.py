@@ -10,7 +10,7 @@ import random
 import re
 from collections import Counter
 
-_TOKEN_RE = re.compile(r"[\\w]+", re.UNICODE)
+_TOKEN_RE = re.compile(r"[\w]+", re.UNICODE)
 _STOPWORDS = {
     "aku", "saya", "kamu", "kau", "anda", "dia", "kami", "kita", "mereka",
     "yang", "dan", "atau", "di", "ke", "dari", "pada", "untuk", "dengan",
