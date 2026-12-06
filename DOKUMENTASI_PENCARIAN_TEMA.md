@@ -115,9 +115,9 @@ merupakan petunjuk asosiasi, bukan label sinonim.
 
 Versi awal menggabungkan seluruh dialog menjadi kantong kata, sehingga kata
 yang berjauhan dapat dianggap memiliki konteks sama. Versi berikutnya
-mempertahankan bentuk kata asli, membatasi konteks pada jendela empat kata di
-sekitar setiap kemunculan, dan menambahkan giliran tetangga dengan bobot lebih
-rendah. Vektor dibobot dengan PPMI sebelum dibandingkan menggunakan cosine
+mempertahankan bentuk kata asli, membatasi konteks pada jendela tiga kata di
+sekitar setiap kemunculan, dan menambahkan giliran tetangga dengan bobot sangat
+kecil (0,10) agar konteks dialog tetap tersedia tanpa mendominasi. Vektor dibobot dengan PPMI sebelum dibandingkan menggunakan cosine
 similarity. Tes khusus memastikan kata yang berjauhan dalam dialog yang sama
 tidak otomatis terhubung.
 
