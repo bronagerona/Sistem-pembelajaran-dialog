@@ -27,3 +27,5 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Evaluasi pencarian tema pada seluruh memori
         run: PYTHONPATH=. python scripts/evaluasi_mesin_tema.py
+      - name: Evaluasi relevansi hasil pencarian
+        run: PYTHONPATH=. python scripts/evaluasi_relevansi_tema.py
