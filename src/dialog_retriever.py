@@ -97,7 +97,7 @@ class DialogRetriever:
         for item in self.conversations:
             turns = item.get("turns", [])
             content = " ".join(
-                [item.get("title", "")] +
+                [item.get("title", ""), item.get("theme", ""), item.get("theme_terms", "")] +
                 [f"{turn.get('speaker', '')} {turn.get('text', '')}" for turn in turns]
             )
             self._conversation_docs.append((item, _tokens(content)))
@@ -232,6 +232,7 @@ class DialogRetriever:
                 "score": round(score, 6),
                 "id": conversation.get("id"),
                 "title": conversation.get("title"),
+                "theme": conversation.get("theme", "Umum"),
                 "turns": conversation.get("turns", []),
             })
         scored.sort(key=lambda row: row["score"], reverse=True)
