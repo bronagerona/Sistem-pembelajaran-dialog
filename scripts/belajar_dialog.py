@@ -156,6 +156,9 @@ def build_index(
             "unique_dialogs": len(unique),
             "vocabulary_size": len(idf),
             "source_conversations": len(full_conversations),
+            "theme_counts": dict(sorted(Counter(
+                item.get("theme", "Umum") for item in full_conversations
+            ).items())),
             "conversation_turns": sum(
                 len(item["turns"]) for item in full_conversations
             ),
