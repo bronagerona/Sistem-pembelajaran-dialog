@@ -1,0 +1,324 @@
+# Batch 27 — Percakapan Alami di Pasar: Jual Beli
+
+# 1 — Memilih tomat matang
+Bu Rini: Tomatnya sekilo berapa, Pak?
+Pak Udin: Dua belas ribu, Bu. Kalau ambil dua kilo saya kasih dua puluh dua ribu.
+Bu Rini: Saya cuma perlu sedikit. Yang ini sudah matang semua?
+Pak Udin: Yang merah sudah siap dipakai hari ini. Yang agak hijau bisa disimpan dua hari.
+Bu Rini: Pilihkan yang merah tiga buah dan sisanya yang masih keras, ya.
+Pak Udin: Siap, saya pisahkan biar nggak cepat lembek.
+
+# 2 — Menawar ikan
+Dedi: Ikan kembungnya masih segar, Bang?
+Penjual: Baru datang pagi tadi. Lihat matanya masih jernih.
+Dedi: Kalau saya beli dua kilo, bisa kurang sedikit?
+Penjual: Harga hari ini memang naik, tapi saya potong dua ribu.
+Dedi: Oke, tolong bersihkan sekalian. Bagian perutnya dibuang.
+Penjual: Bisa. Mau dipotong jadi beberapa bagian juga?
+
+# 3 — Uang kembalian kurang
+Maya: Mbak, tadi saya bayar lima puluh ribu untuk sayur ini.
+Pedagang: Iya, Bu.
+Maya: Kembaliannya sepertinya kurang sepuluh ribu.
+Pedagang: Sebentar saya hitung ulang. Oh iya, saya keliru memberi uang.
+Maya: Nggak apa-apa, saya cuma memastikan.
+Pedagang: Terima kasih sudah bilang. Ini kekurangannya, Bu.
+
+# 4 — Membeli beras untuk sebulan
+Pak Hasan: Beras yang pulen ini cocok buat nasi sehari-hari?
+Penjual: Cocok, Pak. Kalau mau yang pera, ada di karung sebelah.
+Pak Hasan: Di rumah lebih suka nasi pulen. Kalau beli sepuluh kilo ada harga khusus?
+Penjual: Saya kurangi lima ribu dari harga biasa.
+Pak Hasan: Baik, timbang sepuluh kilo pas, ya.
+Penjual: Siap. Saya timbang di depan Bapak.
+
+# 5 — Harga cabai melonjak
+Lina: Cabai merah kok mahal sekali hari ini?
+Bu Tatik: Pasokan dari daerah sebelah berkurang karena hujan.
+Lina: Kalau setengah kilo berapa, Bu?
+Bu Tatik: Tiga puluh ribu. Kalau terlalu banyak, ambil seperempat saja.
+Lina: Saya ambil seperempat. Buat sambal sedikit saja.
+Bu Tatik: Saya pilihkan yang bagus, jangan yang mulai keriput.
+
+# 6 — Membeli sandal di los pakaian
+Rudi: Sandal ini ada ukuran empat puluh dua?
+Penjual: Ada, Mas. Mau warna hitam atau cokelat?
+Rudi: Coba yang hitam. Bisa dicoba dulu?
+Penjual: Silakan, duduk di bangku sini.
+Rudi: Agak sempit di bagian depan.
+Penjual: Saya ambilkan model yang lebih lebar. Harganya sama.
+
+# 7 — Menimbang buah
+Sari: Jeruknya satu kilo, Pak.
+Pedagang: Ini saya timbang. Pas satu kilo.
+Sari: Kok kelihatannya cuma sedikit?
+Pedagang: Ukurannya besar-besar, Bu. Timbangannya bisa dilihat.
+Sari: Oh iya, jarumnya tepat di angka satu.
+Pedagang: Kalau ingin lebih banyak buah kecil, saya bisa pilihkan jenis lain.
+
+# 8 — Membeli tahu untuk acara keluarga
+Agus: Tahu putihnya masih ada sepuluh papan?
+Bu Eni: Ada, tapi sepuluh papan harus saya ambil dari kotak belakang.
+Agus: Kalau pesan sebanyak itu, bisa diantar ke rumah?
+Bu Eni: Bisa kalau alamatnya dekat pasar dan ada biaya kirim sedikit.
+Agus: Rumah saya di gang Melati, dekat musala.
+Bu Eni: Saya tahu tempatnya. Nanti saya antar sebelum jam sepuluh.
+
+# 9 — Menukar barang yang rusak
+Nita: Pak, kemarin saya beli wadah plastik di sini, tapi tutupnya retak.
+Penjual: Masih ada struk pembeliannya?
+Nita: Ada, ini. Saya baru membukanya di rumah.
+Penjual: Baik, saya periksa dulu. Memang ada retak di pinggirnya.
+Nita: Bisa ditukar dengan yang sama?
+Penjual: Bisa, Bu. Silakan pilih yang tutupnya utuh.
+
+# 10 — Membeli telur
+Fahri: Telurnya satu kilogram, Bu.
+Pedagang: Mau yang ukuran besar atau campur?
+Fahri: Campur saja. Yang penting tidak retak.
+Pedagang: Saya periksa satu-satu sebelum dimasukkan.
+Fahri: Tolong bungkus terpisah dari barang berat, ya.
+Pedagang: Tentu. Saya pakai wadah karton supaya aman.
+
+# 11 — Belanja sambil membawa anak
+Dina: Nak, jangan pegang mangga yang di meja itu.
+Pedagang: Tidak apa-apa, Bu. Anak kecil memang penasaran.
+Dina: Mangga harum manisnya berapa sekilo?
+Pedagang: Dua puluh lima ribu. Ini ada yang matang pohon.
+Dina: Pilihkan dua yang bisa dimakan malam ini.
+Pedagang: Siap. Yang ini harum dan sedikit lunak kalau ditekan.
+
+# 12 — Membeli daging ayam
+Bowo: Dada ayam sekilo berapa, Bu?
+Penjual: Tiga puluh delapan ribu.
+Bowo: Saya perlu setengah kilo tanpa kulit.
+Penjual: Mau dipotong kecil atau dibiarkan utuh?
+Bowo: Potong dadu saja untuk tumisan.
+Penjual: Baik. Saya timbang setelah dibersihkan supaya jelas beratnya.
+
+# 13 — Pedagang tidak punya uang kecil
+Tono: Ini uang seratus ribu untuk belanja dua puluh ribu, Bu.
+Pedagang: Aduh, saya sedang tidak punya kembalian banyak.
+Tono: Saya ada uang sepuluh ribuan. Boleh saya tambah belanja?
+Pedagang: Boleh, Mas. Ada daun bawang dan seledri.
+Tono: Tambahkan seikat daun bawang saja.
+Pedagang: Baik, nanti kembaliannya saya hitung ulang.
+
+# 14 — Membandingkan harga dua kios
+Wati: Kacang panjang di kios sana lebih murah seribu.
+Rina: Tapi yang di sini kelihatannya lebih segar.
+Wati: Menurutmu beda kualitasnya jauh?
+Rina: Coba pegang batangnya. Yang ini masih renyah dan tidak layu.
+Wati: Kalau begitu saya beli di sini saja.
+Rina: Harga penting, tapi jangan sampai banyak yang terbuang karena cepat busuk.
+
+# 15 — Membeli bumbu giling
+Pak Joko: Bumbu rendang yang sudah digiling ada?
+Penjual: Ada, Pak. Ini bumbu merah dan ini bumbu kuning.
+Pak Joko: Saya perlu untuk satu kilo daging.
+Penjual: Yang ini cukup, tapi kalau suka bumbu pekat bisa tambah sedikit.
+Pak Joko: Saya ambil satu bungkus dulu. Jangan terlalu pedas.
+Penjual: Baik, saya ambilkan yang tingkat pedasnya sedang.
+
+# 16 — Membayar dengan uang elektronik
+Raka: Bisa bayar pakai kode QR, Mbak?
+Penjual: Bisa. Silakan pindai kode yang ditempel di depan.
+Raka: Sudah muncul nama tokonya. Saya masukkan jumlahnya dulu.
+Penjual: Pastikan nominalnya sesuai, Mas.
+Raka: Sudah berhasil. Ini bukti transaksinya.
+Penjual: Terima kasih. Saya cek pemberitahuannya sebentar, ya.
+
+# 17 — Membeli kain untuk menjahit
+Ika: Kain katun motif bunga ini satu meter berapa?
+Penjual: Empat puluh ribu, Mbak.
+Ika: Saya butuh dua setengah meter. Bisa dipotong sesuai ukuran?
+Penjual: Bisa. Untuk baju lengan panjang cukup, tergantung pola.
+Ika: Saya bawa pola dari penjahit. Tolong jangan dipotong dulu sebelum saya ukur ulang.
+Penjual: Silakan bentangkan di meja ini.
+
+# 18 — Menanyakan asal sayuran
+Novi: Bayam ini ditanam di daerah mana, Pak?
+Pedagang: Dari kebun petani di pinggiran kota.
+Novi: Dipanen hari ini?
+Pedagang: Tadi subuh sudah sampai pasar.
+Novi: Saya mau dua ikat. Pilih yang daunnya belum layu, ya.
+Pedagang: Ini yang paling segar. Batangnya juga masih bagus.
+
+# 19 — Membeli ikan asin
+Maman: Ikan asin jambalnya ada yang tidak terlalu asin?
+Pedagang: Ada yang sudah direndam sebentar, tapi tetap perlu dicuci sebelum dimasak.
+Maman: Saya beli seperempat kilo.
+Pedagang: Mau dipotong-potong?
+Maman: Jangan dulu. Saya mau atur sendiri di rumah.
+Pedagang: Baik, saya bungkus dua lapis supaya baunya tidak menyebar.
+
+# 20 — Salah mengambil pesanan
+Tari: Bu, sepertinya saya tadi menerima dua ikat kangkung, padahal pesan satu.
+Pedagang: Aduh, mungkin saya salah dengar.
+Tari: Yang satu belum saya masukkan ke tas, masih di meja.
+Pedagang: Betul, ini memang milik pembeli sebelah. Terima kasih sudah mengingatkan.
+Tari: Sama-sama. Saya bayar yang satu saja.
+Pedagang: Iya, totalnya tetap seperti tadi.
+
+# 21 — Membeli sepatu sekolah
+Feri: Sepatu hitam ini ada ukuran tiga puluh delapan?
+Penjual: Ada. Untuk sekolah atau dipakai sehari-hari?
+Feri: Untuk sekolah, jadi harus nyaman dipakai lama.
+Penjual: Coba yang solnya lebih lentur ini.
+Feri: Bagian tumitnya pas, tapi ujung jari agak menekan.
+Penjual: Jangan ambil yang sempit. Saya carikan ukuran berikutnya.
+
+# 22 — Menjual hasil kebun sendiri
+Bu Sumi: Pak, pisang kepok dari kebun saya mau dijual. Kios Bapak menerima?
+Pak Narto: Bisa. Berapa sisir yang dibawa?
+Bu Sumi: Ada dua tandan, tapi tingkat matangnya berbeda.
+Pak Narto: Saya lihat dulu kondisinya. Yang masih mentah mungkin lebih cocok untuk pembeli tertentu.
+Bu Sumi: Saya tidak buru-buru. Asal harganya pantas.
+Pak Narto: Kita timbang dan sepakati harga per sisir setelah diperiksa.
+
+# 23 — Membeli minyak goreng curah
+Reno: Minyak gorengnya bisa beli setengah liter?
+Pedagang: Bisa. Wadah sendiri ada?
+Reno: Ada botol bersih dari rumah.
+Pedagang: Saya isi setelah menimbang botol kosongnya dulu.
+Reno: Boleh saya lihat takarannya?
+Pedagang: Tentu, Mas. Saya isi sampai garis setengah liter.
+
+# 24 — Menawar harga tas
+Mila: Tas rajut ini bagus. Harganya berapa?
+Penjual: Delapan puluh ribu, Mbak.
+Mila: Kalau tujuh puluh bisa?
+Penjual: Belum bisa, bahannya dibuat tangan dan prosesnya cukup lama.
+Mila: Kalau tujuh puluh lima?
+Penjual: Boleh, asal pembayarannya tunai.
+Mila: Setuju. Saya suka modelnya, apalagi jahitannya rapi.
+
+# 25 — Membeli sayur untuk warung makan
+Pak Amir: Saya perlu kentang lima kilo, wortel tiga kilo, dan kol dua buah.
+Pedagang: Untuk warung, ya, Pak?
+Pak Amir: Iya. Kalau belanja rutin, bisa dapat harga langganan?
+Pedagang: Bisa kita bicarakan setelah tahu jumlah rata-rata setiap minggu.
+Pak Amir: Saya biasanya belanja tiga kali seminggu.
+Pedagang: Kalau begitu, catat nomor saya. Kita sepakati harga berdasarkan pasokan harian.
+
+# 26 — Menemukan barang tertinggal
+Yani: Ada kantong belanja tertinggal di dekat timbangan.
+Pedagang: Mungkin milik pembeli yang tadi membeli bawang.
+Yani: Ada nama di kantongnya?
+Pedagang: Tidak ada. Saya titipkan dulu ke pengelola pasar.
+Yani: Bagus, jangan dibuka atau dipindahkan isinya.
+Pedagang: Iya, kalau pemiliknya kembali, dia bisa menjelaskan ciri kantongnya.
+
+# 27 — Membeli kelapa parut
+Darto: Kelapa parut satu butir berapa, Bu?
+Penjual: Sepuluh ribu, sudah termasuk diparut.
+Darto: Bisa minta santannya sekalian?
+Penjual: Bisa, tapi ada tambahan biaya.
+Darto: Saya perlu santan kental untuk opor.
+Penjual: Saya pisahkan perasan pertama dan kedua supaya mudah dipakai.
+
+# 28 — Harga berbeda saat ditimbang
+Siska: Tadi harga apel disebut tiga puluh ribu sekilo, tapi totalnya tiga puluh enam ribu.
+Pedagang: Beratnya satu kilo dua ratus gram, Mbak.
+Siska: Oh, saya kira tadi satu kilo pas.
+Pedagang: Kita timbang ulang saja supaya jelas.
+Siska: Iya, silakan. Saya ingin memastikan hitungannya.
+Pedagang: Benar, beratnya satu kilo dua ratus gram. Jadi totalnya sesuai harga per kilogram.
+
+# 29 — Membeli kebutuhan menjelang lebaran
+Bu Rara: Pasar ramai sekali hari ini.
+Pak Eman: Banyak orang mulai belanja untuk lebaran.
+Bu Rara: Saya mau beli tepung, gula, dan mentega. Harganya masih normal?
+Pak Eman: Gula sedikit naik, yang lain masih sama.
+Bu Rara: Saya ambil secukupnya dulu. Jangan sampai belanja berlebihan.
+Pak Eman: Betul, Bu. Stok bisa ditambah nanti kalau memang kurang.
+
+# 30 — Menjual pakaian bekas layak pakai
+Ari: Baju-baju ini masih bagus, tapi sudah tidak saya pakai.
+Pedagang: Mau dijual kiloan atau satuan?
+Ari: Kalau satuan, kira-kira berapa untuk jaket ini?
+Pedagang: Saya periksa kondisi dan mereknya dulu.
+Ari: Resletingnya masih bagus, tidak ada noda.
+Pedagang: Kalau begitu saya tawarkan harga sekian. Kalau cocok, kita lanjut.
+
+# 31 — Membeli rempah dalam jumlah kecil
+Nanda: Kapulaga bisa beli sepuluh butir saja?
+Penjual: Bisa, Mbak. Biasanya orang beli per ons.
+Nanda: Saya cuma perlu untuk satu resep.
+Penjual: Saya timbang sedikit saja, nanti saya masukkan kantong kecil.
+Nanda: Cengkihnya sekalian lima butir.
+Penjual: Baik. Saya pisahkan supaya aromanya tidak tercampur.
+
+# 32 — Membeli udang untuk makan malam
+Deni: Udang ukuran sedang ini masih segar?
+Penjual: Baru datang. Cangkangnya masih mengilap.
+Deni: Saya beli setengah kilo. Kepala dan kulitnya dibuang, ya.
+Penjual: Bisa. Mau kulit dan kepalanya dibawa untuk kaldu?
+Deni: Wah, boleh juga. Pisahkan dalam kantong kecil.
+Penjual: Siap. Jadi tidak ada bagian yang terbuang.
+
+# 33 — Pedagang menawarkan barang tambahan
+Lusi: Saya cuma beli satu ikat sawi, Bu.
+Pedagang: Sekalian tahu, Bu? Baru datang.
+Lusi: Terima kasih, tapi di rumah masih ada tahu.
+Pedagang: Baik. Kalau begitu saya pilihkan sawi yang daunnya bagus.
+Lusi: Jangan terlalu banyak batang tua, ya.
+Pedagang: Siap, saya pilah dulu.
+
+# 34 — Membeli alat dapur
+Budi: Saringan santan ini bahannya apa?
+Penjual: Stainless, Pak. Ada juga yang aluminium.
+Budi: Yang stainless lebih tahan lama?
+Penjual: Biasanya lebih mudah dirawat, tapi tetap harus dikeringkan setelah dicuci.
+Budi: Saya ambil satu. Ada ukuran yang lebih besar?
+Penjual: Ada, coba bandingkan dua ukuran ini.
+
+# 35 — Memesan ikan untuk besok
+Ratna: Besok pagi Bapak dapat ikan bandeng lagi?
+Pedagang: Biasanya ada, Bu, tapi jumlahnya tergantung kiriman.
+Ratna: Saya mau pesan tiga ekor ukuran sedang.
+Pedagang: Saya catat nama dan nomor telepon Ibu. Kalau stok datang, saya kabari.
+Ratna: Kalau tidak ada, jangan diganti jenis lain tanpa tanya dulu.
+Pedagang: Tentu. Saya tunggu konfirmasi Ibu sebelum menyiapkan pesanan.
+
+# 36 — Membeli jagung untuk direbus
+Hendra: Jagung manisnya sudah tua belum, Pak?
+Pedagang: Ini pas untuk direbus. Pipilannya penuh.
+Hendra: Saya ambil lima tongkol.
+Pedagang: Mau yang masih dengan kulit atau sudah dikupas?
+Hendra: Dengan kulit saja, biar lebih segar sampai rumah.
+Pedagang: Baik, saya pilihkan yang ukurannya hampir sama.
+
+# 37 — Menghitung belanja bersama
+Dina: Kita belanja untuk acara RT, totalnya berapa?
+Rudi: Sayur enam puluh ribu, buah empat puluh lima, dan bumbu dua puluh.
+Dina: Berarti seratus dua puluh lima ribu.
+Rudi: Betul. Ini semua nota saya simpan.
+Dina: Nanti kita cocokkan dengan uang kas supaya nggak ada yang terlewat.
+Rudi: Iya, kalau ada barang yang dikembalikan, kita catat juga.
+
+# 38 — Menjual kerajinan anyaman
+Bu Lastri: Tikar pandan ini dibuat sendiri, Nak?
+Penjual: Iya, Bu. Saya belajar dari ibu saya.
+Bu Lastri: Berapa lama membuat satu tikar ukuran ini?
+Penjual: Kalau dikerjakan setiap hari, sekitar dua hari.
+Bu Lastri: Harganya memang lebih tinggi daripada tikar plastik.
+Penjual: Bahannya dipilih dan dianyam manual. Kalau Ibu ingin, saya bisa tunjukkan bagian pinggirnya.
+Bu Lastri: Saya suka hasilnya. Saya ambil satu.
+
+# 39 — Pasar hampir tutup
+Jamal: Pak, masih ada tempe?
+Pedagang: Tinggal tiga papan, Mas. Pasar sebentar lagi tutup.
+Jamal: Saya ambil dua. Harganya masih sama?
+Pedagang: Saya jual sedikit lebih murah karena mau beres-beres.
+Jamal: Kalau begitu tambah satu ikat kemangi.
+Pedagang: Boleh. Saya hitung semuanya sekalian.
+Jamal: Terima kasih, Pak. Semoga dagangannya habis.
+
+# 40 — Mengembalikan uang yang terlanjur lebih
+Santi: Bu, tadi saya baru sadar uang yang Ibu kembalikan kelebihan lima ribu.
+Pedagang: Benarkah? Saya tadi buru-buru melayani pembeli.
+Santi: Ini uangnya. Saya hitung lagi di rumah.
+Pedagang: Terima kasih banyak, Nak. Jarang orang kembali hanya untuk mengembalikan uang.
+Santi: Saya juga nggak mau ada hitungan yang salah.
+Pedagang: Semoga rezekimu lancar. Hati-hati di jalan.
