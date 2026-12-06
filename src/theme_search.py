@@ -215,14 +215,15 @@ class ThemeSearch:
                 alias_tokens.update(_normalize(alias))
             concepts = _concepts_for(tokens, data)
             alias_hits = tokens.intersection(alias_tokens)
-            score = len(alias_hits) + 1.5 * len(concepts)
+            issues = _issues_for(tokens, name)
+            score = len(alias_hits) + 1.5 * len(concepts) + 3.0 * len(issues)
             if score:
                 detected.append({
                     "theme": name,
                     "score": round(score, 3),
                     "matched_terms": sorted(alias_hits),
                     "matched_concepts": sorted(concepts),
-                    "matched_issues": sorted(_issues_for(tokens, name)),
+                    "matched_issues": sorted(issues),
                 })
         detected.sort(key=lambda item: item["score"], reverse=True)
         return detected
@@ -239,7 +240,7 @@ class ThemeSearch:
         # cukup kuat, bukan sekadar berbagi satu kata generik.
         active_themes = {
             item["theme"] for item in detected
-            if item["score"] >= max(2.0, best_theme_score * 0.75)
+            if item["score"] >= max(1.5, best_theme_score * 0.75)
         }
         ranked = []
         informative_query = tokens - _STOPWORDS
