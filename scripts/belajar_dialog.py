@@ -187,7 +187,7 @@ def main() -> int:
         encoding="utf-8",
     )
     temporary.replace(target)
-    stats = memory["stats"]
+    stats = memory["knowledge"]["stats"]
     print(
         "Belajar dialog selesai: "
         f"{stats['source_pairs']} pasangan dibaca, "
