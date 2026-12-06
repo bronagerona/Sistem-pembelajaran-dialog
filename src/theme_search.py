@@ -97,18 +97,18 @@ THEMES = {
 ISSUE_GROUPS = {
     "Keluarga": [
         ("komunikasi_pasangan", ("membicarakan masalah rumah tangga", "komunikasi dengan pasangan", "sulit bicara dengan suami", "sulit bicara dengan istri")),
-        ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "membagi waktu pekerjaan dan rumah", "mengatur urusan rumah saat jadwal padat", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga")),
+        ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "membagi waktu pekerjaan dan rumah", "mengatur urusan rumah saat jadwal padat", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga", "menyeimbangkan tuntutan kantor dan mengasuh anak")),
         ("konflik_keluarga", ("bertengkar dengan keluarga", "konflik keluarga", "cekcok dengan pasangan")),
         ("rencana_perjalanan", ("rencana liburan keluarga", "menentukan tujuan liburan", "memilih tujuan liburan", "bepergian saat libur", "perjalanan keluarga saat liburan")),
         ("cuaca_olahraga", ("hujan mengganggu olahraga pagi", "hujan olahraga", "olahraga bersama hujan", "mengganti jadwal olahraga saat hujan")),
     ],
     "Saudara": [
         ("nasihat_adik", ("adik tersinggung dinasihati", "adik marah saat dinasihati", "menasihati adik")),
-        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur", "masih marah soal tadi pagi", "pulang setelah bertengkar")),
+        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur", "masih marah soal tadi pagi", "pulang setelah bertengkar", "akur setelah cekcok")),
         ("pilih_kasih", ("orang tua pilih kasih", "merasa dibandingkan", "iri kepada saudara")),
     ],
     "Tetangga": [
-        ("gangguan_kebisingan", ("tetangga berisik malam hari", "warga membuat kebisingan", "terganggu suara musik tetangga", "menegur tetangga berisik", "suara musik terlalu keras", "meminta mengecilkan suara musik", "musik dari rumah mengganggu")),
+        ("gangguan_kebisingan", ("tetangga berisik malam hari", "warga membuat kebisingan", "terganggu suara musik tetangga", "menegur tetangga berisik", "suara musik terlalu keras", "meminta mengecilkan suara musik", "musik dari rumah mengganggu", "musik terlalu keras malam")),
         ("kerja_bakti", ("kerja bakti", "gotong royong lingkungan", "membersihkan lingkungan bersama")),
         ("ronda_keamanan", ("jadwal ronda malam", "keamanan lingkungan", "siskamling warga")),
     ],
