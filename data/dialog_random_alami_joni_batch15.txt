@@ -1,0 +1,3504 @@
+# Korpus percakapan alami bahasa Indonesia untuk pembelajaran Joni
+# Batch 15: 500 percakapan bertema acak
+# Fokus: kejadian sehari-hari lintas rumah, pekerjaan, perjalanan, layanan publik, hobi, keluarga, dan lingkungan.
+# Percakapan disusun sebagai konteks multi-giliran; urutan pembicara dipertahankan.
+
+# 001 — Payung tertukar di halte
+Rani: Tadi aku menemukan masalah soal payung biru di halte dekat pasar.
+Dewi: Waduh, apa yang terjadi?
+Rani: dua payung terlihat hampir sama. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita menitipkan pengumuman kepada petugas. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 002 — Antrean panjang di klinik
+Arif: Kamu jadi mengurus nomor antrean itu?
+Bima: Iya, tapi ternyata sistem antrean sempat berhenti.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu memastikan urutan kepada petugas.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 003 — Kue gagal mengembang
+Maya: Aku mau cerita sedikit tentang adonan bolu di dapur rumah.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: takaran cairan terlalu banyak. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mencatat perubahan resep.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 004 — Sepeda berdecit
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan rantai sepeda?
+Fajar: Memangnya kenapa?
+Doni: rantai kering setelah kehujanan. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah membersihkan dan melumasinya.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 005 — Dompet tertinggal
+Nina: Dari tadi kamu memperhatikan dompet cokelat.
+Siska: Iya. Ada yang tidak beres di warung makan; pemilik baru sadar saat hendak membayar.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik menghubungi warung dan mengecek isinya.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 006 — Paket salah alamat
+Raka: Ternyata urusan paket kecil tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: nama penerima mirip dengan tetangga. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa mengantar paket tanpa membuka segelnya dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 007 — Kucing masuk gudang
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal kucing belang?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: pintu tertutup dari luar. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita membuka jalan keluar dan menyediakan air.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 008 — Jadwal piket berubah
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan jadwal piket di kantor kecil. dua orang mencatat hari berbeda.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin menyamakan jadwal di papan.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 009 — Tanaman cabai layu
+Kakak: Aku baru sadar ada persoalan kecil tentang pot cabai.
+Adik: Jangan-jangan yang di balkon kos itu?
+Kakak: Betul. tanah terlalu basah.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mengatur ulang penyiraman.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 010 — Kereta terlambat
+Orang tua: Bagaimana perkembangan urusan tiket kereta?
+Guru: Belum selesai. Tadi pengumuman perubahan jalur.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa memeriksa papan informasi resmi.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 011 — Resep keluarga hilang
+Rani: Tadi aku menemukan masalah soal buku resep di rumah nenek.
+Dewi: Waduh, apa yang terjadi?
+Rani: catatan terselip di antara majalah. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita memotret resep agar tersimpan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 012 — Kartu akses rusak
+Arif: Kamu jadi mengurus kartu akses itu?
+Bima: Iya, tapi ternyata chip tidak terbaca.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu meminta kartu pengganti.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 013 — Suara aneh kulkas
+Maya: Aku mau cerita sedikit tentang kulkas lama di dapur kontrakan.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: bagian belakang bergetar. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memeriksa posisi dan memanggil teknisi bila perlu.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 014 — Baju luntur saat dicuci
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan kemeja putih?
+Fajar: Memangnya kenapa?
+Doni: pakaian berwarna tercampur. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah memisahkan cucian berikutnya.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 015 — Rute jalan ditutup
+Nina: Dari tadi kamu memperhatikan peta perjalanan.
+Siska: Iya. Ada yang tidak beres di pusat kota; ada perbaikan jalan mendadak.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik memilih jalur alternatif.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 016 — Kacamata tertinggal
+Raka: Ternyata urusan kacamata baca tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: pemilik baru menyadari saat sampai rumah. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa menghubungi meja informasi dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 017 — Salah kirim pesan
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal pesan pribadi?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: pesan terkirim ke grup yang keliru. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita mengakui kekeliruan tanpa memperpanjangnya.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 018 — Listrik padam sebentar
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan lampu darurat di rumah susun. pemadaman terjadi saat memasak.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin memastikan kompor aman.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 019 — Kran menetes
+Kakak: Aku baru sadar ada persoalan kecil tentang kran dapur.
+Adik: Jangan-jangan yang di rumah sewa itu?
+Kakak: Betul. karet sambungan mulai aus.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menghubungi pemilik rumah.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 020 — Kamera tidak fokus
+Orang tua: Bagaimana perkembangan urusan kamera saku?
+Guru: Belum selesai. Tadi lensa terkena sidik jari.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa membersihkan lensa dengan kain tepat.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 021 — Buku perpustakaan terlambat
+Rani: Tadi aku menemukan masalah soal buku pinjaman di perpustakaan umum.
+Dewi: Waduh, apa yang terjadi?
+Rani: tanggal pengembalian terlewat. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita bertanya tentang denda dan perpanjangan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 022 — Bekal tertukar
+Arif: Kamu jadi mengurus kotak makan itu?
+Bima: Iya, tapi ternyata dua kotak memiliki bentuk sama.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu mengecek label dan mengembalikan.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 023 — Kebun bersama
+Maya: Aku mau cerita sedikit tentang lahan kosong di kompleks perumahan.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: warga berbeda pendapat soal tanaman. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan membagi petak dan jadwal.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 024 — Kucing takut petasan
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan hewan peliharaan?
+Fajar: Memangnya kenapa?
+Doni: suara keras membuatnya bersembunyi. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah menyiapkan ruang tenang.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 025 — Sepatu basah
+Nina: Dari tadi kamu memperhatikan sepatu kerja.
+Siska: Iya. Ada yang tidak beres di teras kantor; hujan turun sebelum berangkat.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik mengeringkan tanpa panas berlebihan.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 026 — Presentasi mendadak
+Raka: Ternyata urusan bahan presentasi tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: rekan berhalangan hadir. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa membagi bagian yang paling penting dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 027 — Kursi roda di acara
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal akses masuk?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: ramp tertutup barang. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita meminta panitia membuka akses.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 028 — Kue pesanan terlambat
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan pesanan kue di toko rumahan. kurir salah membaca alamat.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin memberi kabar dan menawarkan solusi.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 029 — Baterai jam habis
+Kakak: Aku baru sadar ada persoalan kecil tentang jam dinding.
+Adik: Jangan-jangan yang di ruang kelas itu?
+Kakak: Betul. jam berhenti saat ujian.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan meminjam jam cadangan.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 030 — Pohon menutupi lampu jalan
+Orang tua: Bagaimana perkembangan urusan ranting pohon?
+Guru: Belum selesai. Tadi cahaya lampu terhalang.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa melapor ke pengurus lingkungan.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 031 — Bocor di plafon
+Rani: Tadi aku menemukan masalah soal ember penampung di kamar tidur.
+Dewi: Waduh, apa yang terjadi?
+Rani: air muncul setelah hujan deras. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita memotret kerusakan dan melapor. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 032 — Kartu parkir hilang
+Arif: Kamu jadi mengurus kartu parkir itu?
+Bima: Iya, tapi ternyata kartu terselip di kantong lain.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu mengikuti prosedur kehilangan.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 033 — Anak belajar naik sepeda
+Maya: Aku mau cerita sedikit tentang sepeda kecil di lapangan.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: anak takut melepas pegangan. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan berlatih bertahap di tempat aman.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 034 — Rapat warga sepi
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan undangan rapat?
+Fajar: Memangnya kenapa?
+Doni: waktu rapat berbenturan dengan jam kerja. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah mencari waktu yang lebih memungkinkan.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 035 — Kamera ponsel penuh
+Nina: Dari tadi kamu memperhatikan ruang penyimpanan.
+Siska: Iya. Ada yang tidak beres di perjalanan keluarga; banyak video lama tersimpan.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik memindahkan file penting sebelum menghapus.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 036 — Salah paham soal patungan
+Raka: Ternyata urusan catatan pengeluaran tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: jumlah transfer tidak sama. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa membuka rincian dengan tenang dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 037 — Burung jatuh dari sarang
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal anak burung?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: warga tidak yakin harus menolong bagaimana. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita menghubungi penyelamat satwa setempat.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 038 — Koper terlalu berat
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan koper perjalanan di loket bandara. barang bawaan melebihi batas.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin memilah barang yang benar-benar perlu.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 039 — Kelas memasak dibatalkan
+Kakak: Aku baru sadar ada persoalan kecil tentang jadwal kelas.
+Adik: Jangan-jangan yang di balai komunitas itu?
+Kakak: Betul. instruktur mendadak sakit.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menanyakan jadwal pengganti.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 040 — Siaran radio berisik
+Orang tua: Bagaimana perkembangan urusan radio tua?
+Guru: Belum selesai. Tadi antena longgar.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa memeriksa sambungan antena.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 041 — Kebiasaan terlambat
+Rani: Tadi aku menemukan masalah soal jam keberangkatan di kelompok pendaki.
+Dewi: Waduh, apa yang terjadi?
+Rani: persiapan selalu molor. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita menetapkan waktu kumpul lebih realistis. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 042 — Kucing tetangga hilang
+Arif: Kamu jadi mengurus foto kucing itu?
+Bima: Iya, tapi ternyata kucing belum pulang sejak pagi.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu menyebarkan info seperlunya.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 043 — Papan nama toko pudar
+Maya: Aku mau cerita sedikit tentang papan nama di jalan utama.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: tulisan sulit dibaca malam hari. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memilih bahan yang tahan cuaca.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 044 — Makanan terlalu asin
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan sup sayur?
+Fajar: Memangnya kenapa?
+Doni: garam masuk dua kali. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah menyesuaikan rasa tanpa membuang makanan.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 045 — Kartu ucapan terlambat
+Nina: Dari tadi kamu memperhatikan kartu ulang tahun.
+Siska: Iya. Ada yang tidak beres di meja kerja; kartu tertinggal di laci.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik mengirim pesan tulus lebih dulu.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 046 — Sandal tertukar di masjid
+Raka: Ternyata urusan sandal hitam tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: model dan ukuran serupa. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa menunggu sebentar dan bertanya kepada pengurus dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 047 — Pintu pagar berderit
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal engsel pagar?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: bunyi mengganggu saat malam. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita memeriksa engsel pada siang hari.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 048 — Jadwal dokter berubah
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan catatan janji di puskesmas. pesan pengingat belum diperbarui.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin mengonfirmasi langsung ke fasilitas kesehatan.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 049 — Tenda bocor saat berkemah
+Kakak: Aku baru sadar ada persoalan kecil tentang terpal tenda.
+Adik: Jangan-jangan yang di area perkemahan itu?
+Kakak: Betul. jahitan terkena hujan.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memindahkan barang dan menambal sementara.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 050 — Lomba memasak kampung
+Orang tua: Bagaimana perkembangan urusan resep tradisional?
+Guru: Belum selesai. Tadi peserta bingung soal aturan penilaian.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa meminta panitia menjelaskan kriteria.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 051 — Payung tertukar di halte (2)
+Fajar: Kamu jadi mengurus payung biru itu?
+Doni: Iya, tapi ternyata dua payung terlihat hampir sama.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu menitipkan pengumuman kepada petugas.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 052 — Antrean panjang di klinik (2)
+Siska: Aku mau cerita sedikit tentang nomor antrean di klinik lingkungan.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: sistem antrean sempat berhenti. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memastikan urutan kepada petugas.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 053 — Kue gagal mengembang (2)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan adonan bolu?
+Tono: Memangnya kenapa?
+Raka: takaran cairan terlalu banyak. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah mencatat perubahan resep.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 054 — Sepeda berdecit (2)
+Petugas: Dari tadi kamu memperhatikan rantai sepeda.
+Ibu: Iya. Ada yang tidak beres di jalan menuju sekolah; rantai kering setelah kehujanan.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik membersihkan dan melumasinya.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 055 — Dompet tertinggal (2)
+Pelanggan: Ternyata urusan dompet cokelat tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: pemilik baru sadar saat hendak membayar. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa menghubungi warung dan mengecek isinya dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 056 — Paket salah alamat (2)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal paket kecil?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: nama penerima mirip dengan tetangga. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita mengantar paket tanpa membuka segelnya.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 057 — Kucing masuk gudang (2)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan kucing belang di gudang belakang. pintu tertutup dari luar.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin membuka jalan keluar dan menyediakan air.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 058 — Jadwal piket berubah (2)
+Rani: Aku baru sadar ada persoalan kecil tentang jadwal piket.
+Dewi: Jangan-jangan yang di kantor kecil itu?
+Rani: Betul. dua orang mencatat hari berbeda.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menyamakan jadwal di papan.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 059 — Tanaman cabai layu (2)
+Arif: Bagaimana perkembangan urusan pot cabai?
+Bima: Belum selesai. Tadi tanah terlalu basah.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa mengatur ulang penyiraman.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 060 — Kereta terlambat (2)
+Maya: Tadi aku menemukan masalah soal tiket kereta di stasiun.
+Lina: Waduh, apa yang terjadi?
+Maya: pengumuman perubahan jalur. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita memeriksa papan informasi resmi. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 061 — Resep keluarga hilang (2)
+Fajar: Kamu jadi mengurus buku resep itu?
+Doni: Iya, tapi ternyata catatan terselip di antara majalah.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu memotret resep agar tersimpan.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 062 — Kartu akses rusak (2)
+Siska: Aku mau cerita sedikit tentang kartu akses di gedung kantor.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: chip tidak terbaca. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan meminta kartu pengganti.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 063 — Suara aneh kulkas (2)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan kulkas lama?
+Tono: Memangnya kenapa?
+Raka: bagian belakang bergetar. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah memeriksa posisi dan memanggil teknisi bila perlu.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 064 — Baju luntur saat dicuci (2)
+Petugas: Dari tadi kamu memperhatikan kemeja putih.
+Ibu: Iya. Ada yang tidak beres di ruang cuci; pakaian berwarna tercampur.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik memisahkan cucian berikutnya.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 065 — Rute jalan ditutup (2)
+Pelanggan: Ternyata urusan peta perjalanan tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: ada perbaikan jalan mendadak. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa memilih jalur alternatif dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 066 — Kacamata tertinggal (2)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal kacamata baca?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: pemilik baru menyadari saat sampai rumah. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita menghubungi meja informasi.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 067 — Salah kirim pesan (2)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan pesan pribadi di grup keluarga. pesan terkirim ke grup yang keliru.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin mengakui kekeliruan tanpa memperpanjangnya.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 068 — Listrik padam sebentar (2)
+Rani: Aku baru sadar ada persoalan kecil tentang lampu darurat.
+Dewi: Jangan-jangan yang di rumah susun itu?
+Rani: Betul. pemadaman terjadi saat memasak.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memastikan kompor aman.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 069 — Kran menetes (2)
+Arif: Bagaimana perkembangan urusan kran dapur?
+Bima: Belum selesai. Tadi karet sambungan mulai aus.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa menghubungi pemilik rumah.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 070 — Kamera tidak fokus (2)
+Maya: Tadi aku menemukan masalah soal kamera saku di acara sekolah.
+Lina: Waduh, apa yang terjadi?
+Maya: lensa terkena sidik jari. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita membersihkan lensa dengan kain tepat. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 071 — Buku perpustakaan terlambat (2)
+Fajar: Kamu jadi mengurus buku pinjaman itu?
+Doni: Iya, tapi ternyata tanggal pengembalian terlewat.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu bertanya tentang denda dan perpanjangan.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 072 — Bekal tertukar (2)
+Siska: Aku mau cerita sedikit tentang kotak makan di ruang guru.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: dua kotak memiliki bentuk sama. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mengecek label dan mengembalikan.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 073 — Kebun bersama (2)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan lahan kosong?
+Tono: Memangnya kenapa?
+Raka: warga berbeda pendapat soal tanaman. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah membagi petak dan jadwal.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 074 — Kucing takut petasan (2)
+Petugas: Dari tadi kamu memperhatikan hewan peliharaan.
+Ibu: Iya. Ada yang tidak beres di malam tahun baru; suara keras membuatnya bersembunyi.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik menyiapkan ruang tenang.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 075 — Sepatu basah (2)
+Pelanggan: Ternyata urusan sepatu kerja tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: hujan turun sebelum berangkat. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa mengeringkan tanpa panas berlebihan dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 076 — Presentasi mendadak (2)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal bahan presentasi?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: rekan berhalangan hadir. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita membagi bagian yang paling penting.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 077 — Kursi roda di acara (2)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan akses masuk di gedung pertemuan. ramp tertutup barang.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin meminta panitia membuka akses.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 078 — Kue pesanan terlambat (2)
+Rani: Aku baru sadar ada persoalan kecil tentang pesanan kue.
+Dewi: Jangan-jangan yang di toko rumahan itu?
+Rani: Betul. kurir salah membaca alamat.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memberi kabar dan menawarkan solusi.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 079 — Baterai jam habis (2)
+Arif: Bagaimana perkembangan urusan jam dinding?
+Bima: Belum selesai. Tadi jam berhenti saat ujian.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa meminjam jam cadangan.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 080 — Pohon menutupi lampu jalan (2)
+Maya: Tadi aku menemukan masalah soal ranting pohon di gang kecil.
+Lina: Waduh, apa yang terjadi?
+Maya: cahaya lampu terhalang. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita melapor ke pengurus lingkungan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 081 — Bocor di plafon (2)
+Fajar: Kamu jadi mengurus ember penampung itu?
+Doni: Iya, tapi ternyata air muncul setelah hujan deras.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu memotret kerusakan dan melapor.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 082 — Kartu parkir hilang (2)
+Siska: Aku mau cerita sedikit tentang kartu parkir di pusat belanja.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: kartu terselip di kantong lain. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mengikuti prosedur kehilangan.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 083 — Anak belajar naik sepeda (2)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan sepeda kecil?
+Tono: Memangnya kenapa?
+Raka: anak takut melepas pegangan. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah berlatih bertahap di tempat aman.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 084 — Rapat warga sepi (2)
+Petugas: Dari tadi kamu memperhatikan undangan rapat.
+Ibu: Iya. Ada yang tidak beres di balai RT; waktu rapat berbenturan dengan jam kerja.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik mencari waktu yang lebih memungkinkan.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 085 — Kamera ponsel penuh (2)
+Pelanggan: Ternyata urusan ruang penyimpanan tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: banyak video lama tersimpan. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa memindahkan file penting sebelum menghapus dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 086 — Salah paham soal patungan (2)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal catatan pengeluaran?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: jumlah transfer tidak sama. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita membuka rincian dengan tenang.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 087 — Burung jatuh dari sarang (2)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan anak burung di halaman rumah. warga tidak yakin harus menolong bagaimana.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin menghubungi penyelamat satwa setempat.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 088 — Koper terlalu berat (2)
+Rani: Aku baru sadar ada persoalan kecil tentang koper perjalanan.
+Dewi: Jangan-jangan yang di loket bandara itu?
+Rani: Betul. barang bawaan melebihi batas.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memilah barang yang benar-benar perlu.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 089 — Kelas memasak dibatalkan (2)
+Arif: Bagaimana perkembangan urusan jadwal kelas?
+Bima: Belum selesai. Tadi instruktur mendadak sakit.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa menanyakan jadwal pengganti.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 090 — Siaran radio berisik (2)
+Maya: Tadi aku menemukan masalah soal radio tua di bengkel kecil.
+Lina: Waduh, apa yang terjadi?
+Maya: antena longgar. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita memeriksa sambungan antena. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 091 — Kebiasaan terlambat (2)
+Fajar: Kamu jadi mengurus jam keberangkatan itu?
+Doni: Iya, tapi ternyata persiapan selalu molor.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu menetapkan waktu kumpul lebih realistis.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 092 — Kucing tetangga hilang (2)
+Siska: Aku mau cerita sedikit tentang foto kucing di lingkungan rumah.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: kucing belum pulang sejak pagi. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menyebarkan info seperlunya.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 093 — Papan nama toko pudar (2)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan papan nama?
+Tono: Memangnya kenapa?
+Raka: tulisan sulit dibaca malam hari. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah memilih bahan yang tahan cuaca.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 094 — Makanan terlalu asin (2)
+Petugas: Dari tadi kamu memperhatikan sup sayur.
+Ibu: Iya. Ada yang tidak beres di dapur bersama; garam masuk dua kali.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik menyesuaikan rasa tanpa membuang makanan.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 095 — Kartu ucapan terlambat (2)
+Pelanggan: Ternyata urusan kartu ulang tahun tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: kartu tertinggal di laci. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa mengirim pesan tulus lebih dulu dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 096 — Sandal tertukar di masjid (2)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal sandal hitam?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: model dan ukuran serupa. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita menunggu sebentar dan bertanya kepada pengurus.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 097 — Pintu pagar berderit (2)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan engsel pagar di rumah keluarga. bunyi mengganggu saat malam.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin memeriksa engsel pada siang hari.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 098 — Jadwal dokter berubah (2)
+Rani: Aku baru sadar ada persoalan kecil tentang catatan janji.
+Dewi: Jangan-jangan yang di puskesmas itu?
+Rani: Betul. pesan pengingat belum diperbarui.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mengonfirmasi langsung ke fasilitas kesehatan.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 099 — Tenda bocor saat berkemah (2)
+Arif: Bagaimana perkembangan urusan terpal tenda?
+Bima: Belum selesai. Tadi jahitan terkena hujan.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa memindahkan barang dan menambal sementara.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 100 — Lomba memasak kampung (2)
+Maya: Tadi aku menemukan masalah soal resep tradisional di lapangan warga.
+Lina: Waduh, apa yang terjadi?
+Maya: peserta bingung soal aturan penilaian. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita meminta panitia menjelaskan kriteria. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 101 — Payung tertukar di halte (3)
+Ibu: Aku mau cerita sedikit tentang payung biru di halte dekat pasar.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: dua payung terlihat hampir sama. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menitipkan pengumuman kepada petugas.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 102 — Antrean panjang di klinik (3)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan nomor antrean?
+Kasir: Memangnya kenapa?
+Pelanggan: sistem antrean sempat berhenti. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah memastikan urutan kepada petugas.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 103 — Kue gagal mengembang (3)
+Adik: Dari tadi kamu memperhatikan adonan bolu.
+Kakak: Iya. Ada yang tidak beres di dapur rumah; takaran cairan terlalu banyak.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik mencatat perubahan resep.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 104 — Sepeda berdecit (3)
+Guru: Ternyata urusan rantai sepeda tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: rantai kering setelah kehujanan. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa membersihkan dan melumasinya dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 105 — Dompet tertinggal (3)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal dompet cokelat?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: pemilik baru sadar saat hendak membayar. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita menghubungi warung dan mengecek isinya.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 106 — Paket salah alamat (3)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan paket kecil di teras rumah. nama penerima mirip dengan tetangga.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin mengantar paket tanpa membuka segelnya.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 107 — Kucing masuk gudang (3)
+Maya: Aku baru sadar ada persoalan kecil tentang kucing belang.
+Lina: Jangan-jangan yang di gudang belakang itu?
+Maya: Betul. pintu tertutup dari luar.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan membuka jalan keluar dan menyediakan air.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 108 — Jadwal piket berubah (3)
+Fajar: Bagaimana perkembangan urusan jadwal piket?
+Doni: Belum selesai. Tadi dua orang mencatat hari berbeda.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa menyamakan jadwal di papan.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 109 — Tanaman cabai layu (3)
+Siska: Tadi aku menemukan masalah soal pot cabai di balkon kos.
+Nina: Waduh, apa yang terjadi?
+Siska: tanah terlalu basah. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita mengatur ulang penyiraman. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 110 — Kereta terlambat (3)
+Tono: Kamu jadi mengurus tiket kereta itu?
+Raka: Iya, tapi ternyata pengumuman perubahan jalur.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu memeriksa papan informasi resmi.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 111 — Resep keluarga hilang (3)
+Ibu: Aku mau cerita sedikit tentang buku resep di rumah nenek.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: catatan terselip di antara majalah. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memotret resep agar tersimpan.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 112 — Kartu akses rusak (3)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan kartu akses?
+Kasir: Memangnya kenapa?
+Pelanggan: chip tidak terbaca. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah meminta kartu pengganti.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 113 — Suara aneh kulkas (3)
+Adik: Dari tadi kamu memperhatikan kulkas lama.
+Kakak: Iya. Ada yang tidak beres di dapur kontrakan; bagian belakang bergetar.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik memeriksa posisi dan memanggil teknisi bila perlu.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 114 — Baju luntur saat dicuci (3)
+Guru: Ternyata urusan kemeja putih tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: pakaian berwarna tercampur. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa memisahkan cucian berikutnya dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 115 — Rute jalan ditutup (3)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal peta perjalanan?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: ada perbaikan jalan mendadak. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita memilih jalur alternatif.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 116 — Kacamata tertinggal (3)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan kacamata baca di perpustakaan. pemilik baru menyadari saat sampai rumah.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin menghubungi meja informasi.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 117 — Salah kirim pesan (3)
+Maya: Aku baru sadar ada persoalan kecil tentang pesan pribadi.
+Lina: Jangan-jangan yang di grup keluarga itu?
+Maya: Betul. pesan terkirim ke grup yang keliru.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mengakui kekeliruan tanpa memperpanjangnya.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 118 — Listrik padam sebentar (3)
+Fajar: Bagaimana perkembangan urusan lampu darurat?
+Doni: Belum selesai. Tadi pemadaman terjadi saat memasak.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa memastikan kompor aman.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 119 — Kran menetes (3)
+Siska: Tadi aku menemukan masalah soal kran dapur di rumah sewa.
+Nina: Waduh, apa yang terjadi?
+Siska: karet sambungan mulai aus. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita menghubungi pemilik rumah. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 120 — Kamera tidak fokus (3)
+Tono: Kamu jadi mengurus kamera saku itu?
+Raka: Iya, tapi ternyata lensa terkena sidik jari.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu membersihkan lensa dengan kain tepat.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 121 — Buku perpustakaan terlambat (3)
+Ibu: Aku mau cerita sedikit tentang buku pinjaman di perpustakaan umum.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: tanggal pengembalian terlewat. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan bertanya tentang denda dan perpanjangan.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 122 — Bekal tertukar (3)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan kotak makan?
+Kasir: Memangnya kenapa?
+Pelanggan: dua kotak memiliki bentuk sama. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah mengecek label dan mengembalikan.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 123 — Kebun bersama (3)
+Adik: Dari tadi kamu memperhatikan lahan kosong.
+Kakak: Iya. Ada yang tidak beres di kompleks perumahan; warga berbeda pendapat soal tanaman.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik membagi petak dan jadwal.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 124 — Kucing takut petasan (3)
+Guru: Ternyata urusan hewan peliharaan tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: suara keras membuatnya bersembunyi. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa menyiapkan ruang tenang dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 125 — Sepatu basah (3)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal sepatu kerja?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: hujan turun sebelum berangkat. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita mengeringkan tanpa panas berlebihan.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 126 — Presentasi mendadak (3)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan bahan presentasi di ruang rapat. rekan berhalangan hadir.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin membagi bagian yang paling penting.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 127 — Kursi roda di acara (3)
+Maya: Aku baru sadar ada persoalan kecil tentang akses masuk.
+Lina: Jangan-jangan yang di gedung pertemuan itu?
+Maya: Betul. ramp tertutup barang.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan meminta panitia membuka akses.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 128 — Kue pesanan terlambat (3)
+Fajar: Bagaimana perkembangan urusan pesanan kue?
+Doni: Belum selesai. Tadi kurir salah membaca alamat.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa memberi kabar dan menawarkan solusi.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 129 — Baterai jam habis (3)
+Siska: Tadi aku menemukan masalah soal jam dinding di ruang kelas.
+Nina: Waduh, apa yang terjadi?
+Siska: jam berhenti saat ujian. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita meminjam jam cadangan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 130 — Pohon menutupi lampu jalan (3)
+Tono: Kamu jadi mengurus ranting pohon itu?
+Raka: Iya, tapi ternyata cahaya lampu terhalang.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu melapor ke pengurus lingkungan.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 131 — Bocor di plafon (3)
+Ibu: Aku mau cerita sedikit tentang ember penampung di kamar tidur.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: air muncul setelah hujan deras. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memotret kerusakan dan melapor.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 132 — Kartu parkir hilang (3)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan kartu parkir?
+Kasir: Memangnya kenapa?
+Pelanggan: kartu terselip di kantong lain. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah mengikuti prosedur kehilangan.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 133 — Anak belajar naik sepeda (3)
+Adik: Dari tadi kamu memperhatikan sepeda kecil.
+Kakak: Iya. Ada yang tidak beres di lapangan; anak takut melepas pegangan.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik berlatih bertahap di tempat aman.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 134 — Rapat warga sepi (3)
+Guru: Ternyata urusan undangan rapat tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: waktu rapat berbenturan dengan jam kerja. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa mencari waktu yang lebih memungkinkan dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 135 — Kamera ponsel penuh (3)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal ruang penyimpanan?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: banyak video lama tersimpan. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita memindahkan file penting sebelum menghapus.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 136 — Salah paham soal patungan (3)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan catatan pengeluaran di makan bersama. jumlah transfer tidak sama.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin membuka rincian dengan tenang.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 137 — Burung jatuh dari sarang (3)
+Maya: Aku baru sadar ada persoalan kecil tentang anak burung.
+Lina: Jangan-jangan yang di halaman rumah itu?
+Maya: Betul. warga tidak yakin harus menolong bagaimana.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menghubungi penyelamat satwa setempat.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 138 — Koper terlalu berat (3)
+Fajar: Bagaimana perkembangan urusan koper perjalanan?
+Doni: Belum selesai. Tadi barang bawaan melebihi batas.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa memilah barang yang benar-benar perlu.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 139 — Kelas memasak dibatalkan (3)
+Siska: Tadi aku menemukan masalah soal jadwal kelas di balai komunitas.
+Nina: Waduh, apa yang terjadi?
+Siska: instruktur mendadak sakit. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita menanyakan jadwal pengganti. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 140 — Siaran radio berisik (3)
+Tono: Kamu jadi mengurus radio tua itu?
+Raka: Iya, tapi ternyata antena longgar.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu memeriksa sambungan antena.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 141 — Kebiasaan terlambat (3)
+Ibu: Aku mau cerita sedikit tentang jam keberangkatan di kelompok pendaki.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: persiapan selalu molor. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menetapkan waktu kumpul lebih realistis.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 142 — Kucing tetangga hilang (3)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan foto kucing?
+Kasir: Memangnya kenapa?
+Pelanggan: kucing belum pulang sejak pagi. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah menyebarkan info seperlunya.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 143 — Papan nama toko pudar (3)
+Adik: Dari tadi kamu memperhatikan papan nama.
+Kakak: Iya. Ada yang tidak beres di jalan utama; tulisan sulit dibaca malam hari.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik memilih bahan yang tahan cuaca.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 144 — Makanan terlalu asin (3)
+Guru: Ternyata urusan sup sayur tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: garam masuk dua kali. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa menyesuaikan rasa tanpa membuang makanan dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 145 — Kartu ucapan terlambat (3)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal kartu ulang tahun?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: kartu tertinggal di laci. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita mengirim pesan tulus lebih dulu.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 146 — Sandal tertukar di masjid (3)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan sandal hitam di teras masjid. model dan ukuran serupa.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin menunggu sebentar dan bertanya kepada pengurus.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 147 — Pintu pagar berderit (3)
+Maya: Aku baru sadar ada persoalan kecil tentang engsel pagar.
+Lina: Jangan-jangan yang di rumah keluarga itu?
+Maya: Betul. bunyi mengganggu saat malam.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memeriksa engsel pada siang hari.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 148 — Jadwal dokter berubah (3)
+Fajar: Bagaimana perkembangan urusan catatan janji?
+Doni: Belum selesai. Tadi pesan pengingat belum diperbarui.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa mengonfirmasi langsung ke fasilitas kesehatan.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 149 — Tenda bocor saat berkemah (3)
+Siska: Tadi aku menemukan masalah soal terpal tenda di area perkemahan.
+Nina: Waduh, apa yang terjadi?
+Siska: jahitan terkena hujan. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita memindahkan barang dan menambal sementara. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 150 — Lomba memasak kampung (3)
+Tono: Kamu jadi mengurus resep tradisional itu?
+Raka: Iya, tapi ternyata peserta bingung soal aturan penilaian.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu meminta panitia menjelaskan kriteria.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 151 — Payung tertukar di halte (4)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan payung biru?
+Orang tua: Memangnya kenapa?
+Guru: dua payung terlihat hampir sama. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah menitipkan pengumuman kepada petugas.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 152 — Antrean panjang di klinik (4)
+Dewi: Dari tadi kamu memperhatikan nomor antrean.
+Rani: Iya. Ada yang tidak beres di klinik lingkungan; sistem antrean sempat berhenti.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik memastikan urutan kepada petugas.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 153 — Kue gagal mengembang (4)
+Bima: Ternyata urusan adonan bolu tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: takaran cairan terlalu banyak. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa mencatat perubahan resep dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 154 — Sepeda berdecit (4)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal rantai sepeda?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: rantai kering setelah kehujanan. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita membersihkan dan melumasinya.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 155 — Dompet tertinggal (4)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan dompet cokelat di warung makan. pemilik baru sadar saat hendak membayar.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin menghubungi warung dan mengecek isinya.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 156 — Paket salah alamat (4)
+Siska: Aku baru sadar ada persoalan kecil tentang paket kecil.
+Nina: Jangan-jangan yang di teras rumah itu?
+Siska: Betul. nama penerima mirip dengan tetangga.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mengantar paket tanpa membuka segelnya.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 157 — Kucing masuk gudang (4)
+Tono: Bagaimana perkembangan urusan kucing belang?
+Raka: Belum selesai. Tadi pintu tertutup dari luar.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa membuka jalan keluar dan menyediakan air.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 158 — Jadwal piket berubah (4)
+Ibu: Tadi aku menemukan masalah soal jadwal piket di kantor kecil.
+Petugas: Waduh, apa yang terjadi?
+Ibu: dua orang mencatat hari berbeda. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita menyamakan jadwal di papan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 159 — Tanaman cabai layu (4)
+Kasir: Kamu jadi mengurus pot cabai itu?
+Pelanggan: Iya, tapi ternyata tanah terlalu basah.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu mengatur ulang penyiraman.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 160 — Kereta terlambat (4)
+Kakak: Aku mau cerita sedikit tentang tiket kereta di stasiun.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: pengumuman perubahan jalur. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memeriksa papan informasi resmi.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 161 — Resep keluarga hilang (4)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan buku resep?
+Orang tua: Memangnya kenapa?
+Guru: catatan terselip di antara majalah. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah memotret resep agar tersimpan.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 162 — Kartu akses rusak (4)
+Dewi: Dari tadi kamu memperhatikan kartu akses.
+Rani: Iya. Ada yang tidak beres di gedung kantor; chip tidak terbaca.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik meminta kartu pengganti.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 163 — Suara aneh kulkas (4)
+Bima: Ternyata urusan kulkas lama tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: bagian belakang bergetar. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa memeriksa posisi dan memanggil teknisi bila perlu dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 164 — Baju luntur saat dicuci (4)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal kemeja putih?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: pakaian berwarna tercampur. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita memisahkan cucian berikutnya.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 165 — Rute jalan ditutup (4)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan peta perjalanan di pusat kota. ada perbaikan jalan mendadak.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin memilih jalur alternatif.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 166 — Kacamata tertinggal (4)
+Siska: Aku baru sadar ada persoalan kecil tentang kacamata baca.
+Nina: Jangan-jangan yang di perpustakaan itu?
+Siska: Betul. pemilik baru menyadari saat sampai rumah.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menghubungi meja informasi.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 167 — Salah kirim pesan (4)
+Tono: Bagaimana perkembangan urusan pesan pribadi?
+Raka: Belum selesai. Tadi pesan terkirim ke grup yang keliru.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa mengakui kekeliruan tanpa memperpanjangnya.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 168 — Listrik padam sebentar (4)
+Ibu: Tadi aku menemukan masalah soal lampu darurat di rumah susun.
+Petugas: Waduh, apa yang terjadi?
+Ibu: pemadaman terjadi saat memasak. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita memastikan kompor aman. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 169 — Kran menetes (4)
+Kasir: Kamu jadi mengurus kran dapur itu?
+Pelanggan: Iya, tapi ternyata karet sambungan mulai aus.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu menghubungi pemilik rumah.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 170 — Kamera tidak fokus (4)
+Kakak: Aku mau cerita sedikit tentang kamera saku di acara sekolah.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: lensa terkena sidik jari. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan membersihkan lensa dengan kain tepat.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 171 — Buku perpustakaan terlambat (4)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan buku pinjaman?
+Orang tua: Memangnya kenapa?
+Guru: tanggal pengembalian terlewat. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah bertanya tentang denda dan perpanjangan.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 172 — Bekal tertukar (4)
+Dewi: Dari tadi kamu memperhatikan kotak makan.
+Rani: Iya. Ada yang tidak beres di ruang guru; dua kotak memiliki bentuk sama.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik mengecek label dan mengembalikan.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 173 — Kebun bersama (4)
+Bima: Ternyata urusan lahan kosong tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: warga berbeda pendapat soal tanaman. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa membagi petak dan jadwal dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 174 — Kucing takut petasan (4)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal hewan peliharaan?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: suara keras membuatnya bersembunyi. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita menyiapkan ruang tenang.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 175 — Sepatu basah (4)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan sepatu kerja di teras kantor. hujan turun sebelum berangkat.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin mengeringkan tanpa panas berlebihan.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 176 — Presentasi mendadak (4)
+Siska: Aku baru sadar ada persoalan kecil tentang bahan presentasi.
+Nina: Jangan-jangan yang di ruang rapat itu?
+Siska: Betul. rekan berhalangan hadir.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan membagi bagian yang paling penting.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 177 — Kursi roda di acara (4)
+Tono: Bagaimana perkembangan urusan akses masuk?
+Raka: Belum selesai. Tadi ramp tertutup barang.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa meminta panitia membuka akses.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 178 — Kue pesanan terlambat (4)
+Ibu: Tadi aku menemukan masalah soal pesanan kue di toko rumahan.
+Petugas: Waduh, apa yang terjadi?
+Ibu: kurir salah membaca alamat. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita memberi kabar dan menawarkan solusi. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 179 — Baterai jam habis (4)
+Kasir: Kamu jadi mengurus jam dinding itu?
+Pelanggan: Iya, tapi ternyata jam berhenti saat ujian.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu meminjam jam cadangan.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 180 — Pohon menutupi lampu jalan (4)
+Kakak: Aku mau cerita sedikit tentang ranting pohon di gang kecil.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: cahaya lampu terhalang. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan melapor ke pengurus lingkungan.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 181 — Bocor di plafon (4)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan ember penampung?
+Orang tua: Memangnya kenapa?
+Guru: air muncul setelah hujan deras. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah memotret kerusakan dan melapor.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 182 — Kartu parkir hilang (4)
+Dewi: Dari tadi kamu memperhatikan kartu parkir.
+Rani: Iya. Ada yang tidak beres di pusat belanja; kartu terselip di kantong lain.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik mengikuti prosedur kehilangan.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 183 — Anak belajar naik sepeda (4)
+Bima: Ternyata urusan sepeda kecil tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: anak takut melepas pegangan. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa berlatih bertahap di tempat aman dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 184 — Rapat warga sepi (4)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal undangan rapat?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: waktu rapat berbenturan dengan jam kerja. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita mencari waktu yang lebih memungkinkan.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 185 — Kamera ponsel penuh (4)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan ruang penyimpanan di perjalanan keluarga. banyak video lama tersimpan.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin memindahkan file penting sebelum menghapus.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 186 — Salah paham soal patungan (4)
+Siska: Aku baru sadar ada persoalan kecil tentang catatan pengeluaran.
+Nina: Jangan-jangan yang di makan bersama itu?
+Siska: Betul. jumlah transfer tidak sama.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan membuka rincian dengan tenang.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 187 — Burung jatuh dari sarang (4)
+Tono: Bagaimana perkembangan urusan anak burung?
+Raka: Belum selesai. Tadi warga tidak yakin harus menolong bagaimana.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa menghubungi penyelamat satwa setempat.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 188 — Koper terlalu berat (4)
+Ibu: Tadi aku menemukan masalah soal koper perjalanan di loket bandara.
+Petugas: Waduh, apa yang terjadi?
+Ibu: barang bawaan melebihi batas. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita memilah barang yang benar-benar perlu. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 189 — Kelas memasak dibatalkan (4)
+Kasir: Kamu jadi mengurus jadwal kelas itu?
+Pelanggan: Iya, tapi ternyata instruktur mendadak sakit.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu menanyakan jadwal pengganti.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 190 — Siaran radio berisik (4)
+Kakak: Aku mau cerita sedikit tentang radio tua di bengkel kecil.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: antena longgar. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memeriksa sambungan antena.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 191 — Kebiasaan terlambat (4)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan jam keberangkatan?
+Orang tua: Memangnya kenapa?
+Guru: persiapan selalu molor. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah menetapkan waktu kumpul lebih realistis.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 192 — Kucing tetangga hilang (4)
+Dewi: Dari tadi kamu memperhatikan foto kucing.
+Rani: Iya. Ada yang tidak beres di lingkungan rumah; kucing belum pulang sejak pagi.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik menyebarkan info seperlunya.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 193 — Papan nama toko pudar (4)
+Bima: Ternyata urusan papan nama tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: tulisan sulit dibaca malam hari. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa memilih bahan yang tahan cuaca dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 194 — Makanan terlalu asin (4)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal sup sayur?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: garam masuk dua kali. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita menyesuaikan rasa tanpa membuang makanan.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 195 — Kartu ucapan terlambat (4)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan kartu ulang tahun di meja kerja. kartu tertinggal di laci.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin mengirim pesan tulus lebih dulu.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 196 — Sandal tertukar di masjid (4)
+Siska: Aku baru sadar ada persoalan kecil tentang sandal hitam.
+Nina: Jangan-jangan yang di teras masjid itu?
+Siska: Betul. model dan ukuran serupa.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menunggu sebentar dan bertanya kepada pengurus.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 197 — Pintu pagar berderit (4)
+Tono: Bagaimana perkembangan urusan engsel pagar?
+Raka: Belum selesai. Tadi bunyi mengganggu saat malam.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa memeriksa engsel pada siang hari.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 198 — Jadwal dokter berubah (4)
+Ibu: Tadi aku menemukan masalah soal catatan janji di puskesmas.
+Petugas: Waduh, apa yang terjadi?
+Ibu: pesan pengingat belum diperbarui. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita mengonfirmasi langsung ke fasilitas kesehatan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 199 — Tenda bocor saat berkemah (4)
+Kasir: Kamu jadi mengurus terpal tenda itu?
+Pelanggan: Iya, tapi ternyata jahitan terkena hujan.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu memindahkan barang dan menambal sementara.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 200 — Lomba memasak kampung (4)
+Kakak: Aku mau cerita sedikit tentang resep tradisional di lapangan warga.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: peserta bingung soal aturan penilaian. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan meminta panitia menjelaskan kriteria.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 201 — Payung tertukar di halte (5)
+Lina: Dari tadi kamu memperhatikan payung biru.
+Maya: Iya. Ada yang tidak beres di halte dekat pasar; dua payung terlihat hampir sama.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik menitipkan pengumuman kepada petugas.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 202 — Antrean panjang di klinik (5)
+Doni: Ternyata urusan nomor antrean tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: sistem antrean sempat berhenti. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa memastikan urutan kepada petugas dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 203 — Kue gagal mengembang (5)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal adonan bolu?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: takaran cairan terlalu banyak. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita mencatat perubahan resep.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 204 — Sepeda berdecit (5)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan rantai sepeda di jalan menuju sekolah. rantai kering setelah kehujanan.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin membersihkan dan melumasinya.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 205 — Dompet tertinggal (5)
+Ibu: Aku baru sadar ada persoalan kecil tentang dompet cokelat.
+Petugas: Jangan-jangan yang di warung makan itu?
+Ibu: Betul. pemilik baru sadar saat hendak membayar.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menghubungi warung dan mengecek isinya.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 206 — Paket salah alamat (5)
+Kasir: Bagaimana perkembangan urusan paket kecil?
+Pelanggan: Belum selesai. Tadi nama penerima mirip dengan tetangga.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa mengantar paket tanpa membuka segelnya.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 207 — Kucing masuk gudang (5)
+Kakak: Tadi aku menemukan masalah soal kucing belang di gudang belakang.
+Adik: Waduh, apa yang terjadi?
+Kakak: pintu tertutup dari luar. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita membuka jalan keluar dan menyediakan air. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 208 — Jadwal piket berubah (5)
+Orang tua: Kamu jadi mengurus jadwal piket itu?
+Guru: Iya, tapi ternyata dua orang mencatat hari berbeda.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu menyamakan jadwal di papan.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 209 — Tanaman cabai layu (5)
+Rani: Aku mau cerita sedikit tentang pot cabai di balkon kos.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: tanah terlalu basah. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mengatur ulang penyiraman.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 210 — Kereta terlambat (5)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan tiket kereta?
+Arif: Memangnya kenapa?
+Bima: pengumuman perubahan jalur. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah memeriksa papan informasi resmi.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 211 — Resep keluarga hilang (5)
+Lina: Dari tadi kamu memperhatikan buku resep.
+Maya: Iya. Ada yang tidak beres di rumah nenek; catatan terselip di antara majalah.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik memotret resep agar tersimpan.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 212 — Kartu akses rusak (5)
+Doni: Ternyata urusan kartu akses tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: chip tidak terbaca. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa meminta kartu pengganti dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 213 — Suara aneh kulkas (5)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal kulkas lama?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: bagian belakang bergetar. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita memeriksa posisi dan memanggil teknisi bila perlu.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 214 — Baju luntur saat dicuci (5)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan kemeja putih di ruang cuci. pakaian berwarna tercampur.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin memisahkan cucian berikutnya.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 215 — Rute jalan ditutup (5)
+Ibu: Aku baru sadar ada persoalan kecil tentang peta perjalanan.
+Petugas: Jangan-jangan yang di pusat kota itu?
+Ibu: Betul. ada perbaikan jalan mendadak.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memilih jalur alternatif.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 216 — Kacamata tertinggal (5)
+Kasir: Bagaimana perkembangan urusan kacamata baca?
+Pelanggan: Belum selesai. Tadi pemilik baru menyadari saat sampai rumah.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa menghubungi meja informasi.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 217 — Salah kirim pesan (5)
+Kakak: Tadi aku menemukan masalah soal pesan pribadi di grup keluarga.
+Adik: Waduh, apa yang terjadi?
+Kakak: pesan terkirim ke grup yang keliru. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita mengakui kekeliruan tanpa memperpanjangnya. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 218 — Listrik padam sebentar (5)
+Orang tua: Kamu jadi mengurus lampu darurat itu?
+Guru: Iya, tapi ternyata pemadaman terjadi saat memasak.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu memastikan kompor aman.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 219 — Kran menetes (5)
+Rani: Aku mau cerita sedikit tentang kran dapur di rumah sewa.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: karet sambungan mulai aus. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menghubungi pemilik rumah.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 220 — Kamera tidak fokus (5)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan kamera saku?
+Arif: Memangnya kenapa?
+Bima: lensa terkena sidik jari. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah membersihkan lensa dengan kain tepat.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 221 — Buku perpustakaan terlambat (5)
+Lina: Dari tadi kamu memperhatikan buku pinjaman.
+Maya: Iya. Ada yang tidak beres di perpustakaan umum; tanggal pengembalian terlewat.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik bertanya tentang denda dan perpanjangan.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 222 — Bekal tertukar (5)
+Doni: Ternyata urusan kotak makan tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: dua kotak memiliki bentuk sama. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa mengecek label dan mengembalikan dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 223 — Kebun bersama (5)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal lahan kosong?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: warga berbeda pendapat soal tanaman. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita membagi petak dan jadwal.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 224 — Kucing takut petasan (5)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan hewan peliharaan di malam tahun baru. suara keras membuatnya bersembunyi.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin menyiapkan ruang tenang.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 225 — Sepatu basah (5)
+Ibu: Aku baru sadar ada persoalan kecil tentang sepatu kerja.
+Petugas: Jangan-jangan yang di teras kantor itu?
+Ibu: Betul. hujan turun sebelum berangkat.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mengeringkan tanpa panas berlebihan.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 226 — Presentasi mendadak (5)
+Kasir: Bagaimana perkembangan urusan bahan presentasi?
+Pelanggan: Belum selesai. Tadi rekan berhalangan hadir.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa membagi bagian yang paling penting.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 227 — Kursi roda di acara (5)
+Kakak: Tadi aku menemukan masalah soal akses masuk di gedung pertemuan.
+Adik: Waduh, apa yang terjadi?
+Kakak: ramp tertutup barang. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita meminta panitia membuka akses. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 228 — Kue pesanan terlambat (5)
+Orang tua: Kamu jadi mengurus pesanan kue itu?
+Guru: Iya, tapi ternyata kurir salah membaca alamat.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu memberi kabar dan menawarkan solusi.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 229 — Baterai jam habis (5)
+Rani: Aku mau cerita sedikit tentang jam dinding di ruang kelas.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: jam berhenti saat ujian. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan meminjam jam cadangan.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 230 — Pohon menutupi lampu jalan (5)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan ranting pohon?
+Arif: Memangnya kenapa?
+Bima: cahaya lampu terhalang. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah melapor ke pengurus lingkungan.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 231 — Bocor di plafon (5)
+Lina: Dari tadi kamu memperhatikan ember penampung.
+Maya: Iya. Ada yang tidak beres di kamar tidur; air muncul setelah hujan deras.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik memotret kerusakan dan melapor.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 232 — Kartu parkir hilang (5)
+Doni: Ternyata urusan kartu parkir tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: kartu terselip di kantong lain. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa mengikuti prosedur kehilangan dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 233 — Anak belajar naik sepeda (5)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal sepeda kecil?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: anak takut melepas pegangan. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita berlatih bertahap di tempat aman.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 234 — Rapat warga sepi (5)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan undangan rapat di balai RT. waktu rapat berbenturan dengan jam kerja.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin mencari waktu yang lebih memungkinkan.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 235 — Kamera ponsel penuh (5)
+Ibu: Aku baru sadar ada persoalan kecil tentang ruang penyimpanan.
+Petugas: Jangan-jangan yang di perjalanan keluarga itu?
+Ibu: Betul. banyak video lama tersimpan.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memindahkan file penting sebelum menghapus.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 236 — Salah paham soal patungan (5)
+Kasir: Bagaimana perkembangan urusan catatan pengeluaran?
+Pelanggan: Belum selesai. Tadi jumlah transfer tidak sama.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa membuka rincian dengan tenang.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 237 — Burung jatuh dari sarang (5)
+Kakak: Tadi aku menemukan masalah soal anak burung di halaman rumah.
+Adik: Waduh, apa yang terjadi?
+Kakak: warga tidak yakin harus menolong bagaimana. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita menghubungi penyelamat satwa setempat. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 238 — Koper terlalu berat (5)
+Orang tua: Kamu jadi mengurus koper perjalanan itu?
+Guru: Iya, tapi ternyata barang bawaan melebihi batas.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu memilah barang yang benar-benar perlu.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 239 — Kelas memasak dibatalkan (5)
+Rani: Aku mau cerita sedikit tentang jadwal kelas di balai komunitas.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: instruktur mendadak sakit. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menanyakan jadwal pengganti.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 240 — Siaran radio berisik (5)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan radio tua?
+Arif: Memangnya kenapa?
+Bima: antena longgar. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah memeriksa sambungan antena.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 241 — Kebiasaan terlambat (5)
+Lina: Dari tadi kamu memperhatikan jam keberangkatan.
+Maya: Iya. Ada yang tidak beres di kelompok pendaki; persiapan selalu molor.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik menetapkan waktu kumpul lebih realistis.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 242 — Kucing tetangga hilang (5)
+Doni: Ternyata urusan foto kucing tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: kucing belum pulang sejak pagi. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa menyebarkan info seperlunya dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 243 — Papan nama toko pudar (5)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal papan nama?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: tulisan sulit dibaca malam hari. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita memilih bahan yang tahan cuaca.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 244 — Makanan terlalu asin (5)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan sup sayur di dapur bersama. garam masuk dua kali.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin menyesuaikan rasa tanpa membuang makanan.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 245 — Kartu ucapan terlambat (5)
+Ibu: Aku baru sadar ada persoalan kecil tentang kartu ulang tahun.
+Petugas: Jangan-jangan yang di meja kerja itu?
+Ibu: Betul. kartu tertinggal di laci.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mengirim pesan tulus lebih dulu.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 246 — Sandal tertukar di masjid (5)
+Kasir: Bagaimana perkembangan urusan sandal hitam?
+Pelanggan: Belum selesai. Tadi model dan ukuran serupa.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa menunggu sebentar dan bertanya kepada pengurus.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 247 — Pintu pagar berderit (5)
+Kakak: Tadi aku menemukan masalah soal engsel pagar di rumah keluarga.
+Adik: Waduh, apa yang terjadi?
+Kakak: bunyi mengganggu saat malam. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita memeriksa engsel pada siang hari. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 248 — Jadwal dokter berubah (5)
+Orang tua: Kamu jadi mengurus catatan janji itu?
+Guru: Iya, tapi ternyata pesan pengingat belum diperbarui.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu mengonfirmasi langsung ke fasilitas kesehatan.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 249 — Tenda bocor saat berkemah (5)
+Rani: Aku mau cerita sedikit tentang terpal tenda di area perkemahan.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: jahitan terkena hujan. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memindahkan barang dan menambal sementara.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 250 — Lomba memasak kampung (5)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan resep tradisional?
+Arif: Memangnya kenapa?
+Bima: peserta bingung soal aturan penilaian. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah meminta panitia menjelaskan kriteria.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 251 — Payung tertukar di halte (6)
+Raka: Ternyata urusan payung biru tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: dua payung terlihat hampir sama. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa menitipkan pengumuman kepada petugas dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 252 — Antrean panjang di klinik (6)
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal nomor antrean?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: sistem antrean sempat berhenti. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita memastikan urutan kepada petugas.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 253 — Kue gagal mengembang (6)
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan adonan bolu di dapur rumah. takaran cairan terlalu banyak.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin mencatat perubahan resep.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 254 — Sepeda berdecit (6)
+Kakak: Aku baru sadar ada persoalan kecil tentang rantai sepeda.
+Adik: Jangan-jangan yang di jalan menuju sekolah itu?
+Kakak: Betul. rantai kering setelah kehujanan.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan membersihkan dan melumasinya.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 255 — Dompet tertinggal (6)
+Orang tua: Bagaimana perkembangan urusan dompet cokelat?
+Guru: Belum selesai. Tadi pemilik baru sadar saat hendak membayar.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa menghubungi warung dan mengecek isinya.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 256 — Paket salah alamat (6)
+Rani: Tadi aku menemukan masalah soal paket kecil di teras rumah.
+Dewi: Waduh, apa yang terjadi?
+Rani: nama penerima mirip dengan tetangga. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita mengantar paket tanpa membuka segelnya. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 257 — Kucing masuk gudang (6)
+Arif: Kamu jadi mengurus kucing belang itu?
+Bima: Iya, tapi ternyata pintu tertutup dari luar.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu membuka jalan keluar dan menyediakan air.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 258 — Jadwal piket berubah (6)
+Maya: Aku mau cerita sedikit tentang jadwal piket di kantor kecil.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: dua orang mencatat hari berbeda. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menyamakan jadwal di papan.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 259 — Tanaman cabai layu (6)
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan pot cabai?
+Fajar: Memangnya kenapa?
+Doni: tanah terlalu basah. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah mengatur ulang penyiraman.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 260 — Kereta terlambat (6)
+Nina: Dari tadi kamu memperhatikan tiket kereta.
+Siska: Iya. Ada yang tidak beres di stasiun; pengumuman perubahan jalur.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik memeriksa papan informasi resmi.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 261 — Resep keluarga hilang (6)
+Raka: Ternyata urusan buku resep tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: catatan terselip di antara majalah. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa memotret resep agar tersimpan dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 262 — Kartu akses rusak (6)
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal kartu akses?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: chip tidak terbaca. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita meminta kartu pengganti.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 263 — Suara aneh kulkas (6)
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan kulkas lama di dapur kontrakan. bagian belakang bergetar.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin memeriksa posisi dan memanggil teknisi bila perlu.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 264 — Baju luntur saat dicuci (6)
+Kakak: Aku baru sadar ada persoalan kecil tentang kemeja putih.
+Adik: Jangan-jangan yang di ruang cuci itu?
+Kakak: Betul. pakaian berwarna tercampur.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memisahkan cucian berikutnya.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 265 — Rute jalan ditutup (6)
+Orang tua: Bagaimana perkembangan urusan peta perjalanan?
+Guru: Belum selesai. Tadi ada perbaikan jalan mendadak.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa memilih jalur alternatif.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 266 — Kacamata tertinggal (6)
+Rani: Tadi aku menemukan masalah soal kacamata baca di perpustakaan.
+Dewi: Waduh, apa yang terjadi?
+Rani: pemilik baru menyadari saat sampai rumah. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita menghubungi meja informasi. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 267 — Salah kirim pesan (6)
+Arif: Kamu jadi mengurus pesan pribadi itu?
+Bima: Iya, tapi ternyata pesan terkirim ke grup yang keliru.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu mengakui kekeliruan tanpa memperpanjangnya.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 268 — Listrik padam sebentar (6)
+Maya: Aku mau cerita sedikit tentang lampu darurat di rumah susun.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: pemadaman terjadi saat memasak. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memastikan kompor aman.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 269 — Kran menetes (6)
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan kran dapur?
+Fajar: Memangnya kenapa?
+Doni: karet sambungan mulai aus. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah menghubungi pemilik rumah.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 270 — Kamera tidak fokus (6)
+Nina: Dari tadi kamu memperhatikan kamera saku.
+Siska: Iya. Ada yang tidak beres di acara sekolah; lensa terkena sidik jari.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik membersihkan lensa dengan kain tepat.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 271 — Buku perpustakaan terlambat (6)
+Raka: Ternyata urusan buku pinjaman tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: tanggal pengembalian terlewat. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa bertanya tentang denda dan perpanjangan dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 272 — Bekal tertukar (6)
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal kotak makan?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: dua kotak memiliki bentuk sama. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita mengecek label dan mengembalikan.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 273 — Kebun bersama (6)
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan lahan kosong di kompleks perumahan. warga berbeda pendapat soal tanaman.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin membagi petak dan jadwal.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 274 — Kucing takut petasan (6)
+Kakak: Aku baru sadar ada persoalan kecil tentang hewan peliharaan.
+Adik: Jangan-jangan yang di malam tahun baru itu?
+Kakak: Betul. suara keras membuatnya bersembunyi.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menyiapkan ruang tenang.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 275 — Sepatu basah (6)
+Orang tua: Bagaimana perkembangan urusan sepatu kerja?
+Guru: Belum selesai. Tadi hujan turun sebelum berangkat.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa mengeringkan tanpa panas berlebihan.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 276 — Presentasi mendadak (6)
+Rani: Tadi aku menemukan masalah soal bahan presentasi di ruang rapat.
+Dewi: Waduh, apa yang terjadi?
+Rani: rekan berhalangan hadir. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita membagi bagian yang paling penting. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 277 — Kursi roda di acara (6)
+Arif: Kamu jadi mengurus akses masuk itu?
+Bima: Iya, tapi ternyata ramp tertutup barang.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu meminta panitia membuka akses.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 278 — Kue pesanan terlambat (6)
+Maya: Aku mau cerita sedikit tentang pesanan kue di toko rumahan.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: kurir salah membaca alamat. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memberi kabar dan menawarkan solusi.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 279 — Baterai jam habis (6)
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan jam dinding?
+Fajar: Memangnya kenapa?
+Doni: jam berhenti saat ujian. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah meminjam jam cadangan.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 280 — Pohon menutupi lampu jalan (6)
+Nina: Dari tadi kamu memperhatikan ranting pohon.
+Siska: Iya. Ada yang tidak beres di gang kecil; cahaya lampu terhalang.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik melapor ke pengurus lingkungan.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 281 — Bocor di plafon (6)
+Raka: Ternyata urusan ember penampung tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: air muncul setelah hujan deras. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa memotret kerusakan dan melapor dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 282 — Kartu parkir hilang (6)
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal kartu parkir?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: kartu terselip di kantong lain. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita mengikuti prosedur kehilangan.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 283 — Anak belajar naik sepeda (6)
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan sepeda kecil di lapangan. anak takut melepas pegangan.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin berlatih bertahap di tempat aman.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 284 — Rapat warga sepi (6)
+Kakak: Aku baru sadar ada persoalan kecil tentang undangan rapat.
+Adik: Jangan-jangan yang di balai RT itu?
+Kakak: Betul. waktu rapat berbenturan dengan jam kerja.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mencari waktu yang lebih memungkinkan.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 285 — Kamera ponsel penuh (6)
+Orang tua: Bagaimana perkembangan urusan ruang penyimpanan?
+Guru: Belum selesai. Tadi banyak video lama tersimpan.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa memindahkan file penting sebelum menghapus.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 286 — Salah paham soal patungan (6)
+Rani: Tadi aku menemukan masalah soal catatan pengeluaran di makan bersama.
+Dewi: Waduh, apa yang terjadi?
+Rani: jumlah transfer tidak sama. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita membuka rincian dengan tenang. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 287 — Burung jatuh dari sarang (6)
+Arif: Kamu jadi mengurus anak burung itu?
+Bima: Iya, tapi ternyata warga tidak yakin harus menolong bagaimana.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu menghubungi penyelamat satwa setempat.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 288 — Koper terlalu berat (6)
+Maya: Aku mau cerita sedikit tentang koper perjalanan di loket bandara.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: barang bawaan melebihi batas. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memilah barang yang benar-benar perlu.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 289 — Kelas memasak dibatalkan (6)
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan jadwal kelas?
+Fajar: Memangnya kenapa?
+Doni: instruktur mendadak sakit. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah menanyakan jadwal pengganti.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 290 — Siaran radio berisik (6)
+Nina: Dari tadi kamu memperhatikan radio tua.
+Siska: Iya. Ada yang tidak beres di bengkel kecil; antena longgar.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik memeriksa sambungan antena.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 291 — Kebiasaan terlambat (6)
+Raka: Ternyata urusan jam keberangkatan tidak sesederhana yang kubayangkan.
+Tono: Bagian mana yang membuat repot?
+Raka: persiapan selalu molor. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Tono: Tidak apa-apa. Kita bisa menetapkan waktu kumpul lebih realistis dan lihat hasilnya.
+Raka: Baik. Terima kasih sudah ikut memikirkan.
+
+# 292 — Kucing tetangga hilang (6)
+Ibu: Kalau nanti ada waktu, bisa bantu aku soal foto kucing?
+Petugas: Bisa. Memangnya ada kendala apa?
+Ibu: kucing belum pulang sejak pagi. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Petugas: Mari kita menyebarkan info seperlunya.
+Ibu: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 293 — Papan nama toko pudar (6)
+Kasir: Sepertinya kamu sedang memikirkan sesuatu.
+Pelanggan: Aku sedang memikirkan papan nama di jalan utama. tulisan sulit dibaca malam hari.
+Kasir: Sudah tanya orang yang lebih tahu?
+Pelanggan: Belum. Langkah pertama mungkin memilih bahan yang tahan cuaca.
+Kasir: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 294 — Makanan terlalu asin (6)
+Kakak: Aku baru sadar ada persoalan kecil tentang sup sayur.
+Adik: Jangan-jangan yang di dapur bersama itu?
+Kakak: Betul. garam masuk dua kali.
+Adik: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menyesuaikan rasa tanpa membuang makanan.
+Kakak: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 295 — Kartu ucapan terlambat (6)
+Orang tua: Bagaimana perkembangan urusan kartu ulang tahun?
+Guru: Belum selesai. Tadi kartu tertinggal di laci.
+Orang tua: Apakah ada hal yang bisa kita lakukan sekarang?
+Guru: Kita bisa mengirim pesan tulus lebih dulu.
+Orang tua: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 296 — Sandal tertukar di masjid (6)
+Rani: Tadi aku menemukan masalah soal sandal hitam di teras masjid.
+Dewi: Waduh, apa yang terjadi?
+Rani: model dan ukuran serupa. Aku belum yakin harus mulai dari mana.
+Dewi: Coba kita menunggu sebentar dan bertanya kepada pengurus. Kalau belum berhasil, baru cari bantuan yang tepat.
+Rani: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 297 — Pintu pagar berderit (6)
+Arif: Kamu jadi mengurus engsel pagar itu?
+Bima: Iya, tapi ternyata bunyi mengganggu saat malam.
+Arif: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Bima: Sepertinya kita perlu memeriksa engsel pada siang hari.
+Arif: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 298 — Jadwal dokter berubah (6)
+Maya: Aku mau cerita sedikit tentang catatan janji di puskesmas.
+Lina: Cerita saja. Ada kejadian apa?
+Maya: pesan pengingat belum diperbarui. Awalnya aku sempat kesal.
+Lina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mengonfirmasi langsung ke fasilitas kesehatan.
+Maya: Benar. Aku coba bicara baik-baik dulu.
+
+# 299 — Tenda bocor saat berkemah (6)
+Doni: Menurutmu, apa yang sebaiknya kita lakukan dengan terpal tenda?
+Fajar: Memangnya kenapa?
+Doni: jahitan terkena hujan. Kalau dibiarkan, urusannya bisa makin panjang.
+Fajar: Kalau begitu, pilihan paling masuk akal adalah memindahkan barang dan menambal sementara.
+Doni: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 300 — Lomba memasak kampung (6)
+Nina: Dari tadi kamu memperhatikan resep tradisional.
+Siska: Iya. Ada yang tidak beres di lapangan warga; peserta bingung soal aturan penilaian.
+Nina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Siska: Belum banyak. Aku pikir lebih baik meminta panitia menjelaskan kriteria.
+Nina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 301 — Payung tertukar di halte (7)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal payung biru?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: dua payung terlihat hampir sama. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita menitipkan pengumuman kepada petugas.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 302 — Antrean panjang di klinik (7)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan nomor antrean di klinik lingkungan. sistem antrean sempat berhenti.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin memastikan urutan kepada petugas.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 303 — Kue gagal mengembang (7)
+Rani: Aku baru sadar ada persoalan kecil tentang adonan bolu.
+Dewi: Jangan-jangan yang di dapur rumah itu?
+Rani: Betul. takaran cairan terlalu banyak.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mencatat perubahan resep.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 304 — Sepeda berdecit (7)
+Arif: Bagaimana perkembangan urusan rantai sepeda?
+Bima: Belum selesai. Tadi rantai kering setelah kehujanan.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa membersihkan dan melumasinya.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 305 — Dompet tertinggal (7)
+Maya: Tadi aku menemukan masalah soal dompet cokelat di warung makan.
+Lina: Waduh, apa yang terjadi?
+Maya: pemilik baru sadar saat hendak membayar. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita menghubungi warung dan mengecek isinya. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 306 — Paket salah alamat (7)
+Fajar: Kamu jadi mengurus paket kecil itu?
+Doni: Iya, tapi ternyata nama penerima mirip dengan tetangga.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu mengantar paket tanpa membuka segelnya.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 307 — Kucing masuk gudang (7)
+Siska: Aku mau cerita sedikit tentang kucing belang di gudang belakang.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: pintu tertutup dari luar. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan membuka jalan keluar dan menyediakan air.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 308 — Jadwal piket berubah (7)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan jadwal piket?
+Tono: Memangnya kenapa?
+Raka: dua orang mencatat hari berbeda. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah menyamakan jadwal di papan.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 309 — Tanaman cabai layu (7)
+Petugas: Dari tadi kamu memperhatikan pot cabai.
+Ibu: Iya. Ada yang tidak beres di balkon kos; tanah terlalu basah.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik mengatur ulang penyiraman.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 310 — Kereta terlambat (7)
+Pelanggan: Ternyata urusan tiket kereta tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: pengumuman perubahan jalur. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa memeriksa papan informasi resmi dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 311 — Resep keluarga hilang (7)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal buku resep?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: catatan terselip di antara majalah. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita memotret resep agar tersimpan.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 312 — Kartu akses rusak (7)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan kartu akses di gedung kantor. chip tidak terbaca.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin meminta kartu pengganti.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 313 — Suara aneh kulkas (7)
+Rani: Aku baru sadar ada persoalan kecil tentang kulkas lama.
+Dewi: Jangan-jangan yang di dapur kontrakan itu?
+Rani: Betul. bagian belakang bergetar.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memeriksa posisi dan memanggil teknisi bila perlu.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 314 — Baju luntur saat dicuci (7)
+Arif: Bagaimana perkembangan urusan kemeja putih?
+Bima: Belum selesai. Tadi pakaian berwarna tercampur.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa memisahkan cucian berikutnya.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 315 — Rute jalan ditutup (7)
+Maya: Tadi aku menemukan masalah soal peta perjalanan di pusat kota.
+Lina: Waduh, apa yang terjadi?
+Maya: ada perbaikan jalan mendadak. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita memilih jalur alternatif. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 316 — Kacamata tertinggal (7)
+Fajar: Kamu jadi mengurus kacamata baca itu?
+Doni: Iya, tapi ternyata pemilik baru menyadari saat sampai rumah.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu menghubungi meja informasi.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 317 — Salah kirim pesan (7)
+Siska: Aku mau cerita sedikit tentang pesan pribadi di grup keluarga.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: pesan terkirim ke grup yang keliru. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mengakui kekeliruan tanpa memperpanjangnya.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 318 — Listrik padam sebentar (7)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan lampu darurat?
+Tono: Memangnya kenapa?
+Raka: pemadaman terjadi saat memasak. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah memastikan kompor aman.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 319 — Kran menetes (7)
+Petugas: Dari tadi kamu memperhatikan kran dapur.
+Ibu: Iya. Ada yang tidak beres di rumah sewa; karet sambungan mulai aus.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik menghubungi pemilik rumah.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 320 — Kamera tidak fokus (7)
+Pelanggan: Ternyata urusan kamera saku tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: lensa terkena sidik jari. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa membersihkan lensa dengan kain tepat dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 321 — Buku perpustakaan terlambat (7)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal buku pinjaman?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: tanggal pengembalian terlewat. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita bertanya tentang denda dan perpanjangan.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 322 — Bekal tertukar (7)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan kotak makan di ruang guru. dua kotak memiliki bentuk sama.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin mengecek label dan mengembalikan.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 323 — Kebun bersama (7)
+Rani: Aku baru sadar ada persoalan kecil tentang lahan kosong.
+Dewi: Jangan-jangan yang di kompleks perumahan itu?
+Rani: Betul. warga berbeda pendapat soal tanaman.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan membagi petak dan jadwal.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 324 — Kucing takut petasan (7)
+Arif: Bagaimana perkembangan urusan hewan peliharaan?
+Bima: Belum selesai. Tadi suara keras membuatnya bersembunyi.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa menyiapkan ruang tenang.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 325 — Sepatu basah (7)
+Maya: Tadi aku menemukan masalah soal sepatu kerja di teras kantor.
+Lina: Waduh, apa yang terjadi?
+Maya: hujan turun sebelum berangkat. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita mengeringkan tanpa panas berlebihan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 326 — Presentasi mendadak (7)
+Fajar: Kamu jadi mengurus bahan presentasi itu?
+Doni: Iya, tapi ternyata rekan berhalangan hadir.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu membagi bagian yang paling penting.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 327 — Kursi roda di acara (7)
+Siska: Aku mau cerita sedikit tentang akses masuk di gedung pertemuan.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: ramp tertutup barang. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan meminta panitia membuka akses.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 328 — Kue pesanan terlambat (7)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan pesanan kue?
+Tono: Memangnya kenapa?
+Raka: kurir salah membaca alamat. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah memberi kabar dan menawarkan solusi.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 329 — Baterai jam habis (7)
+Petugas: Dari tadi kamu memperhatikan jam dinding.
+Ibu: Iya. Ada yang tidak beres di ruang kelas; jam berhenti saat ujian.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik meminjam jam cadangan.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 330 — Pohon menutupi lampu jalan (7)
+Pelanggan: Ternyata urusan ranting pohon tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: cahaya lampu terhalang. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa melapor ke pengurus lingkungan dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 331 — Bocor di plafon (7)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal ember penampung?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: air muncul setelah hujan deras. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita memotret kerusakan dan melapor.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 332 — Kartu parkir hilang (7)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan kartu parkir di pusat belanja. kartu terselip di kantong lain.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin mengikuti prosedur kehilangan.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 333 — Anak belajar naik sepeda (7)
+Rani: Aku baru sadar ada persoalan kecil tentang sepeda kecil.
+Dewi: Jangan-jangan yang di lapangan itu?
+Rani: Betul. anak takut melepas pegangan.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan berlatih bertahap di tempat aman.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 334 — Rapat warga sepi (7)
+Arif: Bagaimana perkembangan urusan undangan rapat?
+Bima: Belum selesai. Tadi waktu rapat berbenturan dengan jam kerja.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa mencari waktu yang lebih memungkinkan.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 335 — Kamera ponsel penuh (7)
+Maya: Tadi aku menemukan masalah soal ruang penyimpanan di perjalanan keluarga.
+Lina: Waduh, apa yang terjadi?
+Maya: banyak video lama tersimpan. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita memindahkan file penting sebelum menghapus. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 336 — Salah paham soal patungan (7)
+Fajar: Kamu jadi mengurus catatan pengeluaran itu?
+Doni: Iya, tapi ternyata jumlah transfer tidak sama.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu membuka rincian dengan tenang.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 337 — Burung jatuh dari sarang (7)
+Siska: Aku mau cerita sedikit tentang anak burung di halaman rumah.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: warga tidak yakin harus menolong bagaimana. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menghubungi penyelamat satwa setempat.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 338 — Koper terlalu berat (7)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan koper perjalanan?
+Tono: Memangnya kenapa?
+Raka: barang bawaan melebihi batas. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah memilah barang yang benar-benar perlu.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 339 — Kelas memasak dibatalkan (7)
+Petugas: Dari tadi kamu memperhatikan jadwal kelas.
+Ibu: Iya. Ada yang tidak beres di balai komunitas; instruktur mendadak sakit.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik menanyakan jadwal pengganti.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 340 — Siaran radio berisik (7)
+Pelanggan: Ternyata urusan radio tua tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: antena longgar. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa memeriksa sambungan antena dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 341 — Kebiasaan terlambat (7)
+Kakak: Kalau nanti ada waktu, bisa bantu aku soal jam keberangkatan?
+Adik: Bisa. Memangnya ada kendala apa?
+Kakak: persiapan selalu molor. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Adik: Mari kita menetapkan waktu kumpul lebih realistis.
+Kakak: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 342 — Kucing tetangga hilang (7)
+Orang tua: Sepertinya kamu sedang memikirkan sesuatu.
+Guru: Aku sedang memikirkan foto kucing di lingkungan rumah. kucing belum pulang sejak pagi.
+Orang tua: Sudah tanya orang yang lebih tahu?
+Guru: Belum. Langkah pertama mungkin menyebarkan info seperlunya.
+Orang tua: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 343 — Papan nama toko pudar (7)
+Rani: Aku baru sadar ada persoalan kecil tentang papan nama.
+Dewi: Jangan-jangan yang di jalan utama itu?
+Rani: Betul. tulisan sulit dibaca malam hari.
+Dewi: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memilih bahan yang tahan cuaca.
+Rani: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 344 — Makanan terlalu asin (7)
+Arif: Bagaimana perkembangan urusan sup sayur?
+Bima: Belum selesai. Tadi garam masuk dua kali.
+Arif: Apakah ada hal yang bisa kita lakukan sekarang?
+Bima: Kita bisa menyesuaikan rasa tanpa membuang makanan.
+Arif: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 345 — Kartu ucapan terlambat (7)
+Maya: Tadi aku menemukan masalah soal kartu ulang tahun di meja kerja.
+Lina: Waduh, apa yang terjadi?
+Maya: kartu tertinggal di laci. Aku belum yakin harus mulai dari mana.
+Lina: Coba kita mengirim pesan tulus lebih dulu. Kalau belum berhasil, baru cari bantuan yang tepat.
+Maya: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 346 — Sandal tertukar di masjid (7)
+Fajar: Kamu jadi mengurus sandal hitam itu?
+Doni: Iya, tapi ternyata model dan ukuran serupa.
+Fajar: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Doni: Sepertinya kita perlu menunggu sebentar dan bertanya kepada pengurus.
+Fajar: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 347 — Pintu pagar berderit (7)
+Siska: Aku mau cerita sedikit tentang engsel pagar di rumah keluarga.
+Nina: Cerita saja. Ada kejadian apa?
+Siska: bunyi mengganggu saat malam. Awalnya aku sempat kesal.
+Nina: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memeriksa engsel pada siang hari.
+Siska: Benar. Aku coba bicara baik-baik dulu.
+
+# 348 — Jadwal dokter berubah (7)
+Raka: Menurutmu, apa yang sebaiknya kita lakukan dengan catatan janji?
+Tono: Memangnya kenapa?
+Raka: pesan pengingat belum diperbarui. Kalau dibiarkan, urusannya bisa makin panjang.
+Tono: Kalau begitu, pilihan paling masuk akal adalah mengonfirmasi langsung ke fasilitas kesehatan.
+Raka: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 349 — Tenda bocor saat berkemah (7)
+Petugas: Dari tadi kamu memperhatikan terpal tenda.
+Ibu: Iya. Ada yang tidak beres di area perkemahan; jahitan terkena hujan.
+Petugas: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Ibu: Belum banyak. Aku pikir lebih baik memindahkan barang dan menambal sementara.
+Petugas: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 350 — Lomba memasak kampung (7)
+Pelanggan: Ternyata urusan resep tradisional tidak sesederhana yang kubayangkan.
+Kasir: Bagian mana yang membuat repot?
+Pelanggan: peserta bingung soal aturan penilaian. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Kasir: Tidak apa-apa. Kita bisa meminta panitia menjelaskan kriteria dan lihat hasilnya.
+Pelanggan: Baik. Terima kasih sudah ikut memikirkan.
+
+# 351 — Payung tertukar di halte (8)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan payung biru di halte dekat pasar. dua payung terlihat hampir sama.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin menitipkan pengumuman kepada petugas.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 352 — Antrean panjang di klinik (8)
+Maya: Aku baru sadar ada persoalan kecil tentang nomor antrean.
+Lina: Jangan-jangan yang di klinik lingkungan itu?
+Maya: Betul. sistem antrean sempat berhenti.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memastikan urutan kepada petugas.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 353 — Kue gagal mengembang (8)
+Fajar: Bagaimana perkembangan urusan adonan bolu?
+Doni: Belum selesai. Tadi takaran cairan terlalu banyak.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa mencatat perubahan resep.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 354 — Sepeda berdecit (8)
+Siska: Tadi aku menemukan masalah soal rantai sepeda di jalan menuju sekolah.
+Nina: Waduh, apa yang terjadi?
+Siska: rantai kering setelah kehujanan. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita membersihkan dan melumasinya. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 355 — Dompet tertinggal (8)
+Tono: Kamu jadi mengurus dompet cokelat itu?
+Raka: Iya, tapi ternyata pemilik baru sadar saat hendak membayar.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu menghubungi warung dan mengecek isinya.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 356 — Paket salah alamat (8)
+Ibu: Aku mau cerita sedikit tentang paket kecil di teras rumah.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: nama penerima mirip dengan tetangga. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mengantar paket tanpa membuka segelnya.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 357 — Kucing masuk gudang (8)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan kucing belang?
+Kasir: Memangnya kenapa?
+Pelanggan: pintu tertutup dari luar. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah membuka jalan keluar dan menyediakan air.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 358 — Jadwal piket berubah (8)
+Adik: Dari tadi kamu memperhatikan jadwal piket.
+Kakak: Iya. Ada yang tidak beres di kantor kecil; dua orang mencatat hari berbeda.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik menyamakan jadwal di papan.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 359 — Tanaman cabai layu (8)
+Guru: Ternyata urusan pot cabai tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: tanah terlalu basah. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa mengatur ulang penyiraman dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 360 — Kereta terlambat (8)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal tiket kereta?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: pengumuman perubahan jalur. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita memeriksa papan informasi resmi.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 361 — Resep keluarga hilang (8)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan buku resep di rumah nenek. catatan terselip di antara majalah.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin memotret resep agar tersimpan.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 362 — Kartu akses rusak (8)
+Maya: Aku baru sadar ada persoalan kecil tentang kartu akses.
+Lina: Jangan-jangan yang di gedung kantor itu?
+Maya: Betul. chip tidak terbaca.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan meminta kartu pengganti.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 363 — Suara aneh kulkas (8)
+Fajar: Bagaimana perkembangan urusan kulkas lama?
+Doni: Belum selesai. Tadi bagian belakang bergetar.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa memeriksa posisi dan memanggil teknisi bila perlu.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 364 — Baju luntur saat dicuci (8)
+Siska: Tadi aku menemukan masalah soal kemeja putih di ruang cuci.
+Nina: Waduh, apa yang terjadi?
+Siska: pakaian berwarna tercampur. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita memisahkan cucian berikutnya. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 365 — Rute jalan ditutup (8)
+Tono: Kamu jadi mengurus peta perjalanan itu?
+Raka: Iya, tapi ternyata ada perbaikan jalan mendadak.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu memilih jalur alternatif.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 366 — Kacamata tertinggal (8)
+Ibu: Aku mau cerita sedikit tentang kacamata baca di perpustakaan.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: pemilik baru menyadari saat sampai rumah. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menghubungi meja informasi.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 367 — Salah kirim pesan (8)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan pesan pribadi?
+Kasir: Memangnya kenapa?
+Pelanggan: pesan terkirim ke grup yang keliru. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah mengakui kekeliruan tanpa memperpanjangnya.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 368 — Listrik padam sebentar (8)
+Adik: Dari tadi kamu memperhatikan lampu darurat.
+Kakak: Iya. Ada yang tidak beres di rumah susun; pemadaman terjadi saat memasak.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik memastikan kompor aman.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 369 — Kran menetes (8)
+Guru: Ternyata urusan kran dapur tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: karet sambungan mulai aus. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa menghubungi pemilik rumah dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 370 — Kamera tidak fokus (8)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal kamera saku?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: lensa terkena sidik jari. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita membersihkan lensa dengan kain tepat.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 371 — Buku perpustakaan terlambat (8)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan buku pinjaman di perpustakaan umum. tanggal pengembalian terlewat.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin bertanya tentang denda dan perpanjangan.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 372 — Bekal tertukar (8)
+Maya: Aku baru sadar ada persoalan kecil tentang kotak makan.
+Lina: Jangan-jangan yang di ruang guru itu?
+Maya: Betul. dua kotak memiliki bentuk sama.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mengecek label dan mengembalikan.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 373 — Kebun bersama (8)
+Fajar: Bagaimana perkembangan urusan lahan kosong?
+Doni: Belum selesai. Tadi warga berbeda pendapat soal tanaman.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa membagi petak dan jadwal.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 374 — Kucing takut petasan (8)
+Siska: Tadi aku menemukan masalah soal hewan peliharaan di malam tahun baru.
+Nina: Waduh, apa yang terjadi?
+Siska: suara keras membuatnya bersembunyi. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita menyiapkan ruang tenang. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 375 — Sepatu basah (8)
+Tono: Kamu jadi mengurus sepatu kerja itu?
+Raka: Iya, tapi ternyata hujan turun sebelum berangkat.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu mengeringkan tanpa panas berlebihan.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 376 — Presentasi mendadak (8)
+Ibu: Aku mau cerita sedikit tentang bahan presentasi di ruang rapat.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: rekan berhalangan hadir. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan membagi bagian yang paling penting.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 377 — Kursi roda di acara (8)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan akses masuk?
+Kasir: Memangnya kenapa?
+Pelanggan: ramp tertutup barang. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah meminta panitia membuka akses.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 378 — Kue pesanan terlambat (8)
+Adik: Dari tadi kamu memperhatikan pesanan kue.
+Kakak: Iya. Ada yang tidak beres di toko rumahan; kurir salah membaca alamat.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik memberi kabar dan menawarkan solusi.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 379 — Baterai jam habis (8)
+Guru: Ternyata urusan jam dinding tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: jam berhenti saat ujian. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa meminjam jam cadangan dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 380 — Pohon menutupi lampu jalan (8)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal ranting pohon?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: cahaya lampu terhalang. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita melapor ke pengurus lingkungan.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 381 — Bocor di plafon (8)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan ember penampung di kamar tidur. air muncul setelah hujan deras.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin memotret kerusakan dan melapor.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 382 — Kartu parkir hilang (8)
+Maya: Aku baru sadar ada persoalan kecil tentang kartu parkir.
+Lina: Jangan-jangan yang di pusat belanja itu?
+Maya: Betul. kartu terselip di kantong lain.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan mengikuti prosedur kehilangan.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 383 — Anak belajar naik sepeda (8)
+Fajar: Bagaimana perkembangan urusan sepeda kecil?
+Doni: Belum selesai. Tadi anak takut melepas pegangan.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa berlatih bertahap di tempat aman.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 384 — Rapat warga sepi (8)
+Siska: Tadi aku menemukan masalah soal undangan rapat di balai RT.
+Nina: Waduh, apa yang terjadi?
+Siska: waktu rapat berbenturan dengan jam kerja. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita mencari waktu yang lebih memungkinkan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 385 — Kamera ponsel penuh (8)
+Tono: Kamu jadi mengurus ruang penyimpanan itu?
+Raka: Iya, tapi ternyata banyak video lama tersimpan.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu memindahkan file penting sebelum menghapus.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 386 — Salah paham soal patungan (8)
+Ibu: Aku mau cerita sedikit tentang catatan pengeluaran di makan bersama.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: jumlah transfer tidak sama. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan membuka rincian dengan tenang.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 387 — Burung jatuh dari sarang (8)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan anak burung?
+Kasir: Memangnya kenapa?
+Pelanggan: warga tidak yakin harus menolong bagaimana. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah menghubungi penyelamat satwa setempat.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 388 — Koper terlalu berat (8)
+Adik: Dari tadi kamu memperhatikan koper perjalanan.
+Kakak: Iya. Ada yang tidak beres di loket bandara; barang bawaan melebihi batas.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik memilah barang yang benar-benar perlu.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 389 — Kelas memasak dibatalkan (8)
+Guru: Ternyata urusan jadwal kelas tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: instruktur mendadak sakit. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa menanyakan jadwal pengganti dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 390 — Siaran radio berisik (8)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal radio tua?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: antena longgar. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita memeriksa sambungan antena.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 391 — Kebiasaan terlambat (8)
+Arif: Sepertinya kamu sedang memikirkan sesuatu.
+Bima: Aku sedang memikirkan jam keberangkatan di kelompok pendaki. persiapan selalu molor.
+Arif: Sudah tanya orang yang lebih tahu?
+Bima: Belum. Langkah pertama mungkin menetapkan waktu kumpul lebih realistis.
+Arif: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 392 — Kucing tetangga hilang (8)
+Maya: Aku baru sadar ada persoalan kecil tentang foto kucing.
+Lina: Jangan-jangan yang di lingkungan rumah itu?
+Maya: Betul. kucing belum pulang sejak pagi.
+Lina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menyebarkan info seperlunya.
+Maya: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 393 — Papan nama toko pudar (8)
+Fajar: Bagaimana perkembangan urusan papan nama?
+Doni: Belum selesai. Tadi tulisan sulit dibaca malam hari.
+Fajar: Apakah ada hal yang bisa kita lakukan sekarang?
+Doni: Kita bisa memilih bahan yang tahan cuaca.
+Fajar: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 394 — Makanan terlalu asin (8)
+Siska: Tadi aku menemukan masalah soal sup sayur di dapur bersama.
+Nina: Waduh, apa yang terjadi?
+Siska: garam masuk dua kali. Aku belum yakin harus mulai dari mana.
+Nina: Coba kita menyesuaikan rasa tanpa membuang makanan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Siska: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 395 — Kartu ucapan terlambat (8)
+Tono: Kamu jadi mengurus kartu ulang tahun itu?
+Raka: Iya, tapi ternyata kartu tertinggal di laci.
+Tono: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Raka: Sepertinya kita perlu mengirim pesan tulus lebih dulu.
+Tono: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 396 — Sandal tertukar di masjid (8)
+Ibu: Aku mau cerita sedikit tentang sandal hitam di teras masjid.
+Petugas: Cerita saja. Ada kejadian apa?
+Ibu: model dan ukuran serupa. Awalnya aku sempat kesal.
+Petugas: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menunggu sebentar dan bertanya kepada pengurus.
+Ibu: Benar. Aku coba bicara baik-baik dulu.
+
+# 397 — Pintu pagar berderit (8)
+Pelanggan: Menurutmu, apa yang sebaiknya kita lakukan dengan engsel pagar?
+Kasir: Memangnya kenapa?
+Pelanggan: bunyi mengganggu saat malam. Kalau dibiarkan, urusannya bisa makin panjang.
+Kasir: Kalau begitu, pilihan paling masuk akal adalah memeriksa engsel pada siang hari.
+Pelanggan: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 398 — Jadwal dokter berubah (8)
+Adik: Dari tadi kamu memperhatikan catatan janji.
+Kakak: Iya. Ada yang tidak beres di puskesmas; pesan pengingat belum diperbarui.
+Adik: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Kakak: Belum banyak. Aku pikir lebih baik mengonfirmasi langsung ke fasilitas kesehatan.
+Adik: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 399 — Tenda bocor saat berkemah (8)
+Guru: Ternyata urusan terpal tenda tidak sesederhana yang kubayangkan.
+Orang tua: Bagian mana yang membuat repot?
+Guru: jahitan terkena hujan. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Orang tua: Tidak apa-apa. Kita bisa memindahkan barang dan menambal sementara dan lihat hasilnya.
+Guru: Baik. Terima kasih sudah ikut memikirkan.
+
+# 400 — Lomba memasak kampung (8)
+Rani: Kalau nanti ada waktu, bisa bantu aku soal resep tradisional?
+Dewi: Bisa. Memangnya ada kendala apa?
+Rani: peserta bingung soal aturan penilaian. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Dewi: Mari kita meminta panitia menjelaskan kriteria.
+Rani: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 401 — Payung tertukar di halte (9)
+Siska: Aku baru sadar ada persoalan kecil tentang payung biru.
+Nina: Jangan-jangan yang di halte dekat pasar itu?
+Siska: Betul. dua payung terlihat hampir sama.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menitipkan pengumuman kepada petugas.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 402 — Antrean panjang di klinik (9)
+Tono: Bagaimana perkembangan urusan nomor antrean?
+Raka: Belum selesai. Tadi sistem antrean sempat berhenti.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa memastikan urutan kepada petugas.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 403 — Kue gagal mengembang (9)
+Ibu: Tadi aku menemukan masalah soal adonan bolu di dapur rumah.
+Petugas: Waduh, apa yang terjadi?
+Ibu: takaran cairan terlalu banyak. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita mencatat perubahan resep. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 404 — Sepeda berdecit (9)
+Kasir: Kamu jadi mengurus rantai sepeda itu?
+Pelanggan: Iya, tapi ternyata rantai kering setelah kehujanan.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu membersihkan dan melumasinya.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 405 — Dompet tertinggal (9)
+Kakak: Aku mau cerita sedikit tentang dompet cokelat di warung makan.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: pemilik baru sadar saat hendak membayar. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menghubungi warung dan mengecek isinya.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 406 — Paket salah alamat (9)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan paket kecil?
+Orang tua: Memangnya kenapa?
+Guru: nama penerima mirip dengan tetangga. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah mengantar paket tanpa membuka segelnya.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 407 — Kucing masuk gudang (9)
+Dewi: Dari tadi kamu memperhatikan kucing belang.
+Rani: Iya. Ada yang tidak beres di gudang belakang; pintu tertutup dari luar.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik membuka jalan keluar dan menyediakan air.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 408 — Jadwal piket berubah (9)
+Bima: Ternyata urusan jadwal piket tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: dua orang mencatat hari berbeda. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa menyamakan jadwal di papan dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 409 — Tanaman cabai layu (9)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal pot cabai?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: tanah terlalu basah. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita mengatur ulang penyiraman.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 410 — Kereta terlambat (9)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan tiket kereta di stasiun. pengumuman perubahan jalur.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin memeriksa papan informasi resmi.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 411 — Resep keluarga hilang (9)
+Siska: Aku baru sadar ada persoalan kecil tentang buku resep.
+Nina: Jangan-jangan yang di rumah nenek itu?
+Siska: Betul. catatan terselip di antara majalah.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memotret resep agar tersimpan.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 412 — Kartu akses rusak (9)
+Tono: Bagaimana perkembangan urusan kartu akses?
+Raka: Belum selesai. Tadi chip tidak terbaca.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa meminta kartu pengganti.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 413 — Suara aneh kulkas (9)
+Ibu: Tadi aku menemukan masalah soal kulkas lama di dapur kontrakan.
+Petugas: Waduh, apa yang terjadi?
+Ibu: bagian belakang bergetar. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita memeriksa posisi dan memanggil teknisi bila perlu. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 414 — Baju luntur saat dicuci (9)
+Kasir: Kamu jadi mengurus kemeja putih itu?
+Pelanggan: Iya, tapi ternyata pakaian berwarna tercampur.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu memisahkan cucian berikutnya.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 415 — Rute jalan ditutup (9)
+Kakak: Aku mau cerita sedikit tentang peta perjalanan di pusat kota.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: ada perbaikan jalan mendadak. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memilih jalur alternatif.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 416 — Kacamata tertinggal (9)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan kacamata baca?
+Orang tua: Memangnya kenapa?
+Guru: pemilik baru menyadari saat sampai rumah. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah menghubungi meja informasi.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 417 — Salah kirim pesan (9)
+Dewi: Dari tadi kamu memperhatikan pesan pribadi.
+Rani: Iya. Ada yang tidak beres di grup keluarga; pesan terkirim ke grup yang keliru.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik mengakui kekeliruan tanpa memperpanjangnya.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 418 — Listrik padam sebentar (9)
+Bima: Ternyata urusan lampu darurat tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: pemadaman terjadi saat memasak. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa memastikan kompor aman dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 419 — Kran menetes (9)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal kran dapur?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: karet sambungan mulai aus. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita menghubungi pemilik rumah.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 420 — Kamera tidak fokus (9)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan kamera saku di acara sekolah. lensa terkena sidik jari.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin membersihkan lensa dengan kain tepat.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 421 — Buku perpustakaan terlambat (9)
+Siska: Aku baru sadar ada persoalan kecil tentang buku pinjaman.
+Nina: Jangan-jangan yang di perpustakaan umum itu?
+Siska: Betul. tanggal pengembalian terlewat.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan bertanya tentang denda dan perpanjangan.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 422 — Bekal tertukar (9)
+Tono: Bagaimana perkembangan urusan kotak makan?
+Raka: Belum selesai. Tadi dua kotak memiliki bentuk sama.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa mengecek label dan mengembalikan.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 423 — Kebun bersama (9)
+Ibu: Tadi aku menemukan masalah soal lahan kosong di kompleks perumahan.
+Petugas: Waduh, apa yang terjadi?
+Ibu: warga berbeda pendapat soal tanaman. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita membagi petak dan jadwal. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 424 — Kucing takut petasan (9)
+Kasir: Kamu jadi mengurus hewan peliharaan itu?
+Pelanggan: Iya, tapi ternyata suara keras membuatnya bersembunyi.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu menyiapkan ruang tenang.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 425 — Sepatu basah (9)
+Kakak: Aku mau cerita sedikit tentang sepatu kerja di teras kantor.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: hujan turun sebelum berangkat. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mengeringkan tanpa panas berlebihan.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 426 — Presentasi mendadak (9)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan bahan presentasi?
+Orang tua: Memangnya kenapa?
+Guru: rekan berhalangan hadir. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah membagi bagian yang paling penting.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 427 — Kursi roda di acara (9)
+Dewi: Dari tadi kamu memperhatikan akses masuk.
+Rani: Iya. Ada yang tidak beres di gedung pertemuan; ramp tertutup barang.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik meminta panitia membuka akses.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 428 — Kue pesanan terlambat (9)
+Bima: Ternyata urusan pesanan kue tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: kurir salah membaca alamat. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa memberi kabar dan menawarkan solusi dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 429 — Baterai jam habis (9)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal jam dinding?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: jam berhenti saat ujian. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita meminjam jam cadangan.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 430 — Pohon menutupi lampu jalan (9)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan ranting pohon di gang kecil. cahaya lampu terhalang.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin melapor ke pengurus lingkungan.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 431 — Bocor di plafon (9)
+Siska: Aku baru sadar ada persoalan kecil tentang ember penampung.
+Nina: Jangan-jangan yang di kamar tidur itu?
+Siska: Betul. air muncul setelah hujan deras.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memotret kerusakan dan melapor.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 432 — Kartu parkir hilang (9)
+Tono: Bagaimana perkembangan urusan kartu parkir?
+Raka: Belum selesai. Tadi kartu terselip di kantong lain.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa mengikuti prosedur kehilangan.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 433 — Anak belajar naik sepeda (9)
+Ibu: Tadi aku menemukan masalah soal sepeda kecil di lapangan.
+Petugas: Waduh, apa yang terjadi?
+Ibu: anak takut melepas pegangan. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita berlatih bertahap di tempat aman. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 434 — Rapat warga sepi (9)
+Kasir: Kamu jadi mengurus undangan rapat itu?
+Pelanggan: Iya, tapi ternyata waktu rapat berbenturan dengan jam kerja.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu mencari waktu yang lebih memungkinkan.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 435 — Kamera ponsel penuh (9)
+Kakak: Aku mau cerita sedikit tentang ruang penyimpanan di perjalanan keluarga.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: banyak video lama tersimpan. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memindahkan file penting sebelum menghapus.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 436 — Salah paham soal patungan (9)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan catatan pengeluaran?
+Orang tua: Memangnya kenapa?
+Guru: jumlah transfer tidak sama. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah membuka rincian dengan tenang.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 437 — Burung jatuh dari sarang (9)
+Dewi: Dari tadi kamu memperhatikan anak burung.
+Rani: Iya. Ada yang tidak beres di halaman rumah; warga tidak yakin harus menolong bagaimana.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik menghubungi penyelamat satwa setempat.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 438 — Koper terlalu berat (9)
+Bima: Ternyata urusan koper perjalanan tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: barang bawaan melebihi batas. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa memilah barang yang benar-benar perlu dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 439 — Kelas memasak dibatalkan (9)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal jadwal kelas?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: instruktur mendadak sakit. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita menanyakan jadwal pengganti.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 440 — Siaran radio berisik (9)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan radio tua di bengkel kecil. antena longgar.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin memeriksa sambungan antena.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 441 — Kebiasaan terlambat (9)
+Siska: Aku baru sadar ada persoalan kecil tentang jam keberangkatan.
+Nina: Jangan-jangan yang di kelompok pendaki itu?
+Siska: Betul. persiapan selalu molor.
+Nina: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan menetapkan waktu kumpul lebih realistis.
+Siska: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 442 — Kucing tetangga hilang (9)
+Tono: Bagaimana perkembangan urusan foto kucing?
+Raka: Belum selesai. Tadi kucing belum pulang sejak pagi.
+Tono: Apakah ada hal yang bisa kita lakukan sekarang?
+Raka: Kita bisa menyebarkan info seperlunya.
+Tono: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 443 — Papan nama toko pudar (9)
+Ibu: Tadi aku menemukan masalah soal papan nama di jalan utama.
+Petugas: Waduh, apa yang terjadi?
+Ibu: tulisan sulit dibaca malam hari. Aku belum yakin harus mulai dari mana.
+Petugas: Coba kita memilih bahan yang tahan cuaca. Kalau belum berhasil, baru cari bantuan yang tepat.
+Ibu: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 444 — Makanan terlalu asin (9)
+Kasir: Kamu jadi mengurus sup sayur itu?
+Pelanggan: Iya, tapi ternyata garam masuk dua kali.
+Kasir: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Pelanggan: Sepertinya kita perlu menyesuaikan rasa tanpa membuang makanan.
+Kasir: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 445 — Kartu ucapan terlambat (9)
+Kakak: Aku mau cerita sedikit tentang kartu ulang tahun di meja kerja.
+Adik: Cerita saja. Ada kejadian apa?
+Kakak: kartu tertinggal di laci. Awalnya aku sempat kesal.
+Adik: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mengirim pesan tulus lebih dulu.
+Kakak: Benar. Aku coba bicara baik-baik dulu.
+
+# 446 — Sandal tertukar di masjid (9)
+Guru: Menurutmu, apa yang sebaiknya kita lakukan dengan sandal hitam?
+Orang tua: Memangnya kenapa?
+Guru: model dan ukuran serupa. Kalau dibiarkan, urusannya bisa makin panjang.
+Orang tua: Kalau begitu, pilihan paling masuk akal adalah menunggu sebentar dan bertanya kepada pengurus.
+Guru: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 447 — Pintu pagar berderit (9)
+Dewi: Dari tadi kamu memperhatikan engsel pagar.
+Rani: Iya. Ada yang tidak beres di rumah keluarga; bunyi mengganggu saat malam.
+Dewi: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Rani: Belum banyak. Aku pikir lebih baik memeriksa engsel pada siang hari.
+Dewi: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 448 — Jadwal dokter berubah (9)
+Bima: Ternyata urusan catatan janji tidak sesederhana yang kubayangkan.
+Arif: Bagian mana yang membuat repot?
+Bima: pesan pengingat belum diperbarui. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Arif: Tidak apa-apa. Kita bisa mengonfirmasi langsung ke fasilitas kesehatan dan lihat hasilnya.
+Bima: Baik. Terima kasih sudah ikut memikirkan.
+
+# 449 — Tenda bocor saat berkemah (9)
+Maya: Kalau nanti ada waktu, bisa bantu aku soal terpal tenda?
+Lina: Bisa. Memangnya ada kendala apa?
+Maya: jahitan terkena hujan. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Lina: Mari kita memindahkan barang dan menambal sementara.
+Maya: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 450 — Lomba memasak kampung (9)
+Fajar: Sepertinya kamu sedang memikirkan sesuatu.
+Doni: Aku sedang memikirkan resep tradisional di lapangan warga. peserta bingung soal aturan penilaian.
+Fajar: Sudah tanya orang yang lebih tahu?
+Doni: Belum. Langkah pertama mungkin meminta panitia menjelaskan kriteria.
+Fajar: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 451 — Payung tertukar di halte (10)
+Kasir: Bagaimana perkembangan urusan payung biru?
+Pelanggan: Belum selesai. Tadi dua payung terlihat hampir sama.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa menitipkan pengumuman kepada petugas.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 452 — Antrean panjang di klinik (10)
+Kakak: Tadi aku menemukan masalah soal nomor antrean di klinik lingkungan.
+Adik: Waduh, apa yang terjadi?
+Kakak: sistem antrean sempat berhenti. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita memastikan urutan kepada petugas. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 453 — Kue gagal mengembang (10)
+Orang tua: Kamu jadi mengurus adonan bolu itu?
+Guru: Iya, tapi ternyata takaran cairan terlalu banyak.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu mencatat perubahan resep.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 454 — Sepeda berdecit (10)
+Rani: Aku mau cerita sedikit tentang rantai sepeda di jalan menuju sekolah.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: rantai kering setelah kehujanan. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan membersihkan dan melumasinya.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 455 — Dompet tertinggal (10)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan dompet cokelat?
+Arif: Memangnya kenapa?
+Bima: pemilik baru sadar saat hendak membayar. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah menghubungi warung dan mengecek isinya.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 456 — Paket salah alamat (10)
+Lina: Dari tadi kamu memperhatikan paket kecil.
+Maya: Iya. Ada yang tidak beres di teras rumah; nama penerima mirip dengan tetangga.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik mengantar paket tanpa membuka segelnya.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 457 — Kucing masuk gudang (10)
+Doni: Ternyata urusan kucing belang tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: pintu tertutup dari luar. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa membuka jalan keluar dan menyediakan air dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 458 — Jadwal piket berubah (10)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal jadwal piket?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: dua orang mencatat hari berbeda. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita menyamakan jadwal di papan.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 459 — Tanaman cabai layu (10)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan pot cabai di balkon kos. tanah terlalu basah.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin mengatur ulang penyiraman.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 460 — Kereta terlambat (10)
+Ibu: Aku baru sadar ada persoalan kecil tentang tiket kereta.
+Petugas: Jangan-jangan yang di stasiun itu?
+Ibu: Betul. pengumuman perubahan jalur.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memeriksa papan informasi resmi.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 461 — Resep keluarga hilang (10)
+Kasir: Bagaimana perkembangan urusan buku resep?
+Pelanggan: Belum selesai. Tadi catatan terselip di antara majalah.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa memotret resep agar tersimpan.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 462 — Kartu akses rusak (10)
+Kakak: Tadi aku menemukan masalah soal kartu akses di gedung kantor.
+Adik: Waduh, apa yang terjadi?
+Kakak: chip tidak terbaca. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita meminta kartu pengganti. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 463 — Suara aneh kulkas (10)
+Orang tua: Kamu jadi mengurus kulkas lama itu?
+Guru: Iya, tapi ternyata bagian belakang bergetar.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu memeriksa posisi dan memanggil teknisi bila perlu.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 464 — Baju luntur saat dicuci (10)
+Rani: Aku mau cerita sedikit tentang kemeja putih di ruang cuci.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: pakaian berwarna tercampur. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan memisahkan cucian berikutnya.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 465 — Rute jalan ditutup (10)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan peta perjalanan?
+Arif: Memangnya kenapa?
+Bima: ada perbaikan jalan mendadak. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah memilih jalur alternatif.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 466 — Kacamata tertinggal (10)
+Lina: Dari tadi kamu memperhatikan kacamata baca.
+Maya: Iya. Ada yang tidak beres di perpustakaan; pemilik baru menyadari saat sampai rumah.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik menghubungi meja informasi.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 467 — Salah kirim pesan (10)
+Doni: Ternyata urusan pesan pribadi tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: pesan terkirim ke grup yang keliru. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa mengakui kekeliruan tanpa memperpanjangnya dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 468 — Listrik padam sebentar (10)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal lampu darurat?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: pemadaman terjadi saat memasak. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita memastikan kompor aman.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 469 — Kran menetes (10)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan kran dapur di rumah sewa. karet sambungan mulai aus.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin menghubungi pemilik rumah.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 470 — Kamera tidak fokus (10)
+Ibu: Aku baru sadar ada persoalan kecil tentang kamera saku.
+Petugas: Jangan-jangan yang di acara sekolah itu?
+Ibu: Betul. lensa terkena sidik jari.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan membersihkan lensa dengan kain tepat.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 471 — Buku perpustakaan terlambat (10)
+Kasir: Bagaimana perkembangan urusan buku pinjaman?
+Pelanggan: Belum selesai. Tadi tanggal pengembalian terlewat.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa bertanya tentang denda dan perpanjangan.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 472 — Bekal tertukar (10)
+Kakak: Tadi aku menemukan masalah soal kotak makan di ruang guru.
+Adik: Waduh, apa yang terjadi?
+Kakak: dua kotak memiliki bentuk sama. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita mengecek label dan mengembalikan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 473 — Kebun bersama (10)
+Orang tua: Kamu jadi mengurus lahan kosong itu?
+Guru: Iya, tapi ternyata warga berbeda pendapat soal tanaman.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu membagi petak dan jadwal.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 474 — Kucing takut petasan (10)
+Rani: Aku mau cerita sedikit tentang hewan peliharaan di malam tahun baru.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: suara keras membuatnya bersembunyi. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menyiapkan ruang tenang.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 475 — Sepatu basah (10)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan sepatu kerja?
+Arif: Memangnya kenapa?
+Bima: hujan turun sebelum berangkat. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah mengeringkan tanpa panas berlebihan.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 476 — Presentasi mendadak (10)
+Lina: Dari tadi kamu memperhatikan bahan presentasi.
+Maya: Iya. Ada yang tidak beres di ruang rapat; rekan berhalangan hadir.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik membagi bagian yang paling penting.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 477 — Kursi roda di acara (10)
+Doni: Ternyata urusan akses masuk tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: ramp tertutup barang. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa meminta panitia membuka akses dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 478 — Kue pesanan terlambat (10)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal pesanan kue?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: kurir salah membaca alamat. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita memberi kabar dan menawarkan solusi.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 479 — Baterai jam habis (10)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan jam dinding di ruang kelas. jam berhenti saat ujian.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin meminjam jam cadangan.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 480 — Pohon menutupi lampu jalan (10)
+Ibu: Aku baru sadar ada persoalan kecil tentang ranting pohon.
+Petugas: Jangan-jangan yang di gang kecil itu?
+Ibu: Betul. cahaya lampu terhalang.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan melapor ke pengurus lingkungan.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 481 — Bocor di plafon (10)
+Kasir: Bagaimana perkembangan urusan ember penampung?
+Pelanggan: Belum selesai. Tadi air muncul setelah hujan deras.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa memotret kerusakan dan melapor.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 482 — Kartu parkir hilang (10)
+Kakak: Tadi aku menemukan masalah soal kartu parkir di pusat belanja.
+Adik: Waduh, apa yang terjadi?
+Kakak: kartu terselip di kantong lain. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita mengikuti prosedur kehilangan. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 483 — Anak belajar naik sepeda (10)
+Orang tua: Kamu jadi mengurus sepeda kecil itu?
+Guru: Iya, tapi ternyata anak takut melepas pegangan.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu berlatih bertahap di tempat aman.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 484 — Rapat warga sepi (10)
+Rani: Aku mau cerita sedikit tentang undangan rapat di balai RT.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: waktu rapat berbenturan dengan jam kerja. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan mencari waktu yang lebih memungkinkan.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 485 — Kamera ponsel penuh (10)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan ruang penyimpanan?
+Arif: Memangnya kenapa?
+Bima: banyak video lama tersimpan. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah memindahkan file penting sebelum menghapus.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 486 — Salah paham soal patungan (10)
+Lina: Dari tadi kamu memperhatikan catatan pengeluaran.
+Maya: Iya. Ada yang tidak beres di makan bersama; jumlah transfer tidak sama.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik membuka rincian dengan tenang.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 487 — Burung jatuh dari sarang (10)
+Doni: Ternyata urusan anak burung tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: warga tidak yakin harus menolong bagaimana. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa menghubungi penyelamat satwa setempat dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 488 — Koper terlalu berat (10)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal koper perjalanan?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: barang bawaan melebihi batas. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita memilah barang yang benar-benar perlu.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 489 — Kelas memasak dibatalkan (10)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan jadwal kelas di balai komunitas. instruktur mendadak sakit.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin menanyakan jadwal pengganti.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 490 — Siaran radio berisik (10)
+Ibu: Aku baru sadar ada persoalan kecil tentang radio tua.
+Petugas: Jangan-jangan yang di bengkel kecil itu?
+Ibu: Betul. antena longgar.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan memeriksa sambungan antena.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
+
+# 491 — Kebiasaan terlambat (10)
+Kasir: Bagaimana perkembangan urusan jam keberangkatan?
+Pelanggan: Belum selesai. Tadi persiapan selalu molor.
+Kasir: Apakah ada hal yang bisa kita lakukan sekarang?
+Pelanggan: Kita bisa menetapkan waktu kumpul lebih realistis.
+Kasir: Oke. Yang penting komunikasinya jelas dan tidak saling menyalahkan.
+
+# 492 — Kucing tetangga hilang (10)
+Kakak: Tadi aku menemukan masalah soal foto kucing di lingkungan rumah.
+Adik: Waduh, apa yang terjadi?
+Kakak: kucing belum pulang sejak pagi. Aku belum yakin harus mulai dari mana.
+Adik: Coba kita menyebarkan info seperlunya. Kalau belum berhasil, baru cari bantuan yang tepat.
+Kakak: Ide bagus. Setidaknya sekarang ada langkah yang jelas.
+
+# 493 — Papan nama toko pudar (10)
+Orang tua: Kamu jadi mengurus papan nama itu?
+Guru: Iya, tapi ternyata tulisan sulit dibaca malam hari.
+Orang tua: Pantas tadi kamu terlihat sibuk. Sudah terpikir solusinya?
+Guru: Sepertinya kita perlu memilih bahan yang tahan cuaca.
+Orang tua: Setuju. Jangan buru-buru mengambil keputusan sebelum tahu duduk perkaranya.
+
+# 494 — Makanan terlalu asin (10)
+Rani: Aku mau cerita sedikit tentang sup sayur di dapur bersama.
+Dewi: Cerita saja. Ada kejadian apa?
+Rani: garam masuk dua kali. Awalnya aku sempat kesal.
+Dewi: Wajar kalau terganggu, tapi mungkin bisa diselesaikan dengan menyesuaikan rasa tanpa membuang makanan.
+Rani: Benar. Aku coba bicara baik-baik dulu.
+
+# 495 — Kartu ucapan terlambat (10)
+Bima: Menurutmu, apa yang sebaiknya kita lakukan dengan kartu ulang tahun?
+Arif: Memangnya kenapa?
+Bima: kartu tertinggal di laci. Kalau dibiarkan, urusannya bisa makin panjang.
+Arif: Kalau begitu, pilihan paling masuk akal adalah mengirim pesan tulus lebih dulu.
+Bima: Oke. Aku kerjakan sekarang, nanti kuberi kabar.
+
+# 496 — Sandal tertukar di masjid (10)
+Lina: Dari tadi kamu memperhatikan sandal hitam.
+Maya: Iya. Ada yang tidak beres di teras masjid; model dan ukuran serupa.
+Lina: Kita jangan menebak-nebak dulu. Apa yang sudah kamu periksa?
+Maya: Belum banyak. Aku pikir lebih baik menunggu sebentar dan bertanya kepada pengurus.
+Lina: Itu langkah yang aman. Aku bantu kalau diperlukan.
+
+# 497 — Pintu pagar berderit (10)
+Doni: Ternyata urusan engsel pagar tidak sesederhana yang kubayangkan.
+Fajar: Bagian mana yang membuat repot?
+Doni: bunyi mengganggu saat malam. Aku sempat mencoba cara sendiri, tetapi belum yakin.
+Fajar: Tidak apa-apa. Kita bisa memeriksa engsel pada siang hari dan lihat hasilnya.
+Doni: Baik. Terima kasih sudah ikut memikirkan.
+
+# 498 — Jadwal dokter berubah (10)
+Siska: Kalau nanti ada waktu, bisa bantu aku soal catatan janji?
+Nina: Bisa. Memangnya ada kendala apa?
+Siska: pesan pengingat belum diperbarui. Aku ingin menyelesaikannya sebelum makin merepotkan.
+Nina: Mari kita mengonfirmasi langsung ke fasilitas kesehatan.
+Siska: Sip. Kita bagi tugas supaya lebih cepat.
+
+# 499 — Tenda bocor saat berkemah (10)
+Tono: Sepertinya kamu sedang memikirkan sesuatu.
+Raka: Aku sedang memikirkan terpal tenda di area perkemahan. jahitan terkena hujan.
+Tono: Sudah tanya orang yang lebih tahu?
+Raka: Belum. Langkah pertama mungkin memindahkan barang dan menambal sementara.
+Tono: Bagus. Kalau butuh teman bicara, kabari aku.
+
+# 500 — Lomba memasak kampung (10)
+Ibu: Aku baru sadar ada persoalan kecil tentang resep tradisional.
+Petugas: Jangan-jangan yang di lapangan warga itu?
+Ibu: Betul. peserta bingung soal aturan penilaian.
+Petugas: Kita cari penyelesaian yang tidak menyulitkan orang lain. Mungkin dengan meminta panitia menjelaskan kriteria.
+Ibu: Setuju. Aku akan mengurusnya dengan tenang.
