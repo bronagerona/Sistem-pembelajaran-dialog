@@ -68,7 +68,7 @@ jobs:
             --conversation-theme Perdagangan \
             --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch28.txt \
             --conversation-theme Perdagangan \
-            --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch29.txt
+            --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch29.txt \
             --conversation-theme Perdagangan
       - name: Tes hasil pembelajaran
         run: python -m unittest discover -s tests -v
