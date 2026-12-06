@@ -157,9 +157,43 @@ class DialogRetriever:
             denominator = tf + k1 * (1 - b + b * len(doc_tokens) / avg_length)
             score += term_idf * (tf * (k1 + 1)) / denominator
 
-        # Skor dibatasi dan dikalikan cakupan agar satu kata umum tidak menang.
+        # Skor BM25 dasar dibatasi dan dikalikan cakupan.
         normalized = score / (score + 4.0)
-        return min(1.0, normalized * (0.55 + 0.45 * coverage))
+
+        # Tambahkan bonus kecil jika istilah kueri muncul berdekatan.
+        # Bonus tidak dapat meloloskan dokumen yang gagal ambang kecocokan di atas.
+        proximity = DialogRetriever._proximity_bonus(
+            query_terms, doc_tokens, idf
+        )
+        combined = normalized * (0.55 + 0.45 * coverage)
+        combined += 0.12 * proximity * coverage
+        return min(1.0, combined)
+
+    @staticmethod
+    def _proximity_bonus(
+        query_terms: set[str], doc_tokens: list[str], idf: dict,
+        window: int = 8,
+    ) -> float:
+        """Skor kedekatan pasangan istilah kueri dalam jendela lokal."""
+        occurrences = [
+            (position, token)
+            for position, token in enumerate(doc_tokens)
+            if token in query_terms
+        ]
+        proximity_raw = 0.0
+        for (left_pos, left_term), (right_pos, right_term) in zip(
+            occurrences, occurrences[1:]
+        ):
+            distance = right_pos - left_pos
+            if left_term == right_term or distance > window:
+                continue
+            pair_weight = min(
+                idf.get(left_term, 0.0), idf.get(right_term, 0.0)
+            )
+            proximity_raw += pair_weight / (distance * distance)
+
+        # Normalisasi membatasi bonus agar BM25 tetap menjadi penentu utama.
+        return proximity_raw / (proximity_raw + 2.0) if proximity_raw else 0.0
 
     def search(self, query: str, limit: int = 3) -> list[dict]:
         query_tokens = _tokens(query)
