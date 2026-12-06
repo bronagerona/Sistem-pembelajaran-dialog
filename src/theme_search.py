@@ -282,6 +282,9 @@ class ThemeSearch:
             content_tokens = _normalize(content)
             content_issues = _issues_for(content_tokens, theme)
             shared_issues = query_issues[theme].intersection(content_issues)
+            # Jika query menyebut masalah spesifik, hasil tanpa bukti masalah yang sama tidak boleh lolos sebagai sekadar berkaitan.
+            if query_issues[theme] and not shared_issues:
+                continue
             query_concepts = _concepts_for(tokens, THEMES[theme])
             content_concepts = _concepts_for(content_tokens, THEMES[theme])
             shared_concepts = query_concepts.intersection(content_concepts)
