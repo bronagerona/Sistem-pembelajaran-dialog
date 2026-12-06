@@ -97,14 +97,14 @@ THEMES = {
 ISSUE_GROUPS = {
     "Keluarga": [
         ("komunikasi_pasangan", ("membicarakan masalah rumah tangga", "komunikasi dengan pasangan", "sulit bicara dengan suami", "sulit bicara dengan istri")),
-        ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga")),
+        ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "membagi waktu pekerjaan dan rumah", "mengatur urusan rumah saat jadwal padat", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga")),
         ("konflik_keluarga", ("bertengkar dengan keluarga", "konflik keluarga", "cekcok dengan pasangan")),
         ("rencana_perjalanan", ("rencana liburan keluarga", "menentukan tujuan liburan", "memilih tujuan liburan", "bepergian saat libur", "perjalanan keluarga saat liburan")),
         ("cuaca_olahraga", ("hujan mengganggu olahraga pagi", "hujan olahraga", "olahraga bersama hujan", "mengganti jadwal olahraga saat hujan")),
     ],
     "Saudara": [
         ("nasihat_adik", ("adik tersinggung dinasihati", "adik marah saat dinasihati", "menasihati adik")),
-        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur")),
+        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur", "masih marah soal tadi pagi", "pulang setelah bertengkar")),
         ("pilih_kasih", ("orang tua pilih kasih", "merasa dibandingkan", "iri kepada saudara")),
     ],
     "Tetangga": [
@@ -114,12 +114,12 @@ ISSUE_GROUPS = {
     ],
     "Pekerjaan": [
         ("tugas_mendadak", ("atasan memberi tugas mendadak", "tugas mendadak dari pimpinan", "pekerjaan tiba tiba menumpuk", "tugas menumpuk")),
-        ("kerja_sama_kolega", ("sulit bekerja sama dengan kolega", "konflik dengan rekan kerja", "kerja tim di kantor")),
+        ("kerja_sama_kolega", ("sulit bekerja sama dengan kolega", "konflik dengan rekan kerja", "kerja tim di kantor", "keluhan rekan kerja", "salah paham soal tugas")),
         ("beban_kerja", ("beban kerja berlebihan", "lembur terus menerus", "kelelahan karena pekerjaan")),
     ],
     "Sekolah": [
         ("kecemasan_ujian", ("murid takut menghadapi ulangan", "cemas menghadapi ujian", "takut saat tes", "khawatir nilai ujian", "takut ulangan", "cemas ujian")),
-        ("kesulitan_memahami_pelajaran", ("anak sulit memahami pelajaran", "membantu murid memahami materi", "kesulitan belajar di kelas")),
+        ("kesulitan_memahami_pelajaran", ("anak sulit memahami pelajaran", "membantu murid memahami materi", "membantu anak memahami materi", "tidak paham pelajaran", "kesulitan belajar di kelas")),
         ("perundungan_sekolah", ("dibully teman sekolah", "perundungan di kelas", "diejek teman sekelas")),
     ],
     "Kampus": [
@@ -128,7 +128,7 @@ ISSUE_GROUPS = {
         ("organisasi_kampus", ("kegiatan organisasi mahasiswa", "aktif di bem", "ukm kampus")),
     ],
     "Perdagangan": [
-        ("diskon_pembelian_banyak", ("potongan harga membeli banyak", "diskon pembelian grosir", "harga khusus pembelian banyak")),
+        ("diskon_pembelian_banyak", ("potongan harga membeli banyak", "potongan membeli banyak", "diskon pembelian grosir", "harga khusus pembelian banyak")),
         ("tawar_menawar", ("pembeli menawar barang", "menawar barang", "menawar ikan", "menawar harga", "menawar harga di pasar", "pedagang dan pembeli negosiasi harga")),
         ("barang_hilang", ("barang tertinggal di toko", "kehilangan barang belanjaan")),
     ],
