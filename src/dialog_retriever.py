@@ -94,13 +94,17 @@ class DialogRetriever:
             [tokens for _, tokens in self._example_docs]
         )
         self._conversation_docs = []
+        self._conversation_theme_tokens = []
         for item in self.conversations:
             turns = item.get("turns", [])
             content = " ".join(
-                [item.get("title", ""), item.get("theme", ""), item.get("theme_terms", "")] +
+                [item.get("title", "")] +
                 [f"{turn.get('speaker', '')} {turn.get('text', '')}" for turn in turns]
             )
             self._conversation_docs.append((item, _tokens(content)))
+            self._conversation_theme_tokens.append(
+                set(_tokens(item.get("theme_terms", "")))
+            )
         self._conversation_idf = self._build_idf(
             [tokens for _, tokens in self._conversation_docs]
         )
@@ -221,15 +225,25 @@ class DialogRetriever:
         if not query_tokens:
             return []
         scored = []
-        for conversation, doc_tokens in self._conversation_docs:
-            score = self._score(
+        for index, (conversation, doc_tokens) in enumerate(self._conversation_docs):
+            content_score = self._score(
                 query_tokens, doc_tokens, self._conversation_idf,
                 len(self._conversation_docs), self._avg_conversation_length,
             )
-            if score <= 0:
+            # Metadata tema hanya membantu mengurutkan hasil yang sudah cocok
+            # dengan isi percakapan; metadata tidak boleh meloloskan dokumen sendiri.
+            if content_score <= 0:
                 continue
+            theme_tokens = self._conversation_theme_tokens[index]
+            theme_match = (
+                len(set(query_tokens).intersection(theme_tokens))
+                / len(set(query_tokens))
+            )
+            score = min(1.0, content_score + 0.08 * theme_match)
             scored.append({
                 "score": round(score, 6),
+                "content_score": round(content_score, 6),
+                "theme_match": round(theme_match, 6),
                 "id": conversation.get("id"),
                 "title": conversation.get("title"),
                 "theme": conversation.get("theme", "Umum"),
