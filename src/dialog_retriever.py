@@ -83,12 +83,13 @@ class DialogRetriever:
 
     def __init__(self, memory_path="data/pengetahuan_dialog.json"):
         data = json.loads(Path(memory_path).read_text(encoding="utf-8"))
-        if data.get("format") != "joni-dialog-memory" or data.get("version") != 1:
-            raise ValueError("Format memori dialog Joni tidak dikenal.")
-        self.idf = data["idf"]
-        self.examples = data["examples"]
-        self.neural_mini = NeuralMini(data.get("neural_mini"))
-        self.conversations = data.get("conversations", [])
+        if data.get("format") != "joni-neural-memory" or data.get("version") != 1:
+            raise ValueError("Format memori Neural Mini Joni tidak dikenal.")
+        knowledge = data.get("knowledge", {})
+        self.idf = knowledge["idf"]
+        self.examples = knowledge["examples"]
+        self.neural_mini = NeuralMini(data.get("model"))
+        self.conversations = knowledge.get("conversations", [])
         self._example_docs = [
             (item, _tokens(item.get("instruction", "")))
             for item in self.examples
