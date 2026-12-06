@@ -14,6 +14,8 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from src.neural_mini import train_neural_mini
+
 TOKEN_RE = re.compile(r"[\w]+", re.UNICODE)
 PAIR_RE = re.compile(
     r"^Instruction:\s*(.*?)\s*\nResponse:\s*(.*)$", re.DOTALL
@@ -123,14 +125,22 @@ def build_index(
         })
 
     full_conversations = conversations or []
+    neural_training_texts = [
+        f"{item['instruction']} {item['response']}" for item in unique
+    ]
+    neural_training_texts.extend(
+        " ".join([item.get("title", "")] + [turn["text"] for turn in item["turns"]])
+        for item in full_conversations
+    )
+    neural_mini = train_neural_mini(neural_training_texts)
     return {
         "format": "joni-dialog-memory",
         "version": 1,
-        "method": "bm25-retrieval-plus-multi-turn-storage",
+        "method": "bm25-plus-neural-mini-semantic-retrieval-and-multi-turn-storage",
         "description": (
-            "Pasangan lama diindeks untuk pencarian BM25. Percakapan multi-giliran "
-            "disimpan utuh dengan urutan pembicara dan digunakan sebagai konteks, "
-            "bukan bank jawaban atau template respons."
+            "BM25 mencari kecocokan kata; Neural Mini menyediakan skor kemiripan "
+            "embedding yang dilatih ringan dari korpus. Percakapan multi-giliran "
+            "disimpan utuh sebagai konteks, bukan bank jawaban atau template."
         ),
         "stats": {
             "source_pairs": len(pairs),
@@ -142,6 +152,7 @@ def build_index(
             ),
         },
         "idf": idf,
+        "neural_mini": neural_mini,
         "examples": examples,
         "conversations": full_conversations,
     }
