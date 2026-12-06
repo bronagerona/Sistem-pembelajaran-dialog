@@ -44,10 +44,9 @@ def _stem(token: str) -> str:
         if word.endswith(suffix) and len(word) - len(suffix) >= 4:
             word = word[:-len(suffix)]
             break
-    for suffix in ("nya", "ku", "mu"):
-        if word.endswith(suffix) and len(word) - len(suffix) >= 4:
-            word = word[:-len(suffix)]
-            break
+    # "-ku" dan "-mu" ambigu dengan akhir kata dasar, jadi tidak dipangkas.
+    if word.endswith("nya") and len(word) - 3 >= 4:
+        word = word[:-3]
 
     prefix_removed = False
     for prefix, replacement in _PREFIXES:
@@ -142,7 +141,7 @@ class DialogRetriever:
         # Minimal tiga istilah isi dan cakupan kueri yang cukup.
         # Ini menahan dokumen umum yang hanya cocok pada sebagian kecil kueri.
         coverage = len(matched) / len(query_terms)
-        if len(matched) < min(3, len(query_terms)) or coverage < 0.60:
+        if len(matched) < min(3, len(query_terms)) or coverage <= 0.80:
             return 0.0
 
         total_docs = max(1, total_docs)
