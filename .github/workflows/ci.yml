@@ -29,3 +29,5 @@ jobs:
         run: PYTHONPATH=. python scripts/evaluasi_mesin_tema.py
       - name: Evaluasi relevansi hasil pencarian
         run: PYTHONPATH=. python scripts/evaluasi_relevansi_tema.py
+      - name: Uji parafrasa pada korpus nyata
+        run: PYTHONPATH=. python scripts/evaluasi_parafrasa_korpus.py
