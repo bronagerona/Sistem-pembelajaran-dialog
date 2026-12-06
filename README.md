@@ -7,16 +7,18 @@ Repositori khusus untuk mengumpulkan, memproses, menyimpan, dan mencari pengetah
 - Mempertahankan urutan pembicara dan isi percakapan.
 - Membentuk indeks pencarian BM25 dari pasangan Instruction/Response.
 - Mengambil contoh dan percakapan relevan sebagai **konteks pembelajaran**.
+- Menyediakan eksperimen Neural Mini berbasis embedding skip-gram ringan, tanpa paket pihak ketiga atau model eksternal.
 - Tidak mengubah contoh dialog menjadi bank jawaban atau template balasan.
 
-Repositori ini adalah sistem pembelajaran dan pencarian pengetahuan. Ia **bukan mesin generatif percakapan** dan tidak otomatis menyalin respons dari korpus sebagai balasan.
+Repositori ini adalah sistem pembelajaran dan pencarian pengetahuan. BM25 tetap menjadi pencarian leksikal; Neural Mini menambahkan pencarian kemiripan embedding secara terpisah. Neural Mini bukan model bahasa generatif dan tidak otomatis menyalin respons dari korpus sebagai balasan. Hasilnya masih eksperimental dan perlu evaluasi sebelum dipakai untuk menentukan konteks utama.
 
 ## Struktur
 - `data/dialog_alami_joni_500.txt` — pasangan dialog pembelajaran.
 - `data/dialog_keluarga_alami_joni_batch6.txt` — percakapan keluarga multi-giliran.
 - `data/pengetahuan_dialog.json` — hasil indeks/memori yang dibangun dari sumber data.
 - `scripts/belajar_dialog.py` — parser dan pembangun indeks memori.
-- `src/dialog_retriever.py` — pencarian pasangan dan percakapan relevan.
+- `src/dialog_retriever.py` — pencarian BM25 dan akses skor semantik terpisah.
+- `src/neural_mini.py` — Neural Mini untuk mempelajari embedding kata dari korpus.
 - `tests/` — pengujian format, proses belajar, dan pencarian.
 
 ## Menjalankan tes
