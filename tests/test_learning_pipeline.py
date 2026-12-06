@@ -32,9 +32,11 @@ class LearningPipelineTests(unittest.TestCase):
             ],
         }]
         memory = build_index(pairs, conversations)
-        self.assertEqual(memory["stats"]["source_conversations"], 1)
-        self.assertEqual(memory["stats"]["conversation_turns"], 2)
-        self.assertEqual(memory["conversations"][0]["turns"], conversations[0]["turns"])
+        self.assertEqual(memory["format"], "joni-neural-memory")
+        self.assertEqual(memory["knowledge"]["stats"]["source_conversations"], 1)
+        self.assertEqual(memory["knowledge"]["stats"]["conversation_turns"], 2)
+        self.assertEqual(memory["knowledge"]["conversations"][0]["turns"], conversations[0]["turns"])
+        self.assertEqual(memory["model"]["format"], "joni-neural-mini")
 
     def test_retriever_mengembalikan_konteks_percakapan_utuh(self):
         retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
