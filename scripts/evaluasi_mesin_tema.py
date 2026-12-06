@@ -1,9 +1,4 @@
-"""Evaluasi diagnostik mesin pencarian tema pada memori dialog nyata.
-
-Menguji pengenalan tema dan ketersediaan hasil. Ini bukan akurasi relevansi
-karena label relevansi tiap pertanyaan-dialog belum dianotasi manusia.
-"""
-from collections import Counter
+"""Diagnostik pencarian tema dan masalah pada seluruh memori dialog."""
 from pathlib import Path
 
 from src.theme_search import ThemeSearch
@@ -29,29 +24,31 @@ CASES = [
 
 
 def main():
-    memory = Path("data/pengetahuan_dialog.json")
-    engine = ThemeSearch(memory)
+    engine = ThemeSearch(Path("data/pengetahuan_dialog.json"))
     correct = 0
     has_results = 0
     print(f"Percakapan dalam memori: {len(engine.conversations)}")
     print(f"Jumlah kueri diagnostik: {len(CASES)}")
-    print("-" * 88)
+    print("-" * 100)
     for expected, query in CASES:
         detected = engine.detect_themes(query)
         predicted = detected[0]["theme"] if detected else "(tidak dikenal)"
         results = engine.search(query, limit=3)
         correct += predicted == expected
         has_results += bool(results)
-        top = results[0] if results else None
-        title = top.get("title", "(tanpa judul)") if top else "(tidak ada hasil)"
-        result_theme = top.get("theme", "-") if top else "-"
-        print(f"[{ 'OK' if predicted == expected else 'CEK' }] {expected} -> {predicted}")
-        print(f"  Tanya : {query}")
-        print(f"  Hasil : {result_theme} | {title}")
-    print("-" * 88)
+        print(f"[{'OK' if predicted == expected else 'CEK'}] {expected} -> {predicted}")
+        print(f"  Tanya: {query}")
+        for rank, item in enumerate(results, 1):
+            issues = ",".join(item["matched_issues"]) or "-"
+            terms = ",".join(item["matched_terms"][:8]) or "-"
+            print(f"  {rank}. [{item['theme']}] {item.get('title') or '(tanpa judul)'} "
+                  f"| skor={item['score']:.4f} | masalah={issues} | istilah={terms}")
+        if not results:
+            print("  (tidak ada hasil)")
+    print("-" * 100)
     print(f"Pengenalan tema top-1: {correct}/{len(CASES)}")
     print(f"Kueri dengan hasil: {has_results}/{len(CASES)}")
-    print("CATATAN: hasil tersedia bukan bukti relevansi. Topik hasil perlu dinilai manusia.")
+    print("CATATAN: ini diagnostik otomatis, bukan ukuran relevansi. Hasil top-3 tetap perlu dinilai manusia.")
 
 
 if __name__ == "__main__":
