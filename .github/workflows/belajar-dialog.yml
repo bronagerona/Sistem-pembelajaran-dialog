@@ -23,29 +23,53 @@ jobs:
           python scripts/belajar_dialog.py \
             --input data/dialog_alami_joni_500.txt \
             --conversation-input data/dialog_keluarga_alami_joni_batch6.txt \
+            --conversation-theme Keluarga \
             --conversation-input data/dialog_liburan_keluarga_alami_joni_batch7.txt \
+            --conversation-theme Keluarga \
             --conversation-input data/dialog_tetangga_gotong_royong_alami_joni_batch8.txt \
+            --conversation-theme Tetangga \
             --conversation-input data/dialog_suami_istri_alami_joni_batch9.txt \
+            --conversation-theme Keluarga \
             --conversation-input data/dialog_suami_istri_alami_joni_batch10.txt \
+            --conversation-theme Keluarga \
             --conversation-input data/dialog_suami_istri_alami_joni_batch11.txt \
+            --conversation-theme Keluarga \
             --conversation-input data/dialog_istri_tetangga_ngerumpi_alami_joni_batch12.txt \
+            --conversation-theme Tetangga \
             --conversation-input data/dialog_istri_tetangga_ngerumpi_alami_joni_batch13.txt \
+            --conversation-theme Tetangga \
             --conversation-input data/dialog_istri_tetangga_ngerumpi_alami_joni_batch14.txt \
+            --conversation-theme Tetangga \
             --conversation-input data/dialog_random_alami_joni_batch15.txt \
+            --conversation-theme Umum \
             --conversation-input data/dialog_antar_saudara_alami_joni_batch16.txt \
+            --conversation-theme Saudara \
             --conversation-input data/dialog_antar_saudara_alami_joni_batch17.txt \
+            --conversation-theme Saudara \
             --conversation-input data/dialog_antar_saudara_alami_joni_batch18.txt \
+            --conversation-theme Saudara \
             --conversation-input data/dialog_antar_saudara_alami_joni_batch19.txt \
+            --conversation-theme Saudara \
             --conversation-input data/dialog_lingkungan_kerja_alami_joni_batch20.txt \
+            --conversation-theme Pekerjaan \
             --conversation-input data/dialog_lingkungan_kerja_alami_joni_batch21.txt \
+            --conversation-theme Pekerjaan \
             --conversation-input data/dialog_murid_sekolah_alami_joni_batch22.txt \
+            --conversation-theme Sekolah \
             --conversation-input data/dialog_murid_sekolah_alami_joni_batch23.txt \
+            --conversation-theme Sekolah \
             --conversation-input data/dialog_mahasiswa_kampus_alami_joni_batch24.txt \
+            --conversation-theme Kampus \
             --conversation-input data/dialog_mahasiswa_kampus_alami_joni_batch25.txt \
+            --conversation-theme Kampus \
             --conversation-input data/dialog_mahasiswa_kampus_alami_joni_batch26.txt \
+            --conversation-theme Kampus \
             --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch27.txt \
+            --conversation-theme Perdagangan \
             --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch28.txt \
+            --conversation-theme Perdagangan \
             --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch29.txt
+            --conversation-theme Perdagangan
       - name: Tes hasil pembelajaran
         run: python -m unittest discover -s tests -v
       - name: Simpan hasil belajar
