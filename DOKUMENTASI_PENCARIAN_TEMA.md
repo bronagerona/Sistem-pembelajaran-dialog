@@ -74,3 +74,17 @@ Uji ini berbeda dari tes unit dengan korpus sintetis: sumber hasilnya adalah
 memori Joni yang sebenarnya. Namun, hasilnya tetap diagnostik berbasis kelompok
 ungkapan eksplisit, bukan penilaian relevansi manusia atau bukti pemahaman bahasa
 bebas. Workflow CI menjalankannya setelah evaluasi relevansi.
+
+
+## Uji generalisasi kueri tertahan
+
+Skrip `scripts/evaluasi_generalisasi_tema.py` menguji delapan kueri baru dengan
+susunan kata yang sengaja tidak memakai frasa eksplisit pada `ISSUE_GROUPS`.
+Setiap kueri harus bebas dari deteksi kelompok isu eksplisit agar hasilnya tidak
+sekadar mengulang frasa yang sudah ditanamkan. Evaluasi memeriksa ketepatan tema
+dan apakah dialog acuan yang ditinjau manual muncul di top-5.
+
+Uji ini lebih ketat daripada uji parafrasa sebelumnya, tetapi cakupannya masih
+delapan kueri dan dialog acuannya tetap ditetapkan secara manual. Hasilnya harus
+dibaca sebagai pemeriksaan generalisasi awal, bukan bukti pemahaman semantik umum.
+Workflow CI menjalankan uji ini setelah evaluasi tema, relevansi, dan parafrasa.
