@@ -5,26 +5,35 @@ from src.semantic_relations import SemanticRelations
 from src.theme_search import ThemeSearch
 
 
+# Semua kata acuan di bawah ini telah diperiksa keberadaannya di korpus.
+# Pasangan menunjukkan asosiasi yang diharapkan, bukan klaim sinonim.
 PAIRS = [
-    ("takut", "cemas"),
+    ("takut", "khawatir"),
     ("musik", "berisik"),
     ("marah", "kesal"),
     ("pekerjaan", "kantor"),
-    ("tugas", "deadline"),
+    ("tugas", "belajar"),
     ("membeli", "belanja"),
-    ("ujian", "ulangan"),
+    ("ujian", "nilai"),
 ]
 
 
 def main():
     memory = ThemeSearch(Path("data/pengetahuan_dialog.json"))
     relations = SemanticRelations(memory.conversations)
-    print(f"Konteks ujaran/dialog dianalisis: {relations.document_count}")
+    print(f"Giliran kata yang dianalisis: {relations.document_count}")
     print(f"Kata dengan vektor konteks: {len(relations.vectors)}")
-    print("Pasangan acuan diperiksa dalam bentuk kata asli, bukan hasil stemming.")
+    print("Konteks dibatasi pada jendela kata lokal dan giliran sebelum/sesudah.")
+    print("Bobot PPMI mengurangi pengaruh kata konteks yang terlalu umum.")
     print("Asosiasi konteks bukan otomatis sinonim atau makna yang sama.")
     print("-" * 88)
     for left, right in PAIRS:
+        if left not in relations.word_frequency:
+            print(f"{left} -> {right}: kata sumber tidak ada di korpus")
+            continue
+        if right not in relations.word_frequency:
+            print(f"{left} -> {right}: kata acuan tidak ada di korpus")
+            continue
         results = relations.similar_terms(left, limit=10)
         ranked = next(
             (index for index, item in enumerate(results, 1)
