@@ -56,12 +56,12 @@ def _stem(token: str) -> str:
             prefix_removed = True
             break
 
+    # Jangan memangkas -ku/-mu: "bertemu" bukan kata dasar "berte".
+    # Hindari juga membuang vokal akhir yang sering bagian dari kata dasar.
     if word.endswith("kan") and len(word) >= 7:
         word = word[:-3]
     elif word.endswith("an") and len(word) >= 6:
         word = word[:-2]
-    elif not prefix_removed and word.endswith("i") and len(word) >= 6:
-        word = word[:-1]
     return word
 
 
@@ -139,8 +139,10 @@ class DialogRetriever:
         matched = query_terms.intersection(frequencies)
         # Hindari konteks yang hanya kebetulan berbagi satu kata.
         # Untuk pertanyaan panjang, dua kata yang kebetulan sama belum cukup.
-        # Maksimal tiga istilah isi diwajibkan agar konteks yang dipilih lebih relevan.
-        if len(matched) < min(3, len(query_terms)):
+        # Minimal tiga istilah isi dan cakupan kueri yang cukup.
+        # Ini menahan dokumen umum yang hanya cocok pada sebagian kecil kueri.
+        coverage = len(matched) / len(query_terms)
+        if len(matched) < min(3, len(query_terms)) or coverage < 0.60:
             return 0.0
 
         total_docs = max(1, total_docs)
@@ -158,7 +160,6 @@ class DialogRetriever:
 
         # Skor dibatasi dan dikalikan cakupan agar satu kata umum tidak menang.
         normalized = score / (score + 4.0)
-        coverage = len(matched) / len(query_terms)
         return min(1.0, normalized * (0.55 + 0.45 * coverage))
 
     def search(self, query: str, limit: int = 3) -> list[dict]:
