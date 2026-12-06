@@ -33,6 +33,14 @@ class LearningPipelineTests(unittest.TestCase):
         self.assertGreaterEqual(len(pairs), 500)
         self.assertGreater(len(conversations), 0)
         self.assertTrue(all(len(item["turns"]) >= 2 for item in conversations))
+        themed = parse_conversations(
+            ROOT / "data/dialog_keluarga_alami_joni_batch6.txt", "Keluarga"
+        )
+        self.assertTrue(all(item["theme"] == "Keluarga" for item in themed))
+        self.assertTrue(all(
+            item["source_file"] == "dialog_keluarga_alami_joni_batch6.txt"
+            for item in themed
+        ))
 
     def test_index_mempertahankan_percakapan_multi_giliran(self):
         pairs = [{"instruction": "Aku lapar", "response": "Sudah makan?"}]
