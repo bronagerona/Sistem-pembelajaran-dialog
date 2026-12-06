@@ -13,7 +13,7 @@ import json
 import re
 from pathlib import Path
 
-_WORDS = re.compile(r"[\\w]+", re.UNICODE)
+_WORDS = re.compile(r"[\w]+", re.UNICODE)
 
 # Tiap tema punya nama, istilah pengenal, dan kelompok konsep yang saling terkait.
 # Kelompok konsep menghubungkan variasi ungkapan, bukan menyediakan jawaban.
@@ -95,7 +95,26 @@ THEMES = {
 
 
 def _normalize(text: str) -> set[str]:
-    return {word for word in _WORDS.findall(text.casefold()) if len(word) > 1}
+    """Normalisasi ringan; simpan bentuk asli dan variasi imbuhan umum."""
+    result = set()
+    prefixes = ("meny", "meng", "men", "mem", "peny", "peng", "pen", "pem", "ber", "ter", "per", "di", "me", "pe")
+    suffixes = ("nya", "lah", "kah", "kan", "an", "ku", "mu")
+    for word in _WORDS.findall(text.casefold()):
+        if len(word) < 2:
+            continue
+        result.add(word)
+        base = word
+        for suffix in suffixes:
+            if base.endswith(suffix) and len(base) - len(suffix) >= 3:
+                base = base[:-len(suffix)]
+                break
+        for prefix in prefixes:
+            if base.startswith(prefix) and len(base) - len(prefix) >= 3:
+                base = base[len(prefix):]
+                break
+        if len(base) > 1:
+            result.add(base)
+    return result
 
 
 def _concepts_for(tokens: set[str], theme_data: dict) -> set[int]:
