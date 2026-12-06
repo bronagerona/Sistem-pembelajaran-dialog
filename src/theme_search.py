@@ -160,6 +160,26 @@ def _normalize(text: str) -> set[str]:
     return result
 
 
+def _root_tokens(text: str) -> set[str]:
+    """Token isi tanpa menghitung bentuk berimbuhan dan akarnya dua kali."""
+    result = set()
+    for word in _WORDS.findall(text.casefold()):
+        if len(word) < 2:
+            continue
+        base = word
+        for suffix in _SUFFIXES:
+            if base.endswith(suffix) and len(base) - len(suffix) >= 3:
+                base = base[:-len(suffix)]
+                break
+        for prefix in _PREFIXES:
+            if base.startswith(prefix) and len(base) - len(prefix) >= 3:
+                base = base[len(prefix):]
+                break
+        if len(base) > 1:
+            result.add(base)
+    return result
+
+
 def _phrase_tokens(phrase: str) -> set[str]:
     return _normalize(phrase) - _STOPWORDS
 
@@ -245,7 +265,7 @@ class ThemeSearch:
             if item["score"] >= max(1.5, best_theme_score * 0.75)
         }
         ranked = []
-        informative_query = tokens - _STOPWORDS
+        informative_query = _root_tokens(query) - _STOPWORDS
         # Isu tertentu dapat muncul pada tema penyimpanan yang berbeda.
         # Aktifkan tema lain hanya jika query cocok dengan isu eksplisitnya.
         query_issues = {
@@ -265,7 +285,7 @@ class ThemeSearch:
             query_concepts = _concepts_for(tokens, THEMES[theme])
             content_concepts = _concepts_for(content_tokens, THEMES[theme])
             shared_concepts = query_concepts.intersection(content_concepts)
-            content_hits = informative_query.intersection(content_tokens)
+            content_hits = informative_query.intersection(_root_tokens(content))
             if not content_hits and not shared_concepts and not shared_issues:
                 continue
             # Bobot kata memakai frekuensi dokumen: istilah yang langka
