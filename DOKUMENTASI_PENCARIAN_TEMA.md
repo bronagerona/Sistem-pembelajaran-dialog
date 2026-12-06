@@ -62,3 +62,15 @@ tidak dimasukkan ke rata-rata Recall/MRR/nDCG.
 Label relevansi merupakan penilaian manual awal, bukan kebenaran mutlak.
 Jika korpus atau penilaian berubah, label acuan perlu diperiksa kembali.
 Workflow CI menjalankan evaluasi ini setelah tes otomatis dan diagnostik tema.
+
+## Uji parafrasa pada korpus nyata
+
+Skrip `scripts/evaluasi_parafrasa_korpus.py` menjalankan tiga kueri parafrasa
+langsung terhadap seluruh percakapan yang tersimpan dalam `data/pengetahuan_dialog.json`.
+Skrip melaporkan apakah kelompok masalah terdeteksi dan apakah top-5 retrieval
+benar-benar memuat dialog korpus dengan kelompok masalah yang sama.
+
+Uji ini berbeda dari tes unit dengan korpus sintetis: sumber hasilnya adalah
+memori Joni yang sebenarnya. Namun, hasilnya tetap diagnostik berbasis kelompok
+ungkapan eksplisit, bukan penilaian relevansi manusia atau bukti pemahaman bahasa
+bebas. Workflow CI menjalankannya setelah evaluasi relevansi.
