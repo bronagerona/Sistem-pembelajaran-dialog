@@ -137,7 +137,7 @@ class LearningPipelineTests(unittest.TestCase):
             ],
         }])
         results = retriever.search_conversations(
-            "Bagaimana merawat tanaman anggrek saat musim hujan?", limit=3
+            "Bagaimana merawat tanaman anggrek hias dengan pupuk khusus saat musim hujan?", limit=3
         )
         self.assertEqual(results, [])
 
