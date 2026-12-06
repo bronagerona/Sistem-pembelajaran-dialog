@@ -92,12 +92,15 @@ Workflow CI menjalankan uji ini setelah evaluasi tema, relevansi, dan parafrasa.
 
 ## Eksperimen asosiasi kata dari percakapan
 
-Modul `src/semantic_relations.py` membangun vektor kata dari konteks lokal:
-kata-kata di sekitar setiap kemunculan dalam satu ujaran, ditambah kata dari
-giliran tepat sebelum dan sesudahnya dengan bobot lebih kecil. Pembobotan
-positive PMI (PPMI) mengurangi pengaruh kata konteks yang terlalu umum.
-Skrip `scripts/evaluasi_asosiasi_korpus.py` menampilkan kandidat asosiasi
-berdasarkan memori dialog Joni.
+Modul `src/semantic_relations.py` membangun dua jenis bukti yang dipisahkan:
+(1) asosiasi langsung dari kata yang berdekatan dalam ujaran yang sama, dan
+(2) kemiripan distribusi konteks lokal dari vektor PPMI. Asosiasi langsung
+memperhitungkan konsistensi pasangan di seluruh ujaran (Jaccard), informasi
+konteks (NPMI), serta jumlah ujaran yang mendukungnya. Kandidat menyertakan
+contoh ujaran sumber agar hasilnya dapat diperiksa, bukan hanya menerima angka
+kemiripan. Kata dari giliran tetangga tetap menjadi fitur konteks berbobot kecil,
+bukan bukti kemunculan langsung. Skrip `scripts/evaluasi_asosiasi_korpus.py`
+menampilkan kedua skor, jumlah dukungan, dan contoh bukti dari memori dialog Joni.
 
 Eksperimen ini **belum terhubung ke mesin pencari tema**. Tujuannya menguji
 apakah korpus menyediakan bukti hubungan kata sebelum asosiasi dipakai untuk
