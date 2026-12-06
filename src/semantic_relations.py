@@ -1,19 +1,29 @@
-"""Belajar asosiasi kata dari kemunculan bersama dalam percakapan.
+"""Belajar asosiasi kata dari konteks percakapan Joni.
 
-Eksperimen ini hanya membangun hubungan kata dari korpus Joni. Belum dipakai
-untuk mengubah hasil ThemeSearch; hasil asosiasi harus dievaluasi lebih dulu.
+Model kecil ini mempelajari kemunculan bersama pada tingkat ujaran dan dialog.
+Ia tidak menyatakan bahwa dua kata adalah sinonim; ia hanya mengusulkan kata
+yang memiliki pola konteks serupa.
 """
 from __future__ import annotations
 
 import math
+import re
 from collections import Counter, defaultdict
 from itertools import combinations
 
-from src.theme_search import _STOPWORDS, _root_tokens
+from src.theme_search import _STOPWORDS
+
+_WORDS = re.compile(r"[\\w]+", re.UNICODE)
+_EXTRA_STOPWORDS = {
+    "gue", "gua", "lo", "lu", "nih", "sih", "dong", "kok", "deh",
+    "aku", "saya", "kamu", "anda", "kami", "kita", "mereka", "dia",
+    "iya", "ya", "oke", "baik", "oh", "nah", "jadi", "begitu",
+}
+_STOP = _STOPWORDS | _EXTRA_STOPWORDS
 
 
 class SemanticRelations:
-    """Mempelajari kata-kata yang muncul dalam konteks percakapan serupa."""
+    """Membangun vektor konteks kata dari korpus dialog."""
 
     def __init__(self, conversations):
         self.document_count = 0
@@ -23,50 +33,75 @@ class SemanticRelations:
         self._fit(conversations)
 
     @staticmethod
-    def _tokens(conversation):
-        content = " ".join(
-            [conversation.get("title", "")] +
-            [turn.get("text", "") for turn in conversation.get("turns", [])]
-        )
+    def _tokens(text):
+        # Bentuk kata asli dipertahankan. Stemming ringan proyek sebelumnya
+        # dapat mengubah kata Indonesia menjadi fragmen seperti "eliti".
         return {
-            token for token in _root_tokens(content)
-            if len(token) >= 3 and token not in _STOPWORDS
+            word for word in _WORDS.findall(text.casefold())
+            if len(word) >= 3 and word not in _STOP
         }
 
+    @classmethod
+    def _contexts(cls, conversation):
+        turns = conversation.get("turns", [])
+        utterances = [
+            cls._tokens(turn.get("text", ""))
+            for turn in turns
+            if turn.get("text", "").strip()
+        ]
+        utterances = [tokens for tokens in utterances if tokens]
+        contexts = list(utterances)
+
+        # Gabungkan dua ujaran berurutan agar kata dalam respons tetap
+        # memiliki konteks percakapan, tanpa melebur seluruh dialog menjadi
+        # satu kantong kata yang terlalu luas.
+        for left, right in zip(utterances, utterances[1:]):
+            combined = left | right
+            if combined:
+                contexts.append(combined)
+
+        title_tokens = cls._tokens(conversation.get("title", ""))
+        if title_tokens:
+            contexts.append(title_tokens)
+        return contexts
+
     def _fit(self, conversations):
-        documents = [self._tokens(item) for item in conversations]
-        self.document_count = len(documents)
-        for tokens in documents:
+        contexts = [
+            context
+            for conversation in conversations
+            for context in self._contexts(conversation)
+        ]
+        self.document_count = len(contexts)
+
+        for tokens in contexts:
             self.document_frequency.update(tokens)
             for left, right in combinations(sorted(tokens), 2):
                 self.cooccurrence[left][right] += 1
                 self.cooccurrence[right][left] += 1
 
-        # Bobot positive PMI mengurangi pengaruh kata yang sering muncul
-        # bersama hampir semua kata hanya karena sangat umum.
-        for word, contexts in self.cooccurrence.items():
+        for word, neighbors in self.cooccurrence.items():
             vector = {}
-            word_df = self.document_frequency[word]
-            for context, count in contexts.items():
-                context_df = self.document_frequency[context]
-                # IDF halus tetap memberi bobot pada konteks yang muncul
-                # di semua dokumen kecil, tanpa menganggapnya sangat khas.
+            for neighbor, count in neighbors.items():
+                frequency = self.document_frequency[neighbor]
                 idf = math.log(
-                    (self.document_count + 1)
-                    / (context_df + 0.5)
+                    (self.document_count + 1) / (frequency + 0.5)
                 )
                 weight = count * idf
                 if weight > 0:
-                    vector[context] = weight
+                    vector[neighbor] = weight
             if vector:
                 self.vectors[word] = vector
 
     def similar_terms(self, term, limit=8, min_similarity=0.05):
-        """Kembalikan kata dengan pola konteks paling mirip dengan term."""
-        word = next(iter(_root_tokens(term)), "")
+        """Usulkan kata dengan tetangga konteks yang mirip."""
+        tokens = self._tokens(term)
+        if not tokens:
+            return []
+        word = next(iter(tokens))
         source = self.vectors.get(word)
         if not source:
             return []
+
         source_norm = math.sqrt(sum(value * value for value in source.values()))
         results = []
         for candidate, vector in self.vectors.items():
@@ -85,6 +120,14 @@ class SemanticRelations:
                     "term": candidate,
                     "similarity": round(similarity, 6),
                     "shared_contexts": sorted(shared),
+                    "shared_context_count": len(shared),
                 })
-        results.sort(key=lambda item: item["similarity"], reverse=True)
+        results.sort(
+            key=lambda item: (
+                item["similarity"],
+                item["shared_context_count"],
+                item["term"],
+            ),
+            reverse=True,
+        )
         return results[:max(1, int(limit))]
