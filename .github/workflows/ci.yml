@@ -29,7 +29,7 @@ jobs:
         run: PYTHONPATH=. python scripts/evaluasi_mesin_tema.py
       - name: Evaluasi relevansi hasil pencarian
         run: PYTHONPATH=. python scripts/evaluasi_relevansi_tema.py
-      - name: Bandingkan BM25 lama dan pencarian tema baru
-        run: PYTHONPATH=. python scripts/bandingkan_bm25_dan_tema.py
       - name: Uji parafrasa pada korpus nyata
         run: PYTHONPATH=. python scripts/evaluasi_parafrasa_korpus.py
+      - name: Uji generalisasi kueri tema yang ditahan
+        run: PYTHONPATH=. python scripts/evaluasi_generalisasi_tema.py
