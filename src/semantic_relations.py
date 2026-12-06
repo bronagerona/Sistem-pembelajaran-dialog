@@ -181,12 +181,15 @@ class SemanticRelations:
             (support * self.utterance_count)
             / (left_frequency * right_frequency)
         )
-        if pmi <= 0 or pair_probability >= 1:
-            return 0.0
-        npmi = pmi / -math.log(pair_probability)
+        npmi = (
+            max(0.0, min(1.0, pmi / -math.log(pair_probability)))
+            if pmi > 0 and pair_probability < 1 else 0.0
+        )
+        # Jaccard menangkap konsistensi pasangan walau kata-katanya umum.
+        jaccard = support / (left_frequency + right_frequency - support)
         # Dukungan berulang diberi kepercayaan lebih tinggi daripada satu contoh.
         confidence = min(1.0, math.log1p(support) / math.log1p(4))
-        return max(0.0, min(1.0, npmi)) * confidence
+        return (0.65 * jaccard + 0.35 * npmi) * confidence
 
     def similar_terms(self, term, limit=8, min_similarity=0.05):
         """Kembalikan asosiasi dengan skor dan contoh bukti yang dapat diperiksa.
