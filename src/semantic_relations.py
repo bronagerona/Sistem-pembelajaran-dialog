@@ -1,15 +1,13 @@
-"""Belajar asosiasi kata dari konteks percakapan Joni.
+"""Asosiasi kata berdasarkan konteks lokal dalam percakapan Joni.
 
-Model kecil ini mempelajari kemunculan bersama pada tingkat ujaran dan dialog.
-Ia tidak menyatakan bahwa dua kata adalah sinonim; ia hanya mengusulkan kata
-yang memiliki pola konteks serupa.
+Modul ini mempelajari kata-kata yang muncul pada lingkungan ujaran serupa.
+Hasilnya adalah petunjuk asosiasi, bukan klaim sinonim atau pemahaman makna.
 """
 from __future__ import annotations
 
 import math
 import re
 from collections import Counter, defaultdict
-from itertools import combinations
 
 from src.theme_search import _STOPWORDS
 
@@ -23,81 +21,96 @@ _STOP = _STOPWORDS | _EXTRA_STOPWORDS
 
 
 class SemanticRelations:
-    """Membangun vektor konteks kata dari korpus dialog."""
+    """Membangun vektor kata dari jendela konteks lokal dan giliran tetangga."""
+
+    WINDOW = 4
+    NEIGHBOR_WEIGHT = 0.35
 
     def __init__(self, conversations):
         self.document_count = 0
-        self.document_frequency = Counter()
-        self.cooccurrence = defaultdict(Counter)
+        self.word_context_counts = defaultdict(Counter)
+        self.word_frequency = Counter()
+        self.context_frequency = Counter()
         self.vectors = {}
         self._fit(conversations)
 
     @staticmethod
     def _tokens(text):
-        # Bentuk kata asli dipertahankan. Stemming ringan proyek sebelumnya
-        # dapat mengubah kata Indonesia menjadi fragmen seperti "eliti".
-        return {
+        return [
             word for word in _WORDS.findall(text.casefold())
             if len(word) >= 3 and word not in _STOP
-        }
+        ]
 
     @classmethod
-    def _contexts(cls, conversation):
+    def _fit_contexts(cls, conversation):
         turns = conversation.get("turns", [])
-        utterances = [
-            cls._tokens(turn.get("text", ""))
-            for turn in turns
-            if turn.get("text", "").strip()
-        ]
-        utterances = [tokens for tokens in utterances if tokens]
-        contexts = list(utterances)
+        utterances = [cls._tokens(turn.get("text", "")) for turn in turns]
+        contexts = []
+        for turn_index, tokens in enumerate(utterances):
+            for position, word in enumerate(tokens):
+                features = Counter()
+                start = max(0, position - cls.WINDOW)
+                end = min(len(tokens), position + cls.WINDOW + 1)
+                for neighbor_pos in range(start, end):
+                    if neighbor_pos == position:
+                        continue
+                    neighbor = tokens[neighbor_pos]
+                    distance = abs(neighbor_pos - position)
+                    features[neighbor] += 1.0 / distance
 
-        # Gabungkan dua ujaran berurutan agar kata dalam respons tetap
-        # memiliki konteks percakapan, tanpa melebur seluruh dialog menjadi
-        # satu kantong kata yang terlalu luas.
-        for left, right in zip(utterances, utterances[1:]):
-            combined = left | right
-            if combined:
-                contexts.append(combined)
+                # Giliran sebelum/sesudah memberi konteks dialog, tetapi
+                # bobotnya lebih kecil daripada kata yang dekat dalam ujaran.
+                for adjacent_index in (turn_index - 1, turn_index + 1):
+                    if 0 <= adjacent_index < len(utterances):
+                        for neighbor in set(utterances[adjacent_index]):
+                            features[neighbor] += cls.NEIGHBOR_WEIGHT
 
-        title_tokens = cls._tokens(conversation.get("title", ""))
-        if title_tokens:
-            contexts.append(title_tokens)
+                if features:
+                    contexts.append((word, features))
         return contexts
 
     def _fit(self, conversations):
-        contexts = [
-            context
+        observations = [
+            observation
             for conversation in conversations
-            for context in self._contexts(conversation)
+            for observation in self._fit_contexts(conversation)
         ]
-        self.document_count = len(contexts)
+        self.document_count = len(observations)
+        total_mass = 0.0
 
-        for tokens in contexts:
-            self.document_frequency.update(tokens)
-            for left, right in combinations(sorted(tokens), 2):
-                self.cooccurrence[left][right] += 1
-                self.cooccurrence[right][left] += 1
+        for word, features in observations:
+            self.word_frequency[word] += 1
+            for context, weight in features.items():
+                self.word_context_counts[word][context] += weight
+                self.context_frequency[context] += weight
+                total_mass += weight
 
-        for word, neighbors in self.cooccurrence.items():
+        if not total_mass:
+            return
+
+        # PPMI menonjolkan konteks yang lebih khas bagi sebuah kata daripada
+        # sekadar kata yang sering muncul di hampir semua percakapan.
+        for word, contexts in self.word_context_counts.items():
+            word_mass = sum(contexts.values())
             vector = {}
-            for neighbor, count in neighbors.items():
-                frequency = self.document_frequency[neighbor]
-                idf = math.log(
-                    (self.document_count + 1) / (frequency + 0.5)
+            for context, count in contexts.items():
+                context_mass = self.context_frequency[context]
+                if not word_mass or not context_mass:
+                    continue
+                pmi = math.log(
+                    (count * total_mass) / (word_mass * context_mass)
                 )
-                weight = count * idf
-                if weight > 0:
-                    vector[neighbor] = weight
+                if pmi > 0:
+                    vector[context] = pmi
             if vector:
                 self.vectors[word] = vector
 
     def similar_terms(self, term, limit=8, min_similarity=0.05):
-        """Usulkan kata dengan tetangga konteks yang mirip."""
+        """Kembalikan kata dengan distribusi konteks lokal paling mirip."""
         tokens = self._tokens(term)
         if not tokens:
             return []
-        word = next(iter(tokens))
+        word = tokens[0]
         source = self.vectors.get(word)
         if not source:
             return []
