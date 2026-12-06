@@ -34,7 +34,8 @@ JUDGMENTS = {
     0: {("Saudara", "Adik merasa dibandingkan"): 1},
     1: {("Saudara", "Pulang setelah bertengkar"): 2},
     2: {("Keluarga", "Membagi waktu saat salah satu sibuk"): 1,
-        ("Keluarga", "Pasangan kelelahan"): 1},
+        ("Keluarga", "Pasangan kelelahan"): 1,
+        ("Keluarga", "Raka bertanya kenapa orang tua bekerja"): 1},
     # Belum ditemukan dialog yang secara jelas membahas komunikasi masalah pasangan.
     4: {("Tetangga", "Suara musik terlalu keras"): 2,
         ("Tetangga", "Meminta maaf karena berisik"): 1,
