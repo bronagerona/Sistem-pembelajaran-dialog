@@ -311,7 +311,7 @@ class ThemeSearch:
             # - selain itu ditolak, meskipun label temanya sama.
             if shared_issues:
                 match_type = "langsung"
-            elif shared_concepts and word_score >= 0.24:
+            elif shared_concepts and word_score >= 0.24 and len(content_hits) >= 2:
                 match_type = "berkaitan"
             else:
                 continue
