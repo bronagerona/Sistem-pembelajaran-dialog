@@ -121,6 +121,36 @@ class LearningPipelineTests(unittest.TestCase):
             "Menghadapi tetangga yang memutar musik saat bayi tidur",
         )
 
+    def test_kedekatan_kata_menaikkan_skor_dokumen(self):
+        from src.dialog_retriever import _tokens
+
+        query_tokens = _tokens("apel pisang mangga")
+        close_document = ["apel", "pisang", "mangga"] + ["pengisi"] * 17
+        far_document = (
+            ["apel"] + ["pengisi"] * 8 + ["pisang"]
+            + ["pengisi"] * 9 + ["mangga"]
+        )
+        idf = {"apel": 1.2, "pisang": 1.2, "mangga": 1.2}
+        close_score = DialogRetriever._score(
+            query_tokens, close_document, idf, 2, 20
+        )
+        far_score = DialogRetriever._score(
+            query_tokens, far_document, idf, 2, 20
+        )
+        self.assertGreater(close_score, far_score)
+
+    def test_bonus_kedekatan_tidak_mengabaikan_ambang_kecocokan(self):
+        from src.dialog_retriever import _tokens
+
+        score = DialogRetriever._score(
+            _tokens("apel pisang mangga jeruk"),
+            ["apel", "pisang", "mangga"] + ["pengisi"] * 7,
+            {"apel": 1.0, "pisang": 1.0, "mangga": 1.0},
+            1,
+            10,
+        )
+        self.assertEqual(score, 0.0)
+
     def test_stemming_tidak_memotong_kata_bertemu(self):
         from src.dialog_retriever import _tokens
 
