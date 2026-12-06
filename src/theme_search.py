@@ -100,7 +100,7 @@ ISSUE_GROUPS = {
         ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga")),
         ("konflik_keluarga", ("bertengkar dengan keluarga", "konflik keluarga", "cekcok dengan pasangan")),
         ("rencana_perjalanan", ("rencana liburan keluarga", "menentukan tujuan liburan", "memilih tujuan liburan", "bepergian saat libur", "perjalanan keluarga saat liburan")),
-        ("cuaca_olahraga", ("hujan mengganggu olahraga pagi", "olahraga bersama hujan", "mengganti jadwal olahraga saat hujan")),
+        ("cuaca_olahraga", ("hujan mengganggu olahraga pagi", "hujan olahraga", "olahraga bersama hujan", "mengganti jadwal olahraga saat hujan")),
     ],
     "Saudara": [
         ("nasihat_adik", ("adik tersinggung dinasihati", "adik marah saat dinasihati", "menasihati adik")),
