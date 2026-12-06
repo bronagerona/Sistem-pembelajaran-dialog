@@ -49,6 +49,35 @@ class LearningPipelineTests(unittest.TestCase):
         self.assertEqual(memory["stats"]["conversation_turns"], 2)
         self.assertEqual(memory["conversations"][0]["turns"], conversations[0]["turns"])
 
+    def test_tema_disimpan_sebagai_metadata_dan_dipakai_bm25(self):
+        retriever = make_retriever([
+            {
+                "id": 1,
+                "title": "Percakapan tentang harga",
+                "theme": "Perdagangan",
+                "theme_terms": "pasar jual beli penjual pembeli harga tawar menawar",
+                "turns": [
+                    {"speaker": "A", "text": "Aku mau membeli barang."},
+                    {"speaker": "B", "text": "Silakan, barangnya tersedia."},
+                ],
+            },
+            {
+                "id": 2,
+                "title": "Percakapan di kebun",
+                "theme": "Umum",
+                "theme_terms": "percakapan umum kegiatan sehari hari beragam topik",
+                "turns": [
+                    {"speaker": "A", "text": "Tanaman cabai tumbuh subur."},
+                    {"speaker": "B", "text": "Besok kita menyiramnya."},
+                ],
+            },
+        ])
+        results = retriever.search_conversations(
+            "pasar penjual pembeli harga tawar", limit=2
+        )
+        self.assertTrue(results)
+        self.assertEqual(results[0]["theme"], "Perdagangan")
+
     def test_retriever_mengembalikan_konteks_percakapan_utuh(self):
         retriever = make_retriever([{
             "id": 1,
