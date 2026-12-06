@@ -32,7 +32,10 @@ Perdagangan, dan Umum.
 - Klasifikasi langsung/berkaitan masih berbasis kelompok isu, konsep, dan ambang
   kecocokan istilah yang eksplisit; ini belum merupakan pemahaman semantik umum.
 - Normalisasi imbuhan masih ringan dan belum memahami seluruh parafrasa atau konteks
-  bahasa Indonesia.
+  bahasa Indonesia. Tiga variasi parafrasa yang diuji secara khusus mencakup perselisihan
+  saudara, gangguan musik malam, serta keseimbangan pekerjaan dan pengasuhan. Lulusnya
+  contoh-contoh ini hanya membuktikan dukungan pada variasi yang diuji, bukan pemahaman
+  bebas atas semua ungkapan dengan maksud serupa.
 
 ## Pengujian
 
