@@ -1,0 +1,23 @@
+name: Tes Sistem Pembelajaran Dialog Joni
+
+on:
+  push:
+    branches: [main, migrasi-sistem-pembelajaran]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil repositori
+        uses: actions/checkout@v4
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Jalankan seluruh tes
+        run: python -m unittest discover -s tests -v

@@ -1,0 +1,50 @@
+name: Belajar Dialog Joni
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  belajar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil repositori
+        uses: actions/checkout@v4
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validasi data dan tes awal
+        run: python -m unittest discover -s tests -v
+      - name: Bangun memori dialog
+        run: |
+          python scripts/belajar_dialog.py \
+            --input data/dialog_alami_joni_500.txt \
+            --conversation-input data/dialog_keluarga_alami_joni_batch6.txt
+      - name: Pastikan jumlah data minimal 5.000
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = json.loads(Path("data/pengetahuan_dialog.json").read_text(encoding="utf-8"))
+          stats = data["stats"]
+          total = int(stats.get("unique_dialogs", 0)) + int(stats.get("source_conversations", 0))
+          print(f"Total entri dialog: {total}")
+          if total < 5000:
+              raise SystemExit("Belum mencapai 5.000 entri dialog. Hasil belajar tidak akan disimpan.")
+          PY
+      - name: Tes hasil pembelajaran
+        run: python -m unittest discover -s tests -v
+      - name: Simpan hasil belajar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+users.noreply.github.com"
+          git add data/pengetahuan_dialog.json
+          if git diff --cached --quiet; then
+            echo "Tidak ada perubahan pada memori dialog."
+          else
+            git commit -m "Perbarui memori pembelajaran dialog Joni"
+            git push
+          fi
