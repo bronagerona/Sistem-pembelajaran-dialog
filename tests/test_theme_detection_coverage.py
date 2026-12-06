@@ -4,6 +4,11 @@ from src.theme_search import ThemeSearch
 
 
 class ThemeDetectionCoverageTests(unittest.TestCase):
+    def test_bukti_masalah_mengalahkan_kata_tema_yang_ambigu(self):
+        engine = object.__new__(ThemeSearch)
+        self.assertEqual(engine.detect_themes("Bagaimana mengajak warga ikut kerja bakti?")[0]["theme"], "Tetangga")
+        self.assertEqual(engine.detect_themes("Cara membagi waktu antara pekerjaan dan mengurus anak di rumah")[0]["theme"], "Keluarga")
+
     def test_delapan_tema_dikenali_dari_pertanyaan_alami(self):
         engine = object.__new__(ThemeSearch)
         cases = {
