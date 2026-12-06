@@ -96,6 +96,15 @@ class LearningPipelineTests(unittest.TestCase):
             self.assertTrue(retriever.search("sedih kehilangan"))
             self.assertFalse(hasattr(retriever, "answer"))
 
+    def test_neural_mini_menyimpan_kata_langka_dan_frekuensinya(self):
+        model = train_neural_mini([
+            "qzxvunik kataumum konteks",
+            "kataumum konteks lain",
+        ], epochs=1)
+        self.assertIn("qzxvunik", model["embeddings"])
+        self.assertEqual(model["word_counts"]["qzxvunik"], 1)
+        self.assertTrue(NeuralMini(model).vector("qzxvunik"))
+
     def test_retriever_tidak_menyediakan_jawaban_template(self):
         retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
         self.assertFalse(hasattr(retriever, "answer"))
