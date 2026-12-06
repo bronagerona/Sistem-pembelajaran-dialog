@@ -82,7 +82,7 @@ class LearningPipelineTests(unittest.TestCase):
 
     def test_retriever_menyediakan_pencarian_neural_terpisah_dari_bm25(self):
         pairs = [
-            {"instruction": "Saya merasa sedih setelah kehilangan pasangan", "response": "Rumah terasa sepi."},
+            {"instruction": "Saya merasa sedih setelah kehilangan pasangan", "response": "Saya merasa sedih dan rumah terasa sepi."},
             {"instruction": "Anak bermain bola di halaman", "response": "Temannya ikut bermain."},
         ]
         memory = build_index(pairs)
