@@ -36,11 +36,11 @@ def tokenize(text: str) -> list[str]:
 def train_neural_mini(
     texts: list[str],
     *,
-    dimension: int = 16,
-    window: int = 2,
-    epochs: int = 2,
-    negatives: int = 1,
-    max_vocab: int = 3000,
+    dimension: int = 24,
+    window: int = 3,
+    epochs: int = 3,
+    negatives: int = 2,
+    max_vocab: int = 5000,
     max_pairs: int = 50000,
     seed: int = 17,
 ) -> dict:
@@ -50,12 +50,13 @@ def train_neural_mini(
     vocabulary = [
         token for token, count in sorted(
             counts.items(), key=lambda item: (-item[1], item[0])
-        ) if count >= 2
+        ) if count >= 1
     ][:max_vocab]
     if len(vocabulary) < 2:
         return {
             "format": "joni-neural-mini", "version": 1,
             "dimension": dimension, "embeddings": {},
+            "word_counts": {word: counts[word] for word in vocabulary},
             "stats": {"vocabulary_size": len(vocabulary), "training_pairs": 0},
         }
 
@@ -80,12 +81,11 @@ def train_neural_mini(
         for _ in range(size)
     ]
     output_vectors = [[0.0] * dimension for _ in range(size)]
-    negative_pool = [
-        index for index, word in enumerate(vocabulary)
-        for _ in range(max(1, int(counts[word] ** 0.75 * 10)))
-    ]
-    if len(negative_pool) > 100000:
-        negative_pool = negative_pool[:100000]
+    # Ambil sampel negatif dari seluruh kosakata, bukan hanya kata teratas.
+    negative_pool = rng.choices(
+        range(size), weights=[counts[word] ** 0.75 for word in vocabulary],
+        k=max(1000, min(100000, max_pairs)),
+    )
 
     def update(center_id: int, target_id: int, label: float, rate: float) -> None:
         source = input_vectors[center_id]
@@ -108,7 +108,7 @@ def train_neural_mini(
             update(center_id, context_id, 1.0, rate)
             for _ in range(max(1, negatives)):
                 negative_id = rng.choice(negative_pool)
-                if negative_id != context_id:
+                if negative_id != context_id and negative_id != center_id:
                     update(center_id, negative_id, 0.0, rate)
 
     embeddings = {
@@ -120,6 +120,7 @@ def train_neural_mini(
         "version": 1,
         "dimension": dimension,
         "embeddings": embeddings,
+        "word_counts": {word: counts[word] for word in vocabulary},
         "stats": {
             "vocabulary_size": len(vocabulary),
             "training_pairs": len(pairs),
@@ -140,16 +141,20 @@ class NeuralMini:
             else {}
         )
         self.dimension = int(model.get("dimension", 0) or 0)
+        self.word_counts = model.get("word_counts", {})
 
     def vector(self, text: str) -> list[float]:
-        vectors = [
-            self.embeddings[token] for token in tokenize(text)
-            if token in self.embeddings
-        ]
-        if not vectors or not self.dimension:
+        tokens = [token for token in tokenize(text) if token in self.embeddings]
+        if not tokens or not self.dimension:
             return []
+        weights = [
+            1.0 / math.sqrt(max(1, self.word_counts.get(token, 1)))
+            for token in tokens
+        ]
+        total_weight = sum(weights)
         result = [
-            sum(vector[index] for vector in vectors) / len(vectors)
+            sum(self.embeddings[token][index] * weight for token, weight in zip(tokens, weights))
+            / total_weight
             for index in range(self.dimension)
         ]
         norm = math.sqrt(sum(value * value for value in result))
