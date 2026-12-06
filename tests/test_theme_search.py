@@ -61,6 +61,7 @@ class ThemeSearchTests(unittest.TestCase):
         results = search.search("Murid takut menghadapi ulangan minggu depan")
         self.assertEqual(results[0]["title"], "Murid cemas menghadapi ujian")
         self.assertIn("kecemasan_ujian", results[0]["matched_issues"])
+        self.assertEqual(results[0]["match_type"], "langsung")
 
     def test_tidak_menganggap_satu_kata_umum_sebagai_kecocokan_masalah(self):
         search = self.make_search([
@@ -141,6 +142,26 @@ class ThemeSearchTests(unittest.TestCase):
         results = search.search("Apakah pedagang bisa memberi potongan jika membeli banyak?")
         self.assertTrue(results)
         self.assertIn("diskon_pembelian_banyak", results[0]["matched_issues"])
+
+    def test_hasil_berkaitan_dibedakan_dari_kecocokan_langsung(self):
+        search = self.make_search([
+            {"id": 1, "title": "Murid membantu guru menyiapkan acara sekolah", "theme": "Sekolah",
+             "turns": [{"speaker": "A", "text": "Murid membantu guru menyiapkan acara sekolah."},
+                       {"speaker": "B", "text": "Mereka bekerja bersama di kelas."}]},
+        ])
+        results = search.search("Apa kegiatan murid bersama guru di sekolah?")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["match_type"], "berkaitan")
+        self.assertEqual(results[0]["matched_issues"], [])
+
+    def test_dialog_satu_tema_tetapi_tanpa_bukti_isi_ditolak(self):
+        search = self.make_search([
+            {"id": 1, "title": "Adik latihan sepak bola", "theme": "Saudara",
+             "turns": [{"speaker": "A", "text": "Adik berangkat latihan sepak bola sore ini."},
+                       {"speaker": "B", "text": "Semoga latihannya lancar."}]},
+        ])
+        results = search.search("Kenapa adikku tersinggung ketika aku menasihatinya?")
+        self.assertEqual(results, [])
 
     def test_pertanyaan_tanpa_tema_dikenal_tidak_mengarang_hasil(self):
         search = self.make_search([{
