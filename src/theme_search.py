@@ -82,7 +82,7 @@ THEMES = {
         ],
     },
     "Umum": {
-        "aliases": {"aktivitas", "kegiatan", "liburan", "perjalanan", "cuaca", "hujan", "olahraga"},
+        "aliases": {"aktivitas", "kegiatan", "libur", "liburan", "berlibur", "bepergian", "perjalanan", "wisata", "cuaca", "hujan", "olahraga"},
         "concepts": [
             {"makan", "sarapan", "makan siang", "makan malam"},
             {"perjalanan", "liburan", "jalan jalan", "wisata"},
@@ -99,6 +99,8 @@ ISSUE_GROUPS = {
         ("komunikasi_pasangan", ("membicarakan masalah rumah tangga", "komunikasi dengan pasangan", "sulit bicara dengan suami", "sulit bicara dengan istri")),
         ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga")),
         ("konflik_keluarga", ("bertengkar dengan keluarga", "konflik keluarga", "cekcok dengan pasangan")),
+        ("rencana_perjalanan", ("rencana liburan keluarga", "menentukan tujuan liburan", "memilih tujuan liburan", "bepergian saat libur", "perjalanan keluarga saat liburan")),
+        ("cuaca_olahraga", ("hujan mengganggu olahraga pagi", "olahraga bersama hujan", "mengganti jadwal olahraga saat hujan")),
     ],
     "Saudara": [
         ("nasihat_adik", ("adik tersinggung dinasihati", "adik marah saat dinasihati", "menasihati adik")),
@@ -111,12 +113,12 @@ ISSUE_GROUPS = {
         ("ronda_keamanan", ("jadwal ronda malam", "keamanan lingkungan", "siskamling warga")),
     ],
     "Pekerjaan": [
-        ("tugas_mendadak", ("atasan memberi tugas mendadak", "tugas mendadak dari pimpinan", "pekerjaan tiba tiba menumpuk")),
+        ("tugas_mendadak", ("atasan memberi tugas mendadak", "tugas mendadak dari pimpinan", "pekerjaan tiba tiba menumpuk", "tugas menumpuk")),
         ("kerja_sama_kolega", ("sulit bekerja sama dengan kolega", "konflik dengan rekan kerja", "kerja tim di kantor")),
         ("beban_kerja", ("beban kerja berlebihan", "lembur terus menerus", "kelelahan karena pekerjaan")),
     ],
     "Sekolah": [
-        ("kecemasan_ujian", ("murid takut menghadapi ulangan", "cemas menghadapi ujian", "takut saat tes", "khawatir nilai ujian")),
+        ("kecemasan_ujian", ("murid takut menghadapi ulangan", "cemas menghadapi ujian", "takut saat tes", "khawatir nilai ujian", "takut ulangan", "cemas ujian")),
         ("kesulitan_memahami_pelajaran", ("anak sulit memahami pelajaran", "membantu murid memahami materi", "kesulitan belajar di kelas")),
         ("perundungan_sekolah", ("dibully teman sekolah", "perundungan di kelas", "diejek teman sekelas")),
     ],
@@ -244,9 +246,14 @@ class ThemeSearch:
         }
         ranked = []
         informative_query = tokens - _STOPWORDS
+        # Isu tertentu dapat muncul pada tema penyimpanan yang berbeda.
+        # Aktifkan tema lain hanya jika query cocok dengan isu eksplisitnya.
         query_issues = {
-            theme: _issues_for(tokens, theme) for theme in active_themes
+            theme: _issues_for(tokens, theme) for theme in THEMES
         }
+        active_themes.update(
+            theme for theme, issues in query_issues.items() if issues
+        )
         for conversation in self.conversations:
             theme = conversation.get("theme", "Umum")
             if theme not in active_themes or theme not in THEMES:
@@ -278,8 +285,11 @@ class ThemeSearch:
             concept_score = len(shared_concepts) / len(query_concepts) if query_concepts else 0.0
             if not shared_issues and word_score < 0.25 and concept_score < 0.25:
                 continue
-            theme_score = next(item["score"] for item in detected if item["theme"] == theme)
-            theme_score = theme_score / best_theme_score
+            detected_score = next(
+                (item["score"] for item in detected if item["theme"] == theme),
+                0.0,
+            )
+            theme_score = detected_score / best_theme_score
             # Masalah spesifik menjadi sinyal utama; tema hanya penyaring.
             score = 0.55 * issue_score + 0.25 * word_score + 0.15 * concept_score + 0.05 * theme_score
             ranked.append({
