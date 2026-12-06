@@ -23,8 +23,8 @@ _STOP = _STOPWORDS | _EXTRA_STOPWORDS
 class SemanticRelations:
     """Membangun vektor kata dari jendela konteks lokal dan giliran tetangga."""
 
-    WINDOW = 4
-    NEIGHBOR_WEIGHT = 0.35
+    WINDOW = 3
+    NEIGHBOR_WEIGHT = 0.10
 
     def __init__(self, conversations):
         self.document_count = 0
