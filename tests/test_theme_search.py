@@ -205,5 +205,32 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertIn("waktu_anak_pekerjaan", results[0]["matched_issues"])
 
 
+    def test_parafrasa_korpus_menghitung_dialog_dengan_isu_yang_sama(self):
+        from scripts.evaluasi_parafrasa_korpus import evaluate_case
+
+        class FakeEngine:
+            conversations = [{}, {}, {}]
+
+            def detect_themes(self, query):
+                return [{"theme": "Saudara", "matched_issues": ["perselisihan_kakak_adik"]}]
+
+            def search(self, query, limit=5):
+                return [
+                    {"theme": "Saudara", "title": "Pulang setelah bertengkar",
+                     "matched_issues": ["perselisihan_kakak_adik"], "match_type": "langsung"},
+                    {"theme": "Saudara", "title": "Belajar bersama",
+                     "matched_issues": [], "match_type": "berkaitan"},
+                ]
+
+        case = {
+            "theme": "Saudara",
+            "issue": "perselisihan_kakak_adik",
+            "query": "Gimana biar mereka akur lagi setelah sering cekcok?",
+        }
+        outcome = evaluate_case(FakeEngine(), case)
+        self.assertTrue(outcome["detected_issue"])
+        self.assertEqual(len(outcome["matching_results"]), 1)
+        self.assertEqual(outcome["matching_results"][0]["title"], "Pulang setelah bertengkar")
+
 if __name__ == "__main__":
     unittest.main()
