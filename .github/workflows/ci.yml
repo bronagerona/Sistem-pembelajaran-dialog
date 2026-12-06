@@ -33,3 +33,5 @@ jobs:
         run: PYTHONPATH=. python scripts/evaluasi_parafrasa_korpus.py
       - name: Uji generalisasi kueri tema yang ditahan
         run: PYTHONPATH=. python scripts/evaluasi_generalisasi_tema.py
+      - name: Diagnosis bukti pencarian pada kueri tertahan
+        run: PYTHONPATH=. python scripts/diagnosis_generalisasi_tema.py
