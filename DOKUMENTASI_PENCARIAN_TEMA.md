@@ -103,3 +103,8 @@ korpus yang ada cukup menyediakan bukti hubungan kata sebelum asosiasi dipakai
 untuk memperluas kueri. Kata yang tidak pernah muncul dalam korpus tidak akan
 mendapat asosiasi. Kemiripan konteks juga bukan jaminan sinonim atau kesamaan
 makna; hasilnya perlu diperiksa dan diuji pada kueri tertahan.
+
+Skrip `scripts/evaluasi_asosiasi_korpus.py` memeriksa apakah beberapa pasangan
+kata yang secara manual dianggap berkaitan muncul sebagai tetangga konteks
+dalam hasil pembelajaran korpus. Pemeriksaan ini bersifat eksploratif: hubungan
+asosiasi tidak otomatis berarti sinonim, dan hasilnya belum mengubah pencarian.
