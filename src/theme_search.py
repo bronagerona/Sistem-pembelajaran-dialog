@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-_WORDS = re.compile(r"[\\w]+", re.UNICODE)
+_WORDS = re.compile(r"[\w]+", re.UNICODE)
 _PREFIXES = ("meny", "meng", "men", "mem", "peny", "peng", "pen", "pem", "ber", "ter", "per", "di", "me", "pe")
 _SUFFIXES = ("nya", "lah", "kah", "kan", "an", "ku", "mu")
 _STOPWORDS = {
