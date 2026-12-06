@@ -1,3 +1,5 @@
+import json
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -6,6 +8,20 @@ from src.dialog_retriever import DialogRetriever
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def make_retriever(conversations):
+    """Buat memori kecil agar tes retrieval tidak berubah saat korpus bertambah."""
+    memory = build_index([], conversations)
+    temporary = tempfile.NamedTemporaryFile(
+        mode="w", encoding="utf-8", suffix=".json", delete=False
+    )
+    try:
+        json.dump(memory, temporary, ensure_ascii=False)
+        temporary.close()
+        return DialogRetriever(temporary.name)
+    finally:
+        Path(temporary.name).unlink(missing_ok=True)
 
 
 class LearningPipelineTests(unittest.TestCase):
@@ -34,7 +50,14 @@ class LearningPipelineTests(unittest.TestCase):
         self.assertEqual(memory["conversations"][0]["turns"], conversations[0]["turns"])
 
     def test_retriever_mengembalikan_konteks_percakapan_utuh(self):
-        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        retriever = make_retriever([{
+            "id": 1,
+            "title": "Raka sarapan pagi",
+            "turns": [
+                {"speaker": "Ibu", "text": "Raka, sarapan pagi sudah siap."},
+                {"speaker": "Raka", "text": "Aku segera makan nasi goreng."},
+            ],
+        }])
         results = retriever.search_conversations("Raka sarapan pagi", limit=1)
         self.assertTrue(results)
         self.assertGreaterEqual(len(results[0]["turns"]), 2)
@@ -44,29 +67,62 @@ class LearningPipelineTests(unittest.TestCase):
         ))
 
     def test_teks_tanpa_kecocokan_tidak_menghasilkan_hasil(self):
-        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        retriever = make_retriever([{
+            "id": 1,
+            "title": "Percakapan di kebun",
+            "turns": [
+                {"speaker": "A", "text": "Tanaman cabai perlu disiram."},
+                {"speaker": "B", "text": "Besok aku membawa pupuk."},
+            ],
+        }])
         query = "zxqv blorpt krzzn 847261"
         self.assertEqual(retriever.search(query), [])
         self.assertEqual(retriever.search_conversations(query), [])
 
-    def test_konteks_dengan_satu_kata_kebetulan_ditolak(self):
-        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
-        # Kata "meninggal" muncul dalam konteks lain, tetapi bukan konteks duka.
+    def test_konteks_dengan_dua_kata_kebetulan_ditolak(self):
+        retriever = make_retriever([{
+            "id": 1,
+            "title": "Membicarakan urusan rumah",
+            "turns": [
+                {"speaker": "A", "text": "Suami meninggal dalam cerita itu."},
+                {"speaker": "B", "text": "Kami sedang membahas halaman rumah."},
+            ],
+        }])
         results = retriever.search_conversations(
             "Saya merasa kesepian sejak suami meninggal", limit=3
         )
         self.assertEqual(results, [])
 
     def test_percakapan_dengan_beberapa_kata_kunci_ditemukan(self):
-        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        retriever = make_retriever([
+            {
+                "id": 1,
+                "title": "Menghadapi tetangga yang memutar musik saat bayi tidur",
+                "turns": [
+                    {"speaker": "A", "text": "Tetangga memutar musik keras sampai malam."},
+                    {"speaker": "B", "text": "Aku akan bicara baik-baik agar volumenya dikecilkan."},
+                ],
+            },
+            {
+                "id": 2,
+                "title": "Membahas jadwal belanja",
+                "turns": [
+                    {"speaker": "A", "text": "Besok kita belanja sayuran di pasar."},
+                    {"speaker": "B", "text": "Jangan lupa membawa tas kain."},
+                ],
+            },
+        ])
         results = retriever.search_conversations(
             "Tetangga memutar musik terlalu keras malam hari", limit=3
         )
         self.assertTrue(results)
-        self.assertEqual(results[0]["title"], "Menghadapi tetangga yang memutar musik saat bayi tidur")
+        self.assertEqual(
+            results[0]["title"],
+            "Menghadapi tetangga yang memutar musik saat bayi tidur",
+        )
 
     def test_retriever_tidak_menyediakan_jawaban_template(self):
-        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        retriever = make_retriever([])
         self.assertFalse(hasattr(retriever, "answer"))
 
 
