@@ -133,15 +133,7 @@ def build_index(
         for item in full_conversations
     )
     neural_mini = train_neural_mini(neural_training_texts)
-    return {
-        "format": "joni-dialog-memory",
-        "version": 1,
-        "method": "bm25-plus-neural-mini-semantic-retrieval-and-multi-turn-storage",
-        "description": (
-            "BM25 mencari kecocokan kata; Neural Mini menyediakan skor kemiripan "
-            "embedding yang dilatih ringan dari korpus. Percakapan multi-giliran "
-            "disimpan utuh sebagai konteks, bukan bank jawaban atau template."
-        ),
+    knowledge = {
         "stats": {
             "source_pairs": len(pairs),
             "unique_dialogs": len(unique),
@@ -152,9 +144,19 @@ def build_index(
             ),
         },
         "idf": idf,
-        "neural_mini": neural_mini,
         "examples": examples,
         "conversations": full_conversations,
+    }
+    return {
+        "format": "joni-neural-memory",
+        "version": 1,
+        "description": (
+            "Satu memori Neural Mini berisi model embedding dan seluruh pengetahuan "
+            "dialog Joni. Indeks BM25 tetap menjadi metode pencarian leksikal "
+            "di atas pengetahuan yang sama."
+        ),
+        "model": neural_mini,
+        "knowledge": knowledge,
     }
 
 
