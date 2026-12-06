@@ -61,30 +61,48 @@ class LearningPipelineTests(unittest.TestCase):
         retriever = make_retriever([
             {
                 "id": 1,
-                "title": "Percakapan tentang harga",
+                "title": "Percakapan di pasar",
                 "theme": "Perdagangan",
                 "theme_terms": "pasar jual beli penjual pembeli harga tawar menawar",
                 "turns": [
-                    {"speaker": "A", "text": "Aku mau membeli barang."},
-                    {"speaker": "B", "text": "Silakan, barangnya tersedia."},
+                    {"speaker": "A", "text": "Penjual membawa barang ke pasar."},
+                    {"speaker": "B", "text": "Pembeli menanyakan harga barang."},
                 ],
             },
             {
                 "id": 2,
-                "title": "Percakapan di kebun",
+                "title": "Percakapan umum",
                 "theme": "Umum",
                 "theme_terms": "percakapan umum kegiatan sehari hari beragam topik",
                 "turns": [
-                    {"speaker": "A", "text": "Tanaman cabai tumbuh subur."},
-                    {"speaker": "B", "text": "Besok kita menyiramnya."},
+                    {"speaker": "A", "text": "Penjual membawa barang ke pasar."},
+                    {"speaker": "B", "text": "Pembeli menanyakan harga barang."},
                 ],
             },
         ])
         results = retriever.search_conversations(
-            "pasar penjual pembeli harga tawar", limit=2
+            "pasar penjual pembeli harga barang", limit=2
         )
         self.assertTrue(results)
         self.assertEqual(results[0]["theme"], "Perdagangan")
+        self.assertGreater(results[0]["theme_match"], 0)
+        self.assertGreater(results[0]["content_score"], 0)
+
+    def test_metadata_tema_tidak_membuat_kecocokan_konten_palsu(self):
+        retriever = make_retriever([{
+            "id": 1,
+            "title": "Percakapan tentang tanaman",
+            "theme": "Perdagangan",
+            "theme_terms": "pasar jual beli penjual pembeli harga tawar menawar",
+            "turns": [
+                {"speaker": "A", "text": "Tanaman cabai tumbuh subur."},
+                {"speaker": "B", "text": "Besok kita menyiram tanaman."},
+            ],
+        }])
+        results = retriever.search_conversations(
+            "pasar penjual pembeli harga barang", limit=3
+        )
+        self.assertEqual(results, [])
 
     def test_retriever_mengembalikan_konteks_percakapan_utuh(self):
         retriever = make_retriever([{
