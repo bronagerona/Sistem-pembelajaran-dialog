@@ -48,7 +48,7 @@ THEMES = {
         ],
     },
     "Pekerjaan": {
-        "aliases": {"kerja", "pekerjaan", "kantor", "karier", "profesi", "rekan", "atasan", "bawahan"},
+        "aliases": {"pekerjaan", "kantor", "karier", "profesi", "rekan", "atasan", "bawahan"},
         "concepts": [
             {"kerja", "pekerjaan", "profesi", "karier"}, {"kantor", "tempat kerja"},
             {"atasan", "bos", "pimpinan", "manajer"}, {"rekan", "kolega", "teman kerja"},
@@ -106,8 +106,8 @@ ISSUE_GROUPS = {
         ("pilih_kasih", ("orang tua pilih kasih", "merasa dibandingkan", "iri kepada saudara")),
     ],
     "Tetangga": [
-        ("gangguan_kebisingan", ("tetangga berisik malam hari", "warga membuat kebisingan", "terganggu suara musik tetangga", "menegur tetangga berisik")),
-        ("kerja_bakti", ("mengajak warga kerja bakti", "gotong royong lingkungan", "membersihkan lingkungan bersama")),
+        ("gangguan_kebisingan", ("tetangga berisik malam hari", "warga membuat kebisingan", "terganggu suara musik tetangga", "menegur tetangga berisik", "suara musik terlalu keras", "meminta mengecilkan suara musik", "musik dari rumah mengganggu")),
+        ("kerja_bakti", ("kerja bakti", "gotong royong lingkungan", "membersihkan lingkungan bersama")),
         ("ronda_keamanan", ("jadwal ronda malam", "keamanan lingkungan", "siskamling warga")),
     ],
     "Pekerjaan": [
@@ -122,12 +122,12 @@ ISSUE_GROUPS = {
     ],
     "Kampus": [
         ("topik_penelitian", ("bingung menentukan topik penelitian", "memilih topik skripsi", "mencari ide penelitian mahasiswa")),
-        ("bimbingan_akademik", ("meminta arahan dosen pembimbing", "jadwal bimbingan skripsi", "kesulitan konsultasi dengan dosen")),
+        ("bimbingan_akademik", ("meminta arahan dosen pembimbing", "pembimbing akademik", "dosen pembimbing", "jadwal bimbingan skripsi", "kesulitan konsultasi dengan dosen")),
         ("organisasi_kampus", ("kegiatan organisasi mahasiswa", "aktif di bem", "ukm kampus")),
     ],
     "Perdagangan": [
         ("diskon_pembelian_banyak", ("potongan harga membeli banyak", "diskon pembelian grosir", "harga khusus pembelian banyak")),
-        ("tawar_menawar", ("pembeli menawar barang", "menawar harga di pasar", "pedagang dan pembeli negosiasi harga")),
+        ("tawar_menawar", ("pembeli menawar barang", "menawar barang", "menawar ikan", "menawar harga", "menawar harga di pasar", "pedagang dan pembeli negosiasi harga")),
         ("barang_hilang", ("barang tertinggal di toko", "kehilangan barang belanjaan")),
     ],
     "Umum": [
@@ -275,6 +275,8 @@ class ThemeSearch:
             word_score = weighted_hits / weighted_total if weighted_total else 0.0
             issue_score = len(shared_issues) / len(query_issues[theme]) if query_issues[theme] else 0.0
             concept_score = len(shared_concepts) / len(query_concepts) if query_concepts else 0.0
+            if not shared_issues and word_score < 0.25 and concept_score < 0.25:
+                continue
             theme_score = next(item["score"] for item in detected if item["theme"] == theme)
             theme_score = theme_score / best_theme_score
             # Masalah spesifik menjadi sinyal utama; tema hanya penyaring.
