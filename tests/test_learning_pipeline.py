@@ -49,6 +49,22 @@ class LearningPipelineTests(unittest.TestCase):
         self.assertEqual(retriever.search(query), [])
         self.assertEqual(retriever.search_conversations(query), [])
 
+    def test_konteks_dengan_satu_kata_kebetulan_ditolak(self):
+        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        # Kata "meninggal" muncul dalam konteks lain, tetapi bukan konteks duka.
+        results = retriever.search_conversations(
+            "Saya merasa kesepian sejak suami meninggal", limit=3
+        )
+        self.assertEqual(results, [])
+
+    def test_percakapan_dengan_beberapa_kata_kunci_ditemukan(self):
+        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        results = retriever.search_conversations(
+            "Tetangga memutar musik terlalu keras malam hari", limit=3
+        )
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Menghadapi tetangga yang memutar musik saat bayi tidur")
+
     def test_retriever_tidak_menyediakan_jawaban_template(self):
         retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
         self.assertFalse(hasattr(retriever, "answer"))
