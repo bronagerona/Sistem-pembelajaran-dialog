@@ -17,7 +17,7 @@ _STOPWORDS = {
     "sudah", "telah", "akan", "sedang", "jangan", "tanpa",
     "lagi", "mau", "ingin", "bisa", "dapat", "harus", "perlu", "lebih",
     "sangat", "cukup", "paling", "saja", "juga", "pun", "nih", "kok",
-    "saat", "ketika", "waktu", "setelah", "sebelum", "kalau", "jika",
+    "saat", "ketika", "waktu", "sejak", "setelah", "sebelum", "kalau", "jika",
     "meski", "walau", "tetapi", "tapi", "namun", "serta", "antar",
 }
 _PREFIXES = (
