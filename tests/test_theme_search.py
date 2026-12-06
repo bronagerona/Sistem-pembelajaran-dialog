@@ -154,6 +154,17 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertEqual(results[0]["match_type"], "berkaitan")
         self.assertEqual(results[0]["matched_issues"], [])
 
+    def test_bukti_konsep_kuat_dapat_mengatasi_perbedaan_kata(self):
+        search = self.make_search([
+            {"id": 1, "title": "Nilai ulangan turun", "theme": "Sekolah",
+             "turns": [{"speaker": "A", "text": "Nilai ulangan gue turun jauh dari biasanya."},
+                       {"speaker": "B", "text": "Kita bisa latihan beberapa soal setelah sekolah."}]},
+        ])
+        results = search.search("Siswa merasa cemas saat menghadapi tes di kelas")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Nilai ulangan turun")
+        self.assertEqual(results[0]["match_type"], "berkaitan")
+
     def test_dialog_satu_tema_tetapi_tanpa_bukti_isi_ditolak(self):
         search = self.make_search([
             {"id": 1, "title": "Adik latihan sepak bola", "theme": "Saudara",
