@@ -17,7 +17,7 @@ _STOPWORDS = {
     "sudah", "telah", "akan", "sedang", "jangan", "tanpa",
     "lagi", "mau", "ingin", "bisa", "dapat", "harus", "perlu", "lebih",
     "sangat", "cukup", "paling", "saja", "juga", "pun", "nih", "kok",
-    "saat", "ketika", "waktu", "setelah", "sebelum", "kalau", "jika",
+    "saat", "ketika", "waktu", "sejak", "setelah", "sebelum", "kalau", "jika",
     "meski", "walau", "tetapi", "tapi", "namun", "serta", "antar",
 }
 _PREFIXES = (
@@ -137,7 +137,9 @@ class DialogRetriever:
         query_terms = set(query_tokens)
         frequencies = Counter(doc_tokens)
         matched = query_terms.intersection(frequencies)
-        if not matched:
+        # Hindari konteks yang hanya kebetulan berbagi satu kata.
+        # Untuk pertanyaan multi-kata, minimal dua istilah isi harus cocok.
+        if len(matched) < min(2, len(query_terms)):
             return 0.0
 
         total_docs = max(1, total_docs)
