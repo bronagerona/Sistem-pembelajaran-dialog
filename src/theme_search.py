@@ -270,8 +270,8 @@ class ThemeSearch:
             content_hits = informative_query.intersection(content_tokens)
             if not content_hits and not shared_concepts and not shared_issues:
                 continue
-            # Bobot kata memakai frekuensi dokumen: kata yang muncul di hampir
-            # semua dialog tidak boleh mengalahkan istilah yang lebih khas.
+            # Bobot kata memakai frekuensi dokumen: istilah yang langka
+            # memberi bukti lebih kuat daripada kata umum.
             weighted_total = sum(
                 1.0 / (1.0 + self._document_frequency.get(term, 0))
                 for term in informative_query
@@ -283,17 +283,33 @@ class ThemeSearch:
             word_score = weighted_hits / weighted_total if weighted_total else 0.0
             issue_score = len(shared_issues) / len(query_issues[theme]) if query_issues[theme] else 0.0
             concept_score = len(shared_concepts) / len(query_concepts) if query_concepts else 0.0
-            if not shared_issues and word_score < 0.25 and concept_score < 0.25:
+
+            # Tiga tingkat bukti:
+            # - langsung: pertanyaan dan dialog menunjuk kelompok masalah sama;
+            # - berkaitan: konsep sama serta cukup banyak istilah isi yang cocok;
+            # - selain itu ditolak, meskipun label temanya sama.
+            if shared_issues:
+                match_type = "langsung"
+            elif shared_concepts and word_score >= 0.35:
+                match_type = "berkaitan"
+            else:
                 continue
+
             detected_score = next(
                 (item["score"] for item in detected if item["theme"] == theme),
                 0.0,
             )
             theme_score = detected_score / best_theme_score
-            # Masalah spesifik menjadi sinyal utama; tema hanya penyaring.
-            score = 0.55 * issue_score + 0.25 * word_score + 0.15 * concept_score + 0.05 * theme_score
+            if match_type == "langsung":
+                score = (
+                    0.60 * issue_score + 0.20 * word_score
+                    + 0.15 * concept_score + 0.05 * theme_score
+                )
+            else:
+                score = 0.50 * word_score + 0.35 * concept_score + 0.15 * theme_score
             ranked.append({
                 "score": round(score, 6),
+                "match_type": match_type,
                 "theme": theme,
                 "id": conversation.get("id"),
                 "title": conversation.get("title"),
