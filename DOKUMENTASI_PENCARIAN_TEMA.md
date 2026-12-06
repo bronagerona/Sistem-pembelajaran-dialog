@@ -34,22 +34,3 @@ Jalankan `python -m unittest discover -s tests -v`.
 Workflow CI juga menjalankan `scripts/evaluasi_mesin_tema.py` terhadap seluruh
 memori dialog. Skrip tersebut mencetak top-3 judul, istilah, dan kelompok masalah
 yang cocok untuk memudahkan pemeriksaan manual.
-
-
-## Evaluasi relevansi
-
-Skrip `scripts/evaluasi_relevansi_tema.py` menjalankan 16 kueri yang sama
-dan membandingkan tiga hasil teratas dengan label relevansi yang ditinjau manual:
-
-- `2`: isi dialog langsung sesuai dengan masalah/tujuan pertanyaan
-- `1`: masih berkaitan, tetapi konteks atau masalahnya tidak sepenuhnya sama
-- `0`: tidak dinilai relevan
-
-Penilaian menggunakan pasangan tema dan judul karena nomor ID dapat berulang
-pada batch berbeda. Skrip melaporkan Precision@3, Recall@3, MRR@3, dan nDCG@3.
-Kueri yang belum memiliki contoh relevan terkonfirmasi ditandai terpisah dan
-tidak dimasukkan ke rata-rata Recall/MRR/nDCG.
-
-Label relevansi merupakan penilaian manual awal, bukan kebenaran mutlak.
-Jika korpus atau penilaian berubah, label acuan perlu diperiksa kembali.
-Workflow CI menjalankan evaluasi ini setelah tes otomatis dan diagnostik tema.
