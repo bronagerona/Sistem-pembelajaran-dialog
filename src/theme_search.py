@@ -114,7 +114,7 @@ ISSUE_GROUPS = {
     ],
     "Pekerjaan": [
         ("tugas_mendadak", ("atasan memberi tugas mendadak", "tugas mendadak dari pimpinan", "pekerjaan tiba tiba menumpuk", "tugas menumpuk")),
-        ("kerja_sama_kolega", ("sulit bekerja sama dengan kolega", "kesulitan bekerja sama dengan kolega", "konflik dengan rekan kerja", "kerja tim di kantor", "keluhan rekan kerja", "salah paham soal tugas", "salah paham tugas")),
+        ("kerja_sama_kolega", ("sulit bekerja sama dengan kolega", "kesulitan bekerja sama dengan kolega", "konflik dengan rekan kerja", "keluhan rekan kerja", "salah paham soal tugas", "salah paham tugas")),
         ("beban_kerja", ("beban kerja berlebihan", "lembur terus menerus", "kelelahan karena pekerjaan")),
     ],
     "Sekolah": [
