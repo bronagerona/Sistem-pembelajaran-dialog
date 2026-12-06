@@ -171,5 +171,39 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertEqual(search.search("zxqv blorpt krzzn"), [])
 
 
+    def test_parafrasa_perselisihan_saudara_dengan_ungkapan_berbeda(self):
+        search = self.make_search([
+            {"id": 1, "title": "Kakak dan adik bertengkar", "theme": "Saudara",
+             "turns": [{"speaker": "A", "text": "Kakak dan adik cekcok sejak pagi."},
+                       {"speaker": "B", "text": "Mereka ingin kembali akur dan saling memahami."}]},
+        ])
+        results = search.search("Gimana biar mereka akur lagi setelah sering cekcok?")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["match_type"], "langsung")
+        self.assertIn("perselisihan_kakak_adik", results[0]["matched_issues"])
+
+    def test_parafrasa_gangguan_musik_tetangga(self):
+        search = self.make_search([
+            {"id": 1, "title": "Suara musik terlalu keras", "theme": "Tetangga",
+             "turns": [{"speaker": "A", "text": "Musik dari rumah sebelah terdengar sampai larut malam."},
+                       {"speaker": "B", "text": "Coba sampaikan baik-baik agar volumenya dikecilkan."}]},
+        ])
+        results = search.search("Musiknya terlalu keras sampai mengganggu waktu istirahat malam")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["match_type"], "langsung")
+        self.assertIn("gangguan_kebisingan", results[0]["matched_issues"])
+
+    def test_parafrasa_keseimbangan_kantor_dan_pengasuhan(self):
+        search = self.make_search([
+            {"id": 1, "title": "Mengurus anak sambil bekerja", "theme": "Keluarga",
+             "turns": [{"speaker": "A", "text": "Aku harus mengurus anak sambil bekerja dari rumah."},
+                       {"speaker": "B", "text": "Kita perlu membagi waktu antara pekerjaan dan keluarga."}]},
+        ])
+        results = search.search("Sulit menyeimbangkan tuntutan kantor dengan mengasuh anak")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["match_type"], "langsung")
+        self.assertIn("waktu_anak_pekerjaan", results[0]["matched_issues"])
+
+
 if __name__ == "__main__":
     unittest.main()
