@@ -222,7 +222,13 @@ class DialogRetriever:
                 for item in self.conversations
             ]
             texts = [
-                " ".join([item.get("title", "")] + [turn.get("text", "") for turn in item.get("turns", [])])
+                [item.get("title", "")] + [
+                    f"{turn.get('speaker', '')} {turn.get('text', '')}"
+                    for turn in item.get("turns", [])
+                ] + [
+                    f"{item['turns'][index].get('text', '')} {item['turns'][index + 1].get('text', '')}"
+                    for index in range(len(item.get("turns", [])) - 1)
+                ]
                 for item in documents
             ]
         else:
@@ -230,7 +236,13 @@ class DialogRetriever:
 
         scored = []
         for item, document_text in zip(documents, texts):
-            score = self.neural_mini.similarity(query, document_text)
+            if isinstance(document_text, list):
+                score = max(
+                    (self.neural_mini.similarity(query, segment) for segment in document_text),
+                    default=0.0,
+                )
+            else:
+                score = self.neural_mini.similarity(query, document_text)
             if score > 0:
                 scored.append({"score": round(score, 6), **item})
         scored.sort(key=lambda row: row["score"], reverse=True)
