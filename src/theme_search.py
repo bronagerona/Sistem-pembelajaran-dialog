@@ -1,22 +1,22 @@
-"""Pencarian percakapan berbasis tema dan konsep; tidak memakai BM25.
-
-Alur:
-1. Kenali tema dari istilah dan konsep pada pertanyaan.
-2. Bentuk konsep terkait melalui kamus relasi yang eksplisit.
-3. Cari hanya pada percakapan dengan tema yang cocok.
-4. Urutkan berdasarkan cakupan konsep dan kecocokan isi.
-Hasil tetap berupa konteks percakapan utuh, bukan jawaban siap pakai.
-"""
+"""Pencarian dialog berbasis tema dan masalah; mandiri tanpa BM25/model eksternal."""
 from __future__ import annotations
 
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
-_WORDS = re.compile(r"[\w]+", re.UNICODE)
+_WORDS = re.compile(r"[\\w]+", re.UNICODE)
+_PREFIXES = ("meny", "meng", "men", "mem", "peny", "peng", "pen", "pem", "ber", "ter", "per", "di", "me", "pe")
+_SUFFIXES = ("nya", "lah", "kah", "kan", "an", "ku", "mu")
+_STOPWORDS = {
+    "apa", "apakah", "bagaimana", "kenapa", "mengapa", "cara", "yang", "dan",
+    "di", "ke", "dari", "untuk", "dengan", "aku", "saya", "kami", "kita",
+    "itu", "ini", "agar", "supaya", "bisa", "sering", "sedang", "akan",
+    "kalau", "ketika", "saat", "dalam", "oleh", "pada", "atau", "lebih",
+    "tidak", "bukan", "mereka", "dia", "nya", "ada", "ingin", "mau",
+}
 
-# Tiap tema punya nama, istilah pengenal, dan kelompok konsep yang saling terkait.
-# Kelompok konsep menghubungkan variasi ungkapan, bukan menyediakan jawaban.
 THEMES = {
     "Keluarga": {
         "aliases": {"keluarga", "rumah", "orangtua", "orang", "ayah", "ibu", "suami", "istri", "anak", "pasangan", "rumah tangga"},
@@ -34,8 +34,7 @@ THEMES = {
             {"kakak", "abang", "mas"}, {"adik", "dek"},
             {"saudara", "saudari", "bersaudara", "kakak adik"},
             {"bertengkar", "cekcok", "berselisih", "konflik", "bertengkaran"},
-            {"rukun", "akur", "berdamai", "memaafkan"},
-            {"iri", "cemburu", "pilih kasih"},
+            {"rukun", "akur", "berdamai", "memaafkan"}, {"iri", "cemburu", "pilih kasih"},
         ],
     },
     "Tetangga": {
@@ -58,7 +57,7 @@ THEMES = {
         ],
     },
     "Sekolah": {
-        "aliases": {"sekolah", "murid", "siswa", "guru", "kelas", "pelajaran", "ujian"},
+        "aliases": {"sekolah", "murid", "siswa", "guru", "kelas", "pelajaran", "ujian", "ulangan"},
         "concepts": [
             {"sekolah", "kelas", "ruang kelas"}, {"murid", "siswa", "pelajar"},
             {"guru", "pengajar", "wali kelas"}, {"pelajaran", "materi", "belajar"},
@@ -83,7 +82,7 @@ THEMES = {
         ],
     },
     "Umum": {
-        "aliases": {"umum", "sehari", "hari", "aktivitas", "kegiatan"},
+        "aliases": {"aktivitas", "kegiatan", "liburan", "perjalanan", "cuaca", "hujan", "olahraga"},
         "concepts": [
             {"makan", "sarapan", "makan siang", "makan malam"},
             {"perjalanan", "liburan", "jalan jalan", "wisata"},
@@ -93,28 +92,74 @@ THEMES = {
     },
 }
 
+# Masalah/tujuan spesifik dipisahkan dari label tema. Setiap kelompok berisi
+# beberapa ungkapan alternatif untuk masalah yang sama, bukan jawaban siap pakai.
+ISSUE_GROUPS = {
+    "Keluarga": [
+        ("komunikasi_pasangan", ("membicarakan masalah rumah tangga", "komunikasi dengan pasangan", "sulit bicara dengan suami", "sulit bicara dengan istri")),
+        ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga")),
+        ("konflik_keluarga", ("bertengkar dengan keluarga", "konflik keluarga", "cekcok dengan pasangan")),
+    ],
+    "Saudara": [
+        ("nasihat_adik", ("adik tersinggung dinasihati", "adik marah saat dinasihati", "menasihati adik")),
+        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur")),
+        ("pilih_kasih", ("orang tua pilih kasih", "merasa dibandingkan", "iri kepada saudara")),
+    ],
+    "Tetangga": [
+        ("gangguan_kebisingan", ("tetangga berisik malam hari", "warga membuat kebisingan", "terganggu suara musik tetangga", "menegur tetangga berisik")),
+        ("kerja_bakti", ("mengajak warga kerja bakti", "gotong royong lingkungan", "membersihkan lingkungan bersama")),
+        ("ronda_keamanan", ("jadwal ronda malam", "keamanan lingkungan", "siskamling warga")),
+    ],
+    "Pekerjaan": [
+        ("tugas_mendadak", ("atasan memberi tugas mendadak", "tugas mendadak dari pimpinan", "pekerjaan tiba tiba menumpuk")),
+        ("kerja_sama_kolega", ("sulit bekerja sama dengan kolega", "konflik dengan rekan kerja", "kerja tim di kantor")),
+        ("beban_kerja", ("beban kerja berlebihan", "lembur terus menerus", "kelelahan karena pekerjaan")),
+    ],
+    "Sekolah": [
+        ("kecemasan_ujian", ("murid takut menghadapi ulangan", "cemas menghadapi ujian", "takut saat tes", "khawatir nilai ujian")),
+        ("kesulitan_memahami_pelajaran", ("anak sulit memahami pelajaran", "membantu murid memahami materi", "kesulitan belajar di kelas")),
+        ("perundungan_sekolah", ("dibully teman sekolah", "perundungan di kelas", "diejek teman sekelas")),
+    ],
+    "Kampus": [
+        ("topik_penelitian", ("bingung menentukan topik penelitian", "memilih topik skripsi", "mencari ide penelitian mahasiswa")),
+        ("bimbingan_akademik", ("meminta arahan dosen pembimbing", "jadwal bimbingan skripsi", "kesulitan konsultasi dengan dosen")),
+        ("organisasi_kampus", ("kegiatan organisasi mahasiswa", "aktif di bem", "ukm kampus")),
+    ],
+    "Perdagangan": [
+        ("diskon_pembelian_banyak", ("potongan harga membeli banyak", "diskon pembelian grosir", "harga khusus pembelian banyak")),
+        ("tawar_menawar", ("pembeli menawar barang", "menawar harga di pasar", "pedagang dan pembeli negosiasi harga")),
+        ("barang_hilang", ("barang tertinggal di toko", "kehilangan barang belanjaan")),
+    ],
+    "Umum": [
+        ("rencana_perjalanan", ("merencanakan bepergian saat liburan", "rencana perjalanan keluarga", "persiapan pergi berlibur")),
+        ("cuaca_olahraga", ("hujan mengganggu olahraga pagi", "olahraga tertunda karena hujan", "rencana olahraga saat hujan")),
+        ("kegiatan_makan", ("menyiapkan makan malam", "mencari tempat sarapan")),
+    ],
+}
+
 
 def _normalize(text: str) -> set[str]:
-    """Normalisasi ringan; simpan bentuk asli dan variasi imbuhan umum."""
     result = set()
-    prefixes = ("meny", "meng", "men", "mem", "peny", "peng", "pen", "pem", "ber", "ter", "per", "di", "me", "pe")
-    suffixes = ("nya", "lah", "kah", "kan", "an", "ku", "mu")
     for word in _WORDS.findall(text.casefold()):
         if len(word) < 2:
             continue
         result.add(word)
         base = word
-        for suffix in suffixes:
+        for suffix in _SUFFIXES:
             if base.endswith(suffix) and len(base) - len(suffix) >= 3:
                 base = base[:-len(suffix)]
                 break
-        for prefix in prefixes:
+        for prefix in _PREFIXES:
             if base.startswith(prefix) and len(base) - len(prefix) >= 3:
                 base = base[len(prefix):]
                 break
         if len(base) > 1:
             result.add(base)
     return result
+
+
+def _phrase_tokens(phrase: str) -> set[str]:
+    return _normalize(phrase) - _STOPWORDS
 
 
 def _concepts_for(tokens: set[str], theme_data: dict) -> set[int]:
@@ -128,14 +173,38 @@ def _concepts_for(tokens: set[str], theme_data: dict) -> set[int]:
     return found
 
 
+def _issues_for(tokens: set[str], theme: str) -> set[str]:
+    found = set()
+    for issue_id, phrases in ISSUE_GROUPS.get(theme, []):
+        for phrase in phrases:
+            required = _phrase_tokens(phrase)
+            # Frasa spesifik harus cocok utuh agar satu kata umum tidak
+            # mengaktifkan masalah yang keliru.
+            if required and required.issubset(tokens):
+                found.add(issue_id)
+                break
+    return found
+
+
 class ThemeSearch:
-    """Mesin pencarian tematik mandiri tanpa BM25 atau model eksternal."""
+    """Mesin pencarian tematik mandiri; hasil berupa transkrip sebagai konteks."""
 
     def __init__(self, memory_path: str | Path = "data/pengetahuan_dialog.json"):
         memory = json.loads(Path(memory_path).read_text(encoding="utf-8"))
         if memory.get("format") != "joni-dialog-memory":
             raise ValueError("Format memori dialog Joni tidak dikenal.")
         self.conversations = memory.get("conversations", [])
+        self._document_frequency = Counter()
+        for conversation in self.conversations:
+            tokens = _normalize(self._content(conversation))
+            self._document_frequency.update(tokens)
+
+    @staticmethod
+    def _content(conversation: dict) -> str:
+        return " ".join(
+            [conversation.get("title", "")] +
+            [turn.get("text", "") for turn in conversation.get("turns", [])]
+        )
 
     def detect_themes(self, query: str) -> list[dict]:
         tokens = _normalize(query)
@@ -146,7 +215,6 @@ class ThemeSearch:
                 alias_tokens.update(_normalize(alias))
             concepts = _concepts_for(tokens, data)
             alias_hits = tokens.intersection(alias_tokens)
-            # Tema perlu punya bukti pengenal; konsep menambah keyakinan.
             score = len(alias_hits) + 1.5 * len(concepts)
             if score:
                 detected.append({
@@ -154,6 +222,7 @@ class ThemeSearch:
                     "score": round(score, 3),
                     "matched_terms": sorted(alias_hits),
                     "matched_concepts": sorted(concepts),
+                    "matched_issues": sorted(_issues_for(tokens, name)),
                 })
         detected.sort(key=lambda item: item["score"], reverse=True)
         return detected
@@ -166,41 +235,50 @@ class ThemeSearch:
         if not detected:
             return []
         best_theme_score = detected[0]["score"]
-        # Izinkan lebih dari satu tema bila skornya berdekatan.
+        # Batasi lintas tema: tema kedua hanya aktif bila punya bukti yang
+        # cukup kuat, bukan sekadar berbagi satu kata generik.
         active_themes = {
             item["theme"] for item in detected
-            if item["score"] >= max(1.0, best_theme_score * 0.65)
+            if item["score"] >= max(2.0, best_theme_score * 0.75)
         }
         ranked = []
+        informative_query = tokens - _STOPWORDS
+        query_issues = {
+            theme: _issues_for(tokens, theme) for theme in active_themes
+        }
         for conversation in self.conversations:
             theme = conversation.get("theme", "Umum")
-            if theme not in active_themes:
+            if theme not in active_themes or theme not in THEMES:
                 continue
-            content = " ".join(
-                [conversation.get("title", "")] +
-                [turn.get("text", "") for turn in conversation.get("turns", [])]
-            )
+            content = self._content(conversation)
             content_tokens = _normalize(content)
-            content_hits = tokens.intersection(content_tokens)
-            data = THEMES[theme]
-            query_concepts = _concepts_for(tokens, data)
-            content_concepts = _concepts_for(content_tokens, data)
+            content_issues = _issues_for(content_tokens, theme)
+            shared_issues = query_issues[theme].intersection(content_issues)
+            query_concepts = _concepts_for(tokens, THEMES[theme])
+            content_concepts = _concepts_for(content_tokens, THEMES[theme])
             shared_concepts = query_concepts.intersection(content_concepts)
-            if not content_hits and not shared_concepts:
+            content_hits = informative_query.intersection(content_tokens)
+            if not content_hits and not shared_concepts and not shared_issues:
                 continue
-            concept_coverage = (
-                len(shared_concepts) / len(query_concepts)
-                if query_concepts else 0.0
+            # Bobot kata memakai frekuensi dokumen: kata yang muncul di hampir
+            # semua dialog tidak boleh mengalahkan istilah yang lebih khas.
+            weighted_total = sum(
+                1.0 / (1.0 + self._document_frequency.get(term, 0))
+                for term in informative_query
             )
-            word_coverage = len(content_hits) / len(tokens)
-            theme_score = next(
-                item["score"] for item in detected if item["theme"] == theme
+            weighted_hits = sum(
+                1.0 / (1.0 + self._document_frequency.get(term, 0))
+                for term in content_hits
             )
-            score = (
-                0.50 * concept_coverage
-                + 0.30 * word_coverage
-                + 0.20 * (theme_score / best_theme_score)
-            )
+            word_score = weighted_hits / weighted_total if weighted_total else 0.0
+            issue_score = len(shared_issues) / len(query_issues[theme]) if query_issues[theme] else 0.0
+            concept_score = len(shared_concepts) / len(query_concepts) if query_concepts else 0.0
+            theme_score = next(item["score"] for item in detected if item["theme"] == theme)
+            theme_score = theme_score / best_theme_score
+            # Masalah spesifik menjadi sinyal utama; tema hanya penyaring.
+            score = 0.55 * issue_score + 0.25 * word_score + 0.15 * concept_score + 0.05 * theme_score
+            if query_issues[theme] and not shared_issues:
+                score *= 0.35
             ranked.append({
                 "score": round(score, 6),
                 "theme": theme,
@@ -209,6 +287,7 @@ class ThemeSearch:
                 "turns": conversation.get("turns", []),
                 "matched_terms": sorted(content_hits),
                 "matched_concepts": sorted(shared_concepts),
+                "matched_issues": sorted(shared_issues),
             })
         ranked.sort(key=lambda item: item["score"], reverse=True)
         return ranked[:max(1, int(limit))]
