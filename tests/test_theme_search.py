@@ -70,6 +70,39 @@ class ThemeSearchTests(unittest.TestCase):
         results = search.search("Murid takut menghadapi ulangan")
         self.assertEqual(results, [])
 
+    def test_mencari_rencana_liburan_meski_dialog_disimpan_di_tema_keluarga(self):
+        search = self.make_search([
+            {"id": 1, "title": "Menentukan tujuan liburan", "theme": "Keluarga",
+             "turns": [{"speaker": "A", "text": "Liburan sekolah nanti kita mau pergi ke mana?"},
+                       {"speaker": "B", "text": "Kita bisa memilih pantai atau pegunungan."}]},
+        ])
+        results = search.search("Kami berencana bepergian bersama saat libur panjang")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Menentukan tujuan liburan")
+        self.assertIn("rencana_perjalanan", results[0]["matched_issues"])
+
+    def test_mencari_olahraga_saat_hujan_lintas_tema(self):
+        search = self.make_search([
+            {"id": 1, "title": "Mengganti jadwal olahraga bersama", "theme": "Keluarga",
+             "turns": [{"speaker": "A", "text": "Jadwal jalan pagi kita bentrok dengan kegiatanmu."},
+                       {"speaker": "B", "text": "Kalau hujan bagaimana? Kita bisa bergerak di rumah."}]},
+        ])
+        results = search.search("Hujan deras membuat rencana olahraga pagi tertunda")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Mengganti jadwal olahraga bersama")
+        self.assertIn("cuaca_olahraga", results[0]["matched_issues"])
+
+    def test_mencocokkan_tugas_mendadak_dengan_dialog_tugas_menumpuk(self):
+        search = self.make_search([
+            {"id": 1, "title": "Menghadapi tugas yang menumpuk", "theme": "Pekerjaan",
+             "turns": [{"speaker": "A", "text": "Semua tugas datang bersamaan."},
+                       {"speaker": "B", "text": "Kita tentukan yang paling mendesak."}]},
+        ])
+        results = search.search("Bagaimana menghadapi pimpinan yang memberi tugas mendadak?")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Menghadapi tugas yang menumpuk")
+        self.assertIn("tugas_mendadak", results[0]["matched_issues"])
+
     def test_pertanyaan_tanpa_tema_dikenal_tidak_mengarang_hasil(self):
         search = self.make_search([{
             "id": 1, "title": "Percakapan keluarga", "theme": "Keluarga",
