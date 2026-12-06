@@ -92,29 +92,35 @@ Workflow CI menjalankan uji ini setelah evaluasi tema, relevansi, dan parafrasa.
 
 ## Eksperimen asosiasi kata dari percakapan
 
-Modul `src/semantic_relations.py` membangun hubungan antarkata berdasarkan
-kata-kata yang muncul dalam konteks percakapan yang sama. Bobot positive PMI
-digunakan agar kata yang sangat umum tidak otomatis dianggap paling berkaitan.
-Skrip `scripts/diagnosa_relasi_semantik.py` menampilkan asosiasi yang dipelajari
-dari memori dialog Joni.
+Modul `src/semantic_relations.py` membangun vektor kata dari konteks lokal:
+kata-kata di sekitar setiap kemunculan dalam satu ujaran, ditambah kata dari
+giliran tepat sebelum dan sesudahnya dengan bobot lebih kecil. Pembobotan
+positive PMI (PPMI) mengurangi pengaruh kata konteks yang terlalu umum.
+Skrip `scripts/evaluasi_asosiasi_korpus.py` menampilkan kandidat asosiasi
+berdasarkan memori dialog Joni.
 
-Eksperimen ini **belum terhubung ke mesin pencari tema**. Tujuannya menguji apakah
-korpus yang ada cukup menyediakan bukti hubungan kata sebelum asosiasi dipakai
-untuk memperluas kueri. Kata yang tidak pernah muncul dalam korpus tidak akan
-mendapat asosiasi. Kemiripan konteks juga bukan jaminan sinonim atau kesamaan
-makna; hasilnya perlu diperiksa dan diuji pada kueri tertahan.
+Eksperimen ini **belum terhubung ke mesin pencari tema**. Tujuannya menguji
+apakah korpus menyediakan bukti hubungan kata sebelum asosiasi dipakai untuk
+memperluas kueri. Kata yang tidak pernah muncul dalam korpus tidak akan
+mendapat asosiasi. Kemiripan konteks bukan jaminan sinonim atau kesamaan makna;
+hasilnya perlu diperiksa dan diuji pada kueri tertahan.
 
-Skrip `scripts/evaluasi_asosiasi_korpus.py` memeriksa apakah beberapa pasangan
-kata yang secara manual dianggap berkaitan muncul sebagai tetangga konteks
-dalam hasil pembelajaran korpus. Pemeriksaan ini bersifat eksploratif: hubungan
-asosiasi tidak otomatis berarti sinonim, dan hasilnya belum mengubah pencarian.
+Pasangan evaluasi harus menggunakan kata yang benar-benar muncul dalam korpus.
+Kata acuan yang tidak ada tidak boleh dihitung sebagai kegagalan model karena
+model memang tidak memiliki contoh untuk dipelajari. Pasangan yang diuji tetap
+merupakan petunjuk asosiasi, bukan label sinonim.
 
 
 ### Perbaikan pembelajaran asosiasi kata
 
-Versi awal membentuk konteks dari seluruh dialog dan memakai stemming ringan.
-Evaluasi korpus menunjukkan kandidat yang bising dan bentuk kata yang rusak.
-Versi berikutnya mempertahankan bentuk kata asli dan membentuk konteks dari
-ujaran, pasangan ujaran berurutan, serta judul dialog. Ini mempersempit konteks
-agar kata-kata yang hanya kebetulan muncul jauh di dalam dialog tidak terlalu
-mendominasi. Hasil tetap merupakan asosiasi kontekstual, bukan bukti sinonim.
+Versi awal menggabungkan seluruh dialog menjadi kantong kata, sehingga kata
+yang berjauhan dapat dianggap memiliki konteks sama. Versi berikutnya
+mempertahankan bentuk kata asli, membatasi konteks pada jendela empat kata di
+sekitar setiap kemunculan, dan menambahkan giliran tetangga dengan bobot lebih
+rendah. Vektor dibobot dengan PPMI sebelum dibandingkan menggunakan cosine
+similarity. Tes khusus memastikan kata yang berjauhan dalam dialog yang sama
+tidak otomatis terhubung.
+
+Perubahan ini adalah eksperimen untuk mengurangi kebisingan, bukan bukti bahwa
+sistem sudah memahami makna. Evaluasi korpus nyata tetap menjadi penentu apakah
+asosiasi yang dihasilkan cukup relevan untuk dipertimbangkan lebih lanjut.
