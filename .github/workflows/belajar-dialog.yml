@@ -72,6 +72,8 @@ jobs:
             --conversation-theme Perdagangan
       - name: Tes hasil pembelajaran
         run: python -m unittest discover -s tests -v
+      - name: Evaluasi perbandingan pencarian tema
+        run: python scripts/evaluasi_pencarian_tema.py
       - name: Simpan hasil belajar
         run: |
           git config user.name "github-actions[bot]"
