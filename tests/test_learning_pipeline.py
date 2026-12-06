@@ -121,6 +121,41 @@ class LearningPipelineTests(unittest.TestCase):
             "Menghadapi tetangga yang memutar musik saat bayi tidur",
         )
 
+    def test_stemming_tidak_memotong_kata_bertemu(self):
+        from src.dialog_retriever import _tokens
+
+        self.assertIn("bertemu", _tokens("bertemu"))
+        self.assertNotIn("berte", _tokens("bertemu"))
+
+    def test_konteks_umum_dengan_cakupan_kueri_rendah_ditolak(self):
+        retriever = make_retriever([{
+            "id": 1,
+            "title": "Tanaman dan musim hujan",
+            "turns": [
+                {"speaker": "A", "text": "Petani merawat tanaman saat musim hujan."},
+                {"speaker": "B", "text": "Tanaman itu tumbuh subur."},
+            ],
+        }])
+        results = retriever.search_conversations(
+            "Bagaimana merawat tanaman anggrek saat musim hujan?", limit=3
+        )
+        self.assertEqual(results, [])
+
+    def test_variasi_imbuhan_masih_menemukan_topik_skripsi(self):
+        retriever = make_retriever([{
+            "id": 1,
+            "title": "Penyusunan skripsi dan bimbingan dosen",
+            "turns": [
+                {"speaker": "A", "text": "Mahasiswa menyusun skripsi untuk tugas akhir."},
+                {"speaker": "B", "text": "Ia bertemu dosen pembimbing setiap pekan."},
+            ],
+        }])
+        results = retriever.search_conversations(
+            "Mahasiswa menyusun skripsi dan bertemu dosen pembimbing", limit=1
+        )
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Penyusunan skripsi dan bimbingan dosen")
+
     def test_retriever_tidak_menyediakan_jawaban_template(self):
         retriever = make_retriever([])
         self.assertFalse(hasattr(retriever, "answer"))
