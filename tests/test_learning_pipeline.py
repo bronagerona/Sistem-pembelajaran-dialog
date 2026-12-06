@@ -1,0 +1,58 @@
+import unittest
+from pathlib import Path
+
+from scripts.belajar_dialog import build_index, parse_conversations, parse_pairs
+from src.dialog_retriever import DialogRetriever
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class LearningPipelineTests(unittest.TestCase):
+    def test_korpus_pasangan_dan_percakapan_dapat_dibaca(self):
+        pairs = parse_pairs(ROOT / "data/dialog_alami_joni_500.txt")
+        conversations = parse_conversations(
+            ROOT / "data/dialog_keluarga_alami_joni_batch6.txt"
+        )
+        self.assertGreaterEqual(len(pairs), 500)
+        self.assertGreater(len(conversations), 0)
+        self.assertTrue(all(len(item["turns"]) >= 2 for item in conversations))
+
+    def test_index_mempertahankan_percakapan_multi_giliran(self):
+        pairs = [{"instruction": "Aku lapar", "response": "Sudah makan?"}]
+        conversations = [{
+            "id": 1,
+            "title": "Makan malam",
+            "turns": [
+                {"speaker": "Ibu", "text": "Makan malam sudah siap."},
+                {"speaker": "Anak", "text": "Aku lapar."},
+            ],
+        }]
+        memory = build_index(pairs, conversations)
+        self.assertEqual(memory["stats"]["source_conversations"], 1)
+        self.assertEqual(memory["stats"]["conversation_turns"], 2)
+        self.assertEqual(memory["conversations"][0]["turns"], conversations[0]["turns"])
+
+    def test_retriever_mengembalikan_konteks_percakapan_utuh(self):
+        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        results = retriever.search_conversations("Raka sarapan pagi", limit=1)
+        self.assertTrue(results)
+        self.assertGreaterEqual(len(results[0]["turns"]), 2)
+        self.assertTrue(any(
+            "sarapan" in turn["text"].casefold()
+            for turn in results[0]["turns"]
+        ))
+
+    def test_teks_tanpa_kecocokan_tidak_menghasilkan_hasil(self):
+        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        query = "zxqv blorpt krzzn 847261"
+        self.assertEqual(retriever.search(query), [])
+        self.assertEqual(retriever.search_conversations(query), [])
+
+    def test_retriever_tidak_menyediakan_jawaban_template(self):
+        retriever = DialogRetriever(ROOT / "data/pengetahuan_dialog.json")
+        self.assertFalse(hasattr(retriever, "answer"))
+
+
+if __name__ == "__main__":
+    unittest.main()
