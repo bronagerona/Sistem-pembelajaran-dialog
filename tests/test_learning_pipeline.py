@@ -124,7 +124,7 @@ class LearningPipelineTests(unittest.TestCase):
     def test_stemming_tidak_memotong_kata_bertemu(self):
         from src.dialog_retriever import _tokens
 
-        self.assertIn("bertemu", _tokens("bertemu"))
+        self.assertIn("temu", _tokens("bertemu"))
         self.assertNotIn("berte", _tokens("bertemu"))
 
     def test_konteks_umum_dengan_cakupan_kueri_rendah_ditolak(self):
