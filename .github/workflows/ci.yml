@@ -3,7 +3,11 @@ name: Tes Sistem Pembelajaran Dialog Joni
 on:
   push:
     branches: [main, migrasi-sistem-pembelajaran]
+    paths-ignore:
+      - 'data/**'
   pull_request:
+    paths-ignore:
+      - 'data/**'
   workflow_dispatch:
 
 permissions:
