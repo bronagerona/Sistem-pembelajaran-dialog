@@ -144,6 +144,11 @@ class SemanticRelations:
         if not total_mass:
             return
 
+        context_word_frequency = Counter()
+        for contexts in self.word_context_counts.values():
+            context_word_frequency.update(contexts.keys())
+
+        vocabulary_size = max(1, len(self.word_context_counts))
         for word, contexts in self.word_context_counts.items():
             word_mass = sum(contexts.values())
             vector = {}
@@ -154,6 +159,19 @@ class SemanticRelations:
                 pmi = math.log((count * total_mass) / (word_mass * context_mass))
                 if pmi > 0:
                     vector[context] = pmi
+                else:
+                    # Pada korpus kecil, PPMI murni dapat menghapus seluruh
+                    # fitur yang sebenarnya dibagi dua kata. Pertahankan
+                    # jejak lemah berbobot IDF, agar konteks bersama tidak
+                    # hilang total; kata konteks yang tersebar luas tetap
+                    # mendapat bobot lebih kecil.
+                    document_frequency = context_word_frequency[context]
+                    inverse_frequency = math.log(
+                        (vocabulary_size + 1) / (document_frequency + 1)
+                    ) + 1.0
+                    vector[context] = (
+                        0.05 * math.log1p(count) * inverse_frequency
+                    )
             if vector:
                 self.vectors[word] = vector
 
