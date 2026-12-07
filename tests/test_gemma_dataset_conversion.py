@@ -26,6 +26,13 @@ def sample_conversation(number):
 
 
 class GemmaDatasetConversionTests(unittest.TestCase):
+    def test_persona_joni_adalah_ai_jagoan_parser(self):
+        self.assertIn("Joni si Jagoan Parser", SYSTEM_PROMPT)
+        self.assertIn("sebuah AI percakapan", SYSTEM_PROMPT)
+        self.assertIn("bukan manusia", SYSTEM_PROMPT)
+        self.assertIn("struktur kalimat", SYSTEM_PROMPT)
+        self.assertIn("tidak tahu", SYSTEM_PROMPT)
+
     def test_dialog_diubah_menjadi_chat_user_dan_assistant(self):
         examples = examples_for_conversation(sample_conversation(1))
         self.assertEqual(len(examples), 2)
