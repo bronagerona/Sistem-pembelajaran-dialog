@@ -96,7 +96,9 @@ Modul `src/semantic_relations.py` membangun dua jenis bukti yang dipisahkan:
 (1) asosiasi langsung dari kata yang berdekatan dalam ujaran yang sama, dan
 (2) kemiripan distribusi konteks lokal dari vektor PPMI. Asosiasi langsung
 memperhitungkan konsistensi pasangan di seluruh ujaran (Jaccard), informasi
-konteks (NPMI), serta jumlah ujaran yang mendukungnya. Kandidat menyertakan
+konteks (NPMI), serta jumlah ujaran yang mendukungnya. Fitur dari giliran
+sebelum dan sesudah diberi penanda arah berbeda agar satu giliran di tengah
+tidak membuat dua kata yang berjauhan tampak berkaitan. Kandidat menyertakan
 contoh ujaran sumber agar hasilnya dapat diperiksa, bukan hanya menerima angka
 kemiripan. Kata dari giliran tetangga tetap menjadi fitur konteks berbobot kecil,
 bukan bukti kemunculan langsung. Skrip `scripts/evaluasi_asosiasi_korpus.py`
