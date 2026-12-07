@@ -183,13 +183,14 @@ def _phrase_tokens(phrase: str) -> set[str]:
 
 
 def _concepts_for(tokens: set[str], theme_data: dict) -> set[int]:
+    """Cocokkan satu konsep utuh, bukan satu token kebetulan dari frasa."""
     found = set()
     for index, group in enumerate(theme_data["concepts"]):
-        group_tokens = set()
         for phrase in group:
-            group_tokens.update(_normalize(phrase))
-        if tokens.intersection(group_tokens):
-            found.add(index)
+            required = _normalize(phrase)
+            if required and required.issubset(tokens):
+                found.add(index)
+                break
     return found
 
 
