@@ -26,10 +26,16 @@ def expand_query(query, relations, max_terms=MAX_EXPANSION_TERMS):
     """
     query_terms = _normalize(query) - _STOPWORDS
     candidates = {}
+    cache = getattr(relations, "_theme_expansion_cache", None)
+    if cache is None:
+        cache = {}
+        setattr(relations, "_theme_expansion_cache", cache)
     for source in sorted(query_terms):
-        for item in relations.similar_terms(
-            source, limit=PER_TERM_CANDIDATES, min_similarity=MIN_SIMILARITY
-        ):
+        if source not in cache:
+            cache[source] = relations.similar_terms(
+                source, limit=PER_TERM_CANDIDATES, min_similarity=MIN_SIMILARITY
+            )
+        for item in cache[source]:
             term = item["term"]
             if term in query_terms:
                 continue
