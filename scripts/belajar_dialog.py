@@ -1,15 +1,9 @@
 #!/usr/bin/env python3
-"""Bangun memori dialog Joni dari pasangan dan percakapan multi-giliran.
-
-Pasangan Instruction/Response tetap disimpan pada indeks lama. Percakapan
-multi-giliran disimpan utuh beserta urutan pembicara; tidak diubah menjadi
-bank jawaban atau template respons.
-"""
+"""Bangun memori pencarian tema Joni dari percakapan multi-giliran."""
 from __future__ import annotations
 
 import argparse
 import json
-import math
 import re
 from collections import Counter
 from pathlib import Path
@@ -110,31 +104,6 @@ def parse_conversations(path: Path, theme: str = "Umum") -> list[dict]:
 def build_index(
     pairs: list[dict[str, str]], conversations: list[dict] | None = None
 ) -> dict:
-    unique = []
-    seen = set()
-    for pair in pairs:
-        key = " ".join(tokenize(pair["instruction"]))
-        if key and key not in seen:
-            unique.append(pair)
-            seen.add(key)
-
-    docs = [tokenize(item["instruction"]) for item in unique]
-    df = Counter(token for doc in docs for token in set(doc))
-    total = len(docs)
-    idf = {
-        token: round(math.log(1 + (total - count + 0.5) / (count + 0.5)), 8)
-        for token, count in sorted(df.items())
-    }
-    examples = []
-    for index, (pair, tokens) in enumerate(zip(unique, docs), start=1):
-        tf = Counter(tokens)
-        examples.append({
-            "id": index,
-            "instruction": pair["instruction"],
-            "response": pair["response"],
-            "tokens": dict(sorted(tf.items())),
-        })
-
     full_conversations = conversations or []
     for item in full_conversations:
         theme = item.get("theme", "Umum")
@@ -145,16 +114,13 @@ def build_index(
     return {
         "format": "joni-dialog-memory",
         "version": 1,
-        "method": "bm25-retrieval-plus-multi-turn-storage",
+        "method": "theme-search-conversation-memory",
         "description": (
-            "Pasangan lama diindeks untuk pencarian BM25. Percakapan multi-giliran "
-            "disimpan utuh dengan urutan pembicara dan digunakan sebagai konteks, "
-            "bukan bank jawaban atau template respons."
+            "Percakapan multi-giliran disimpan utuh dengan urutan pembicara "
+            "untuk pencarian berdasarkan tema dan konteks."
         ),
         "stats": {
             "source_pairs": len(pairs),
-            "unique_dialogs": len(unique),
-            "vocabulary_size": len(idf),
             "source_conversations": len(full_conversations),
             "theme_counts": dict(sorted(Counter(
                 item.get("theme", "Umum") for item in full_conversations
@@ -163,8 +129,6 @@ def build_index(
                 len(item["turns"]) for item in full_conversations
             ),
         },
-        "idf": idf,
-        "examples": examples,
         "conversations": full_conversations,
     }
 
@@ -209,10 +173,9 @@ def main() -> int:
     print(
         "Belajar dialog selesai: "
         f"{stats['source_pairs']} pasangan dibaca, "
-        f"{stats['unique_dialogs']} pasangan unik, "
         f"{stats['source_conversations']} percakapan utuh, "
         f"{stats['conversation_turns']} giliran, "
-        f"{stats['vocabulary_size']} kata indeks."
+        "memori tema selesai dibangun."
     )
     print(f"Memori tersimpan: {target}")
     return 0
