@@ -2,7 +2,7 @@ name: Tes Sistem Pembelajaran Dialog Joni
 
 on:
   push:
-    branches: [main, migrasi-sistem-pembelajaran]
+    branches: [main, migrasi-sistem-pembelajaran, eksperimen/pencarian-tema, eksperimen/pencarian-tema-tanpa-bm25]
     paths-ignore:
       - 'data/**'
   pull_request:
@@ -25,3 +25,13 @@ jobs:
           python-version: "3.12"
       - name: Jalankan seluruh tes
         run: python -m unittest discover -s tests -v
+      - name: Evaluasi pencarian tema pada seluruh memori
+        run: PYTHONPATH=. python scripts/evaluasi_mesin_tema.py
+      - name: Evaluasi relevansi hasil pencarian
+        run: PYTHONPATH=. python scripts/evaluasi_relevansi_tema.py
+      - name: Uji parafrasa pada korpus nyata
+        run: PYTHONPATH=. python scripts/evaluasi_parafrasa_korpus.py
+      - name: Uji generalisasi kueri tema yang ditahan
+        run: PYTHONPATH=. python scripts/evaluasi_generalisasi_tema.py
+      - name: Diagnosis bukti pencarian pada kueri tertahan
+        run: PYTHONPATH=. python scripts/diagnosis_generalisasi_tema.py

@@ -9,8 +9,13 @@ dan tidak membutuhkan model atau layanan eksternal.
 1. Kenali tema dari istilah, kelompok konsep, dan bukti masalah yang spesifik.
 2. Kenali masalah/tujuan yang sedang dibicarakan melalui kelompok ungkapan terkait.
 3. Cari percakapan yang memiliki tema sesuai.
-4. Utamakan kecocokan masalah, lalu kecocokan istilah berbobot frekuensi dokumen dan konsep.
-5. Kembalikan transkrip percakapan utuh sebagai konteks, bukan jawaban siap pakai.
+4. Klasifikasikan bukti hasil:
+   - **langsung** jika pertanyaan dan dialog cocok pada kelompok masalah yang sama;
+   - **berkaitan** jika tidak ada kelompok masalah spesifik, tetapi konsep dan istilah isi cukup kuat cocok;
+   - **ditolak** jika hanya berbagi tema atau kata umum tanpa bukti isi yang memadai.
+5. Untuk pertanyaan yang sudah mengandung masalah spesifik, hasil tanpa bukti masalah yang sama tidak diloloskan sebagai hasil berkaitan.
+6. Hitung kecocokan istilah dengan bentuk kata dasar agar kata berimbuhan dan akarnya tidak dihitung dua kali.
+7. Kembalikan transkrip percakapan utuh sebagai konteks, bukan jawaban siap pakai.
 
 Delapan tema awal: Keluarga, Saudara, Tetangga, Pekerjaan, Sekolah, Kampus,
 Perdagangan, dan Umum.
@@ -24,8 +29,13 @@ Perdagangan, dan Umum.
   pencarian tidak mengembalikan hasil ketika korpus belum memiliki contoh yang sesuai.
 - Pengenalan tema bukan bukti bahwa isi dialog relevan. Hasil top-3 perlu diperiksa
   manusia; skrip diagnostik tidak mengklaim metrik relevansi otomatis.
+- Klasifikasi langsung/berkaitan masih berbasis kelompok isu, konsep, dan ambang
+  kecocokan istilah yang eksplisit; ini belum merupakan pemahaman semantik umum.
 - Normalisasi imbuhan masih ringan dan belum memahami seluruh parafrasa atau konteks
-  bahasa Indonesia.
+  bahasa Indonesia. Tiga variasi parafrasa yang diuji secara khusus mencakup perselisihan
+  saudara, gangguan musik malam, serta keseimbangan pekerjaan dan pengasuhan. Lulusnya
+  contoh-contoh ini hanya membuktikan dukungan pada variasi yang diuji, bukan pemahaman
+  bebas atas semua ungkapan dengan maksud serupa.
 
 ## Pengujian
 
@@ -34,3 +44,47 @@ Jalankan `python -m unittest discover -s tests -v`.
 Workflow CI juga menjalankan `scripts/evaluasi_mesin_tema.py` terhadap seluruh
 memori dialog. Skrip tersebut mencetak top-3 judul, istilah, dan kelompok masalah
 yang cocok untuk memudahkan pemeriksaan manual.
+
+## Evaluasi relevansi
+
+Skrip `scripts/evaluasi_relevansi_tema.py` menjalankan 16 kueri yang sama
+dan membandingkan tiga hasil teratas dengan label relevansi yang ditinjau manual:
+
+- `2`: isi dialog langsung sesuai dengan masalah/tujuan pertanyaan
+- `1`: masih berkaitan, tetapi konteks atau masalahnya tidak sepenuhnya sama
+- `0`: tidak dinilai relevan
+
+Penilaian menggunakan pasangan tema dan judul karena nomor ID dapat berulang
+pada batch berbeda. Skrip melaporkan Precision@3, Recall@3, MRR@3, dan nDCG@3.
+Kueri yang belum memiliki contoh relevan terkonfirmasi ditandai terpisah dan
+tidak dimasukkan ke rata-rata Recall/MRR/nDCG.
+
+Label relevansi merupakan penilaian manual awal, bukan kebenaran mutlak.
+Jika korpus atau penilaian berubah, label acuan perlu diperiksa kembali.
+Workflow CI menjalankan evaluasi ini setelah tes otomatis dan diagnostik tema.
+
+## Uji parafrasa pada korpus nyata
+
+Skrip `scripts/evaluasi_parafrasa_korpus.py` menjalankan tiga kueri parafrasa
+langsung terhadap seluruh percakapan yang tersimpan dalam `data/pengetahuan_dialog.json`.
+Skrip melaporkan apakah kelompok masalah terdeteksi dan apakah top-5 retrieval
+benar-benar memuat dialog korpus dengan kelompok masalah yang sama.
+
+Uji ini berbeda dari tes unit dengan korpus sintetis: sumber hasilnya adalah
+memori Joni yang sebenarnya. Namun, hasilnya tetap diagnostik berbasis kelompok
+ungkapan eksplisit, bukan penilaian relevansi manusia atau bukti pemahaman bahasa
+bebas. Workflow CI menjalankannya setelah evaluasi relevansi.
+
+
+## Uji generalisasi kueri tertahan
+
+Skrip `scripts/evaluasi_generalisasi_tema.py` menguji delapan kueri baru dengan
+susunan kata yang sengaja tidak memakai frasa eksplisit pada `ISSUE_GROUPS`.
+Setiap kueri harus bebas dari deteksi kelompok isu eksplisit agar hasilnya tidak
+sekadar mengulang frasa yang sudah ditanamkan. Evaluasi memeriksa ketepatan tema
+dan apakah dialog acuan yang ditinjau manual muncul di top-5.
+
+Uji ini lebih ketat daripada uji parafrasa sebelumnya, tetapi cakupannya masih
+delapan kueri dan dialog acuannya tetap ditetapkan secara manual. Hasilnya harus
+dibaca sebagai pemeriksaan generalisasi awal, bukan bukti pemahaman semantik umum.
+Workflow CI menjalankan uji ini setelah evaluasi tema, relevansi, dan parafrasa.
