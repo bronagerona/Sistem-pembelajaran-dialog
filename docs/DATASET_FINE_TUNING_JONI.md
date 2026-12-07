@@ -86,3 +86,26 @@ Gunakan tokenizer dan chat template bawaan model Gemma. Jangan menambahkan token
 ## Batas tahap ini
 
 Skrip review tetap menyiapkan korpus sumber tanpa mengubahnya. Skrip dataset menghasilkan 200 contoh berformat SFT untuk ditinjau, bukan hasil training. Belum ada model yang diunduh, belum ada fine-tuning, dan belum ada file GGUF yang dibuat.
+
+
+## Dataset lengkap dari korpus Joni
+
+Atas arahan agar percakapan SFT hanya memiliki Joni dan satu pengguna, dataset lengkap dibuat di:
+
+- `data/curated/joni_sft_dataset_full.jsonl`
+
+Hasil penyaringan pada snapshot korpus saat dataset dibangun:
+- 2.354 percakapan sumber diperiksa.
+- 2.056 percakapan lolos: minimal empat giliran, teks dan nama pembicara terisi, serta melibatkan minimal dua pembicara.
+- 298 percakapan duplikat dikeluarkan.
+- Ditambah 20 contoh persona Joni; total dataset **2.076 contoh**.
+
+Setiap contoh memiliki tepat tiga role: `system`, `user`, dan `assistant`. Dialog sumber ditampilkan sebagai konteks dalam pesan user. Nama tokoh sumber tetap tertulis di dalam konteks agar Joni dapat merujuk siapa mengatakan apa; tokoh tersebut bukan role percakapan model. Balasan Joni mengambil kutipan dari awal, bagian tengah, dan akhir dialog. Ini adalah format tugas pemahaman/penelusuran isi dialog, bukan percakapan bebas yang seolah-olah tokoh sumber sedang berbicara langsung dengan Joni.
+
+Dataset dapat dibangun ulang dari korpus dan seed dengan:
+
+```bash
+python scripts/bangun_dataset_sft_joni_lengkap.py
+```
+
+Skrip menyaring percakapan pendek, tidak lengkap, satu pembicara, dan duplikat isi dialog; lalu memvalidasi bahwa semua contoh memiliki role `system/user/assistant` dan ID unik. Dataset lengkap ini belum menjalani penilaian semantik oleh manusia. Sebelum training, perlu diperiksa apakah tugas pemahaman dialog seperti ini memang sesuai dengan perilaku Joni yang diinginkan.
