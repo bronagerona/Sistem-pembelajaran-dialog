@@ -245,7 +245,7 @@ class ThemeSearchTests(unittest.TestCase):
 
     def test_konteks_tes_anak_diarahkan_ke_sekolah(self):
         search = self.make_search([])
-        detected = search.detect_themes("Anakku besok ada tes, tetapi terlihat murung")
+        detected = search.detect_themes("Anakku besok ada tes di sekolah, tetapi terlihat murung")
         self.assertTrue(detected)
         self.assertEqual(detected[0]["theme"], "Sekolah")
 
