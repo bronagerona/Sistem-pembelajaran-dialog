@@ -232,5 +232,32 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertEqual(len(outcome["matching_results"]), 1)
         self.assertEqual(outcome["matching_results"][0]["title"], "Pulang setelah bertengkar")
 
+
+    def test_parafrasa_diam_setelah_adu_mulut_menemukan_dialog_batch30(self):
+        search = self.make_search([
+            {"id": 1, "title": "Saling diam setelah bertengkar", "theme": "Saudara",
+             "turns": [{"speaker": "A", "text": "Kakak dan adik masih saling diam sejak kemarin."},
+                       {"speaker": "B", "text": "Mereka akhirnya membicarakan penyebab adu mulut itu."}]},
+        ])
+        results = search.search("Kakak dan adik tidak bicara usai perselisihan")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Saling diam setelah bertengkar")
+        self.assertEqual(results[0]["match_type"], "langsung")
+        self.assertIn("perselisihan_kakak_adik", results[0]["matched_issues"])
+
+    def test_parafrasa_waktu_bersama_keluarga_menemukan_dialog_batch30(self):
+        search = self.make_search([
+            {"id": 1, "title": "Mencari waktu bersama di akhir pekan", "theme": "Keluarga",
+             "turns": [{"speaker": "A", "text": "Pekerjaan sedang padat dan kami merasa kehilangan waktu bersama."},
+                       {"speaker": "B", "text": "Kita perlu menyediakan waktu khusus untuk anak-anak."}]},
+        ])
+        results = search.search(
+            "Orang tua jarang punya waktu bersama anak karena Ayah sering pulang terlambat dari pekerjaan"
+        )
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Mencari waktu bersama di akhir pekan")
+        self.assertEqual(results[0]["match_type"], "langsung")
+        self.assertIn("waktu_anak_pekerjaan", results[0]["matched_issues"])
+
 if __name__ == "__main__":
     unittest.main()
