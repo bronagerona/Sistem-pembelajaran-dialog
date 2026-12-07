@@ -1,0 +1,34 @@
+{
+  "dataset": "Joni Gemma SFT Combined v1",
+  "format": "JSONL",
+  "total_records": 4510,
+  "unique_user_prompts": 4510,
+  "removed_duplicate_user_prompts": 201,
+  "source_composition": {
+    "persona_seed": 20,
+    "natural_dialogue_main_dataset": 600,
+    "natural_dialogue_batches_01_to_10_with_source_metadata": 1034,
+    "natural_dialogue_batches_01_to_10_without_source_metadata": 800,
+    "corpus_dialogue_understanding": 2056
+  },
+  "system_prompt_standardized": true,
+  "schema": "messages: system, user, assistant",
+  "shards": [
+    {
+      "path": "data/curated/joni_sft_gemma_combined_v1_part01.jsonl",
+      "records": 1200
+    },
+    {
+      "path": "data/curated/joni_sft_gemma_combined_v1_part02.jsonl",
+      "records": 1200
+    },
+    {
+      "path": "data/curated/joni_sft_gemma_combined_v1_part03.jsonl",
+      "records": 1200
+    },
+    {
+      "path": "data/curated/joni_sft_gemma_combined_v1_part04.jsonl",
+      "records": 910
+    }
+  ]
+}
