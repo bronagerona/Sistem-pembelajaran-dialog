@@ -88,6 +88,19 @@ class SemanticRelationsTests(unittest.TestCase):
         single_score = single._direct_association("musik", "berisik")
         self.assertGreater(repeated_score, single_score)
 
+    def test_overlap_konteks_memperhitungkan_bobot_fitur_bersama(self):
+        engine = SemanticRelations([])
+        engine.vectors = {
+            "alpha": {"konteks_a": 2.0, "konteks_b": 1.0},
+            "beta": {"konteks_a": 1.0, "konteks_c": 3.0},
+        }
+        overlap = engine._weighted_context_overlap("alpha", "beta")
+        self.assertAlmostEqual(overlap, 1.0 / 6.0)
+        self.assertAlmostEqual(
+            overlap,
+            engine._weighted_context_overlap("beta", "alpha"),
+        )
+
     def test_tidak_mencampur_kata_jauh_di_dialog_yang_sama(self):
         engine = SemanticRelations([
             {"title": "A", "turns": [
