@@ -117,6 +117,31 @@ class SemanticRelationsTests(unittest.TestCase):
         }
         self.assertGreater(engine._context_similarity("alpha", "beta"), 0.0)
 
+    def test_fitur_giliran_tetangga_tidak_dianggap_bukti_konteks(self):
+        engine = SemanticRelations([])
+        engine.vectors = {
+            "alpha": {"prev:tetangga": 2.0, "next:keluarga": 1.0},
+            "beta": {"prev:tetangga": 2.0, "next:keluarga": 1.0},
+        }
+        self.assertEqual(engine._context_similarity("alpha", "beta"), 0.0)
+        self.assertEqual(engine._weighted_context_overlap("alpha", "beta"), 0.0)
+
+    def test_fitur_tetangga_tidak_menggantikan_dua_konteks_lokal(self):
+        engine = SemanticRelations([])
+        engine.vectors = {
+            "alpha": {
+                "konteks_bersama": 1.0,
+                "prev:tetangga": 2.0,
+                "konteks_khusus_a": 1.0,
+            },
+            "beta": {
+                "konteks_bersama": 1.0,
+                "prev:tetangga": 2.0,
+                "konteks_khusus_b": 1.0,
+            },
+        }
+        self.assertEqual(engine._context_similarity("alpha", "beta"), 0.0)
+
     def test_tidak_mencampur_kata_jauh_di_dialog_yang_sama(self):
         engine = SemanticRelations([
             {"title": "A", "turns": [
