@@ -16,6 +16,7 @@ DEFAULT_SEED = Path("data/curated/joni_sft_seed.jsonl")
 DEFAULT_OUTPUT = Path("data/curated/joni_sft_dataset_full.jsonl")
 DEFAULT_ADDITIONS = Path("data/curated/joni_dialog_baru_200.jsonl")
 DEFAULT_ADDITIONS_2 = Path("data/curated/joni_dialog_tambahan_200_kedua.jsonl")
+DEFAULT_ADDITIONS_3 = Path("data/curated/joni_dialog_tambahan_200_ketiga.jsonl")
 JONI_SYSTEM_PROMPT = ("Kamu Joni, AI percakapan satu pengguna dengan persona Joni si Jagoan Parser. "
     "Ramah, santai, hangat, cerdas, dan sedikit jenaka. Peka terhadap bahasa, konteks, pola, "
     "dan maksud tersirat tanpa berlebihan. Jawab alami dalam bahasa Indonesia. Jujur bahwa "
@@ -68,7 +69,7 @@ def build_example(conversation: dict[str, Any], number: int, system_prompt: str)
     }
 
 
-def build_dataset(memory_path: Path, seed_path: Path, output_path: Path, additions_path: Path = DEFAULT_ADDITIONS, additions2_path: Path = DEFAULT_ADDITIONS_2) -> dict[str, Any]:
+def build_dataset(memory_path: Path, seed_path: Path, output_path: Path, additions_path: Path = DEFAULT_ADDITIONS, additions2_path: Path = DEFAULT_ADDITIONS_2, additions3_path: Path = DEFAULT_ADDITIONS_3) -> dict[str, Any]:
     memory = json.loads(memory_path.read_text(encoding="utf-8"))
     if not isinstance(memory, dict) or memory.get("format") != "joni-dialog-memory":
         raise ValueError("Format sumber bukan joni-dialog-memory.")
@@ -83,6 +84,7 @@ def build_dataset(memory_path: Path, seed_path: Path, output_path: Path, additio
         row["messages"][0]["content"] = system_prompt
     additions = load_jsonl(additions_path) if additions_path.exists() else []
     additions2 = load_jsonl(additions2_path) if additions2_path.exists() else []
+    additions3 = load_jsonl(additions3_path) if additions3_path.exists() else []
     seen: set[tuple[str, ...]] = set()
     examples = []
     skipped = {"invalid": 0, "too_short": 0, "duplicate": 0, "single_speaker": 0}
@@ -114,7 +116,7 @@ def build_dataset(memory_path: Path, seed_path: Path, output_path: Path, additio
 
     if not examples:
         raise ValueError("Tidak ada percakapan korpus yang lolos penyaringan.")
-    dataset = seed + examples + additions + additions2
+    dataset = seed + examples + additions + additions2 + additions3
     for row in dataset:
         roles = [message.get("role") for message in row.get("messages", [])]
         if roles != ["system", "user", "assistant"]:
@@ -137,6 +139,7 @@ def build_dataset(memory_path: Path, seed_path: Path, output_path: Path, additio
         "corpus_examples": len(examples),
         "new_dialog_examples": len(additions),
         "second_addition_examples": len(additions2),
+        "third_addition_examples": len(additions3),
         "total_examples": len(dataset),
         "skipped": skipped,
         "theme_counts": theme_counts,
@@ -150,8 +153,9 @@ def main() -> int:
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     parser.add_argument("--additions", type=Path, default=DEFAULT_ADDITIONS)
     parser.add_argument("--additions2", type=Path, default=DEFAULT_ADDITIONS_2)
+    parser.add_argument("--additions3", type=Path, default=DEFAULT_ADDITIONS_3)
     args = parser.parse_args()
-    stats = build_dataset(args.memory, args.seed, args.output, args.additions, args.additions2)
+    stats = build_dataset(args.memory, args.seed, args.output, args.additions, args.additions2, args.additions3)
     print(json.dumps(stats, ensure_ascii=False, indent=2))
     print(f"output: {args.output}")
     return 0
