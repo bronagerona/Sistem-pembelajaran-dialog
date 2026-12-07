@@ -70,10 +70,16 @@ class SemanticRelations:
                     distance = abs(neighbor_pos - position)
                     features[neighbor] += 1.0 / distance
 
-                for adjacent_index in (turn_index - 1, turn_index + 1):
+                for adjacent_index, direction in (
+                    (turn_index - 1, "prev:"),
+                    (turn_index + 1, "next:"),
+                ):
                     if 0 <= adjacent_index < len(utterances):
                         for neighbor in set(utterances[adjacent_index]):
-                            features[neighbor] += cls.NEIGHBOR_WEIGHT
+                            # Arah giliran dipisah agar dua kata di sisi
+                            # berbeda tidak tampak mirip hanya karena berbagi
+                            # satu giliran yang berada di tengah.
+                            features[direction + neighbor] += cls.NEIGHBOR_WEIGHT
 
                 if features:
                     contexts.append((word, features))
