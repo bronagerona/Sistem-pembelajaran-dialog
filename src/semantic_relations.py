@@ -238,7 +238,7 @@ class SemanticRelations:
         for candidate in candidates:
             direct = self._direct_association(word, candidate)
             context = self._context_similarity(word, candidate)
-            score = 0.75 * direct + 0.25 * context if direct else 0.45 * context
+            score = 0.75 * direct + 0.25 * context if direct else context
             if score < min_similarity:
                 continue
 
