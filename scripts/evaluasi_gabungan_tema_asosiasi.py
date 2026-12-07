@@ -6,7 +6,7 @@ ke mesin produksi. Ekspansi dibatasi pada kandidat yang memiliki bukti korpus.
 from pathlib import Path
 
 from src.semantic_relations import SemanticRelations
-from src.theme_search import ThemeSearch, _STOPWORDS, _root_tokens
+from src.theme_search import ThemeSearch, _STOPWORDS, _normalize
 from scripts.evaluasi_relevansi_tema import CASES as RELEVANCE_CASES
 from scripts.evaluasi_relevansi_tema import JUDGMENTS, score_results, _mean
 from scripts.evaluasi_generalisasi_tema import CASES as GENERALIZATION_CASES
@@ -24,7 +24,7 @@ def expand_query(query, relations, max_terms=MAX_EXPANSION_TERMS):
     dua konteks lokal bersama dengan skor konteks yang cukup. Fungsi ini hanya
     menambah kata; tidak membuat frasa masalah atau jawaban.
     """
-    query_terms = _root_tokens(query) - _STOPWORDS
+    query_terms = _normalize(query) - _STOPWORDS
     candidates = {}
     for source in sorted(query_terms):
         for item in relations.similar_terms(
