@@ -143,3 +143,13 @@ agar konteks bersama tidak terlalu teredam oleh fitur unik masing-masing kata.
 Tes unit memeriksa bahwa overlap berbobot simetris dan menghitung bobot fitur
 bersama secara proporsional. Hasil korpus nyata tetap harus diperiksa; perubahan
 metrik tidak otomatis berarti asosiasi yang muncul sudah benar secara makna.
+
+
+### Penyaringan bukti konteks
+
+Kemiripan konteks tidak lagi diberikan hanya karena dua kata berbagi satu fitur.
+Satu fitur bersama mudah muncul secara kebetulan, khususnya dari konteks giliran
+tetangga. Karena itu, asosiasi yang hanya mengandalkan konteks memerlukan
+sedikitnya dua fitur konteks bersama. Asosiasi langsung tetap dapat muncul
+berdasarkan bukti ujaran yang berdekatan. Tes unit memeriksa kedua sisi aturan:
+satu fitur tidak cukup, sedangkan dua fitur bersama dapat menjadi bukti.
