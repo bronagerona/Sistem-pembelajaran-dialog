@@ -126,3 +126,18 @@ Dataset gabungan terbaru:
 Setiap contoh tambahan hanya memakai role `system`, `user`, dan `assistant`. Contoh tambahan disusun sebagai percakapan satu pengguna dengan Joni; tidak memakai tokoh dialog sumber sebagai role. Pemeriksaan format memastikan ID dan pesan pengguna unik serta seluruh isi pesan terisi.
 
 Skrip `scripts/bangun_dataset_sft_joni_lengkap.py` kini ikut memuat file tambahan tersebut saat dataset dibangun ulang. Jangan menghapus file tambahan jika ingin mempertahankan 200 dialog baru.
+
+
+## Tambahan 200 dialog kedua
+
+Dataset diperluas lagi dengan 200 dialog langsung baru dalam file:
+
+- `data/curated/joni_dialog_tambahan_200_kedua.jsonl`
+
+Dataset gabungan sekarang berisi **2.476 contoh**:
+- 20 contoh seed persona.
+- 2.056 contoh pemahaman dialog dari korpus yang lolos filter.
+- 200 dialog langsung tambahan pertama.
+- 200 dialog langsung tambahan kedua.
+
+Tambahan kedua mencakup 50 situasi keseharian, masing-masing dengan empat variasi pertanyaan. Seluruh contoh menggunakan role `system/user/assistant`, ID dan pertanyaan unik, serta isi pesan lengkap. Skrip pembangun ulang sekarang memuat kedua file tambahan melalui `--additions` dan `--additions2`.
