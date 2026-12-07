@@ -1,0 +1,2 @@
+# Dependensi opsional khusus eksperimen; bukan requirements runtime Joni.
+sentence-transformers>=6.0.0
