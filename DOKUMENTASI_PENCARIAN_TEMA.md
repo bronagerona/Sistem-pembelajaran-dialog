@@ -132,3 +132,14 @@ asosiasi yang dihasilkan cukup relevan untuk dipertimbangkan lebih lanjut.
 
 
 Pada korpus kecil, fitur konteks dengan PMI nonpositif tidak langsung dibuang seluruhnya. Mesin mempertahankannya sebagai jejak berbobot IDF rendah; ini membantu konteks bersama tetap terwakili tanpa memberi bobot besar pada kata yang tersebar luas.
+
+
+### Penilaian kemiripan konteks
+
+Kemiripan distribusi konteks menggabungkan cosine similarity dengan weighted Jaccard
+atas fitur konteks. Cosine menilai keselarasan bobot vektor, sedangkan weighted
+Jaccard menilai proporsi bobot fitur yang benar-benar sama. Kombinasi ini diuji
+agar konteks bersama tidak terlalu teredam oleh fitur unik masing-masing kata.
+Tes unit memeriksa bahwa overlap berbobot simetris dan menghitung bobot fitur
+bersama secara proporsional. Hasil korpus nyata tetap harus diperiksa; perubahan
+metrik tidak otomatis berarti asosiasi yang muncul sudah benar secara makna.
