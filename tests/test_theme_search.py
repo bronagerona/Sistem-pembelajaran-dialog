@@ -239,7 +239,7 @@ class ThemeSearchTests(unittest.TestCase):
              "turns": [{"speaker": "A", "text": "Kakak dan adik masih saling diam sejak kemarin."},
                        {"speaker": "B", "text": "Mereka akhirnya membicarakan penyebab adu mulut itu."}]},
         ])
-        results = search.search("Kakak dan adik diam setelah adu mulut")
+        results = search.search("Kakak dan adik tidak bicara usai perselisihan")
         self.assertTrue(results)
         self.assertEqual(results[0]["title"], "Saling diam setelah bertengkar")
         self.assertEqual(results[0]["match_type"], "langsung")
