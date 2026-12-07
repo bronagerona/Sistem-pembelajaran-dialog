@@ -31,6 +31,7 @@ class SemanticRelations:
     WINDOW = 3
     NEIGHBOR_WEIGHT = 0.10
     MAX_EVIDENCE_PER_PAIR = 3
+    MIN_SHARED_CONTEXTS = 2
 
     def __init__(self, conversations):
         self.document_count = 0
@@ -76,9 +77,6 @@ class SemanticRelations:
                 ):
                     if 0 <= adjacent_index < len(utterances):
                         for neighbor in set(utterances[adjacent_index]):
-                            # Arah giliran dipisah agar dua kata di sisi
-                            # berbeda tidak tampak mirip hanya karena berbagi
-                            # satu giliran yang berada di tengah.
                             features[direction + neighbor] += cls.NEIGHBOR_WEIGHT
 
                 if features:
@@ -160,11 +158,6 @@ class SemanticRelations:
                 if pmi > 0:
                     vector[context] = pmi
                 else:
-                    # Pada korpus kecil, PPMI murni dapat menghapus seluruh
-                    # fitur yang sebenarnya dibagi dua kata. Pertahankan
-                    # jejak lemah berbobot IDF, agar konteks bersama tidak
-                    # hilang total; kata konteks yang tersebar luas tetap
-                    # mendapat bobot lebih kecil.
                     document_frequency = context_word_frequency[context]
                     inverse_frequency = math.log(
                         (vocabulary_size + 1) / (document_frequency + 1)
@@ -193,13 +186,15 @@ class SemanticRelations:
         return shared_mass / union_mass if union_mass else 0.0
 
     def _context_similarity(self, left, right):
-        """Gabungkan arah kesamaan vektor dan proporsi bobot konteks bersama."""
+        """Nilai konteks hanya jika ada sedikitnya dua fitur bersama."""
         source = self.vectors.get(left)
         candidate = self.vectors.get(right)
         if not source or not candidate:
             return 0.0
         shared = source.keys() & candidate.keys()
-        if not shared:
+        # Satu fitur bersama terlalu mudah muncul karena konteks kebetulan,
+        # terutama fitur dari giliran tetangga. Minta dua jejak terpisah.
+        if len(shared) < self.MIN_SHARED_CONTEXTS:
             return 0.0
         source_norm = math.sqrt(sum(value * value for value in source.values()))
         candidate_norm = math.sqrt(sum(value * value for value in candidate.values()))
@@ -208,8 +203,6 @@ class SemanticRelations:
         dot = sum(source[key] * candidate[key] for key in shared)
         cosine = dot / (source_norm * candidate_norm)
         overlap = self._weighted_context_overlap(left, right)
-        # Cosine menangkap keselarasan bobot; overlap menangkap proporsi
-        # konteks bersama agar fitur yang sama tidak tenggelam oleh fitur unik.
         return (cosine + overlap) / 2.0
 
     def _direct_association(self, left, right):
@@ -231,9 +224,7 @@ class SemanticRelations:
             max(0.0, min(1.0, pmi / -math.log(pair_probability)))
             if pmi > 0 and pair_probability < 1 else 0.0
         )
-        # Jaccard menangkap konsistensi pasangan walau kata-katanya umum.
         jaccard = support / (left_frequency + right_frequency - support)
-        # Dukungan berulang diberi kepercayaan lebih tinggi daripada satu contoh.
         confidence = min(1.0, math.log1p(support) / math.log1p(4))
         return (0.65 * jaccard + 0.35 * npmi) * confidence
 
