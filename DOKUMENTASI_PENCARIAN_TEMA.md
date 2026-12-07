@@ -165,3 +165,24 @@ dua fitur bersama juga diterapkan pada fitur lokal tersebut. Dengan demikian,
 kemiripan yang hanya berasal dari giliran percakapan yang berdekatan tidak
 dapat meloloskan asosiasi konteks. Tes unit memeriksa kasus dua fitur tetangga
 bersama dan kasus satu fitur lokal ditambah fitur tetangga.
+
+
+### Eksperimen pembanding asosiasi kata dan pencarian tema
+
+Skrip `scripts/evaluasi_gabungan_tema_asosiasi.py` membandingkan hasil
+pencarian tema asli dengan pencarian yang menerima tambahan maksimal tiga
+petunjuk kata dari `SemanticRelations`. Ini hanya eksperimen evaluasi:
+`src/theme_search.py` tidak diubah dan kedua mesin belum diintegrasikan.
+
+Ekspansi hanya menerima kandidat dengan similarity minimal 0,08 dan salah
+satu bukti berikut: sedikitnya dua ujaran yang memuat pasangan kata secara
+berdekatan, atau sedikitnya dua fitur konteks lokal bersama dengan skor
+konteks minimal 0,08. Syarat ini merupakan pagar konservatif untuk eksperimen,
+bukan jaminan bahwa kata terkait memiliki makna sama.
+
+Evaluasi membandingkan delapan kueri tertahan untuk deteksi tema, pemicu
+kelompok isu, dan keberadaan dialog acuan pada top-5. Selain itu, enam belas
+kueri berlabel relevansi manual dibandingkan pada P@3, Recall@3, MRR@3, dan
+nDCG@3. Label relevansi yang belum lengkap harus dibaca sebagai diagnostik,
+bukan kebenaran mutlak. Integrasi baru layak dipertimbangkan jika hasil
+gabungan membaik tanpa menambah salah deteksi atau kontaminasi isu.
