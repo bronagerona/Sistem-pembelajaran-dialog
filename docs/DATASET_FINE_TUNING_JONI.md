@@ -141,3 +141,8 @@ Dataset gabungan sekarang berisi **2.476 contoh**:
 - 200 dialog langsung tambahan kedua.
 
 Tambahan kedua mencakup 50 situasi keseharian, masing-masing dengan empat variasi pertanyaan. Seluruh contoh menggunakan role `system/user/assistant`, ID dan pertanyaan unik, serta isi pesan lengkap. Skrip pembangun ulang sekarang memuat kedua file tambahan melalui `--additions` dan `--additions2`.
+
+
+## Tambahan 200 dialog ketiga
+
+File tambahan: `data/curated/joni_dialog_tambahan_200_ketiga.jsonl`. Tambahan ini mencakup 40 topik keseharian dengan lima variasi pertanyaan per topik. Komposisi dataset yang akan dibangun ulang menjadi **2.676 contoh**: 20 seed persona, 2.056 contoh pemahaman dialog dari korpus, serta tiga tambahan dialog langsung masing-masing 200 contoh. Skrip pembangun ulang memuat file ketiga melalui `--additions3`. Ini tetap tahap persiapan dataset, belum menjalankan fine-tuning.
