@@ -5,18 +5,18 @@
   "description": "Percakapan multi-giliran disimpan utuh dengan urutan pembicara untuk pencarian berdasarkan tema dan konteks.",
   "stats": {
     "source_pairs": 1226,
-    "source_conversations": 2336,
+    "source_conversations": 2354,
     "theme_counts": {
       "Kampus": 120,
-      "Keluarga": 656,
-      "Pekerjaan": 80,
-      "Perdagangan": 120,
-      "Saudara": 160,
-      "Sekolah": 80,
+      "Keluarga": 659,
+      "Pekerjaan": 83,
+      "Perdagangan": 123,
+      "Saudara": 163,
+      "Sekolah": 83,
       "Tetangga": 620,
-      "Umum": 500
+      "Umum": 503
     },
-    "conversation_turns": 13438
+    "conversation_turns": 13582
   },
   "conversations": [
     {
@@ -74792,6 +74792,744 @@
         {
           "speaker": "Pedagang",
           "text": "Iya, saya coret dan tulis ulang. Terima kasih sudah mengingatkan."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Besok ada ulangan",
+      "theme": "Sekolah",
+      "theme_terms": "sekolah murid siswa guru kelas pelajaran belajar ujian teman sekolah",
+      "source_file": "dialog_sekolah_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Dina",
+          "text": "Dari tadi kamu lihat buku yang sama. Ada apa?"
+        },
+        {
+          "speaker": "Rafi",
+          "text": "Besok ulangan IPA. Biasanya aku bisa belajar, tapi kali ini rasanya semua materi campur aduk."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Bagian mana yang paling bikin kamu bingung?"
+        },
+        {
+          "speaker": "Rafi",
+          "text": "Sistem pernapasan. Aku hafal istilahnya, tapi kalau soal cerita aku suka salah memahami."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Coba kita bahas satu soal saja dulu. Kamu jelaskan menurutmu, nanti kita cocokkan dengan catatan."
+        },
+        {
+          "speaker": "Rafi",
+          "text": "Boleh. Aku juga takut kalau nilainya turun lagi."
+        },
+        {
+          "speaker": "Dina",
+          "text": "Wajar kalau khawatir, tapi jangan menebak hasilnya sebelum mencoba. Kita belajar sebentar, setelah itu istirahat."
+        },
+        {
+          "speaker": "Rafi",
+          "text": "Iya. Kalau dibagi per bagian, sepertinya nggak sesulit yang kubayangkan."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Anak yang mendadak murung",
+      "theme": "Sekolah",
+      "theme_terms": "sekolah murid siswa guru kelas pelajaran belajar ujian teman sekolah",
+      "source_file": "dialog_sekolah_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Ibu",
+          "text": "Naya, dari tadi kamu diam saja sejak pulang sekolah. Ada kejadian?"
+        },
+        {
+          "speaker": "Naya",
+          "text": "Tadi guru bilang minggu depan ada tes matematika. Aku belum paham pecahan."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Kamu sudah tanya bagian yang belum dimengerti?"
+        },
+        {
+          "speaker": "Naya",
+          "text": "Belum. Teman-teman yang lain kelihatannya sudah bisa. Aku malu kalau harus bertanya lagi."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Setiap orang punya bagian yang perlu dipelajari ulang. Besok kamu bisa minta guru menjelaskan satu contoh?"
+        },
+        {
+          "speaker": "Naya",
+          "text": "Kalau ditemani Bu Rina mungkin aku lebih berani. Aku takut dianggap tidak memperhatikan di kelas."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Kita bisa tulis pertanyaannya malam ini supaya besok kamu tidak bingung mau mulai dari mana."
+        },
+        {
+          "speaker": "Naya",
+          "text": "Oke, Bu. Aku mau coba, daripada terus kepikiran."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Nilai latihan tidak sesuai harapan",
+      "theme": "Sekolah",
+      "theme_terms": "sekolah murid siswa guru kelas pelajaran belajar ujian teman sekolah",
+      "source_file": "dialog_sekolah_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Bima",
+          "text": "Aku dapat nilai latihan paling rendah di kelompok."
+        },
+        {
+          "speaker": "Salsa",
+          "text": "Kamu kecewa?"
+        },
+        {
+          "speaker": "Bima",
+          "text": "Iya. Aku sudah belajar, tapi ternyata banyak salah di soal yang pakai kalimat panjang."
+        },
+        {
+          "speaker": "Salsa",
+          "text": "Berarti bukan cuma rumusnya yang perlu dilatih. Mungkin kita perlu membiasakan diri membaca soalnya pelan-pelan."
+        },
+        {
+          "speaker": "Bima",
+          "text": "Aku sering buru-buru karena takut waktunya habis."
+        },
+        {
+          "speaker": "Salsa",
+          "text": "Coba tandai dulu informasi yang diketahui dan apa yang ditanyakan. Kita latihan beberapa soal tanpa menghitung waktu dulu."
+        },
+        {
+          "speaker": "Bima",
+          "text": "Boleh. Aku ingin tahu salahku di mana, bukan cuma melihat angkanya."
+        },
+        {
+          "speaker": "Salsa",
+          "text": "Nanti kita cocokkan juga dengan pembahasan dari guru."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Adik menjawab ketus",
+      "theme": "Saudara",
+      "theme_terms": "saudara kakak adik abang hubungan antar saudara saudari",
+      "source_file": "dialog_saudara_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Mira",
+          "text": "Dek, Ibu minta kamu bantu angkat belanjaan. Bisa sekarang?"
+        },
+        {
+          "speaker": "Dito",
+          "text": "Ya nanti, Kak. Aku juga lagi ada urusan."
+        },
+        {
+          "speaker": "Mira",
+          "text": "Aku cuma tanya, bukan menyuruh semuanya ditinggalkan."
+        },
+        {
+          "speaker": "Dito",
+          "text": "Dari tadi semua orang minta tolong. Aku belum sempat menyelesaikan tugasku."
+        },
+        {
+          "speaker": "Mira",
+          "text": "Kalau begitu bilang baik-baik. Aku nggak tahu kamu sedang dikejar tenggat."
+        },
+        {
+          "speaker": "Dito",
+          "text": "Iya, maaf tadi jawabku ketus. Aku tinggal menyelesaikan satu bagian, setelah itu aku bantu."
+        },
+        {
+          "speaker": "Mira",
+          "text": "Oke. Aku taruh belanjaannya di dapur dulu supaya nggak menghalangi jalan."
+        },
+        {
+          "speaker": "Dito",
+          "text": "Makasih, Kak. Nanti aku yang rapikan."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Saling diam setelah bertengkar",
+      "theme": "Saudara",
+      "theme_terms": "saudara kakak adik abang hubungan antar saudara saudari",
+      "source_file": "dialog_saudara_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Reno",
+          "text": "Kak, makan malamnya sudah di meja. Kamu belum keluar kamar."
+        },
+        {
+          "speaker": "Tari",
+          "text": "Aku belum lapar."
+        },
+        {
+          "speaker": "Reno",
+          "text": "Kamu masih marah soal tadi siang?"
+        },
+        {
+          "speaker": "Tari",
+          "text": "Aku kesal karena kamu langsung memakai motorku tanpa bilang. Aku sudah punya janji."
+        },
+        {
+          "speaker": "Reno",
+          "text": "Aku kira kamu belum jadi pergi. Harusnya aku tanya dulu."
+        },
+        {
+          "speaker": "Tari",
+          "text": "Aku juga tadi membentak. Tapi aku ingin kamu mengerti kenapa aku kesal."
+        },
+        {
+          "speaker": "Reno",
+          "text": "Aku paham sekarang. Besok aku antar motornya ke tempatmu dan lain kali aku izin dulu."
+        },
+        {
+          "speaker": "Tari",
+          "text": "Ya sudah. Kita makan dulu. Aku nggak mau masalah ini berlarut-larut."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Kakak merasa tidak didengar",
+      "theme": "Saudara",
+      "theme_terms": "saudara kakak adik abang hubungan antar saudara saudari",
+      "source_file": "dialog_saudara_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Lala",
+          "text": "Kamu sudah bicara dengan Ayah soal rencana pindah kamar?"
+        },
+        {
+          "speaker": "Fikri",
+          "text": "Sudah, tapi Ayah malah menyuruhku mengalah lagi."
+        },
+        {
+          "speaker": "Lala",
+          "text": "Kamu merasa selalu diminta mengalah karena aku lebih tua?"
+        },
+        {
+          "speaker": "Fikri",
+          "text": "Iya. Aku nggak keberatan berbagi, tapi pendapatku seperti nggak pernah ditanya."
+        },
+        {
+          "speaker": "Lala",
+          "text": "Aku baru sadar kamu memendam itu. Aku bisa bicara dengan Ayah, tapi sebaiknya kamu juga sampaikan sendiri."
+        },
+        {
+          "speaker": "Fikri",
+          "text": "Aku takut nanti dibilang membantah."
+        },
+        {
+          "speaker": "Lala",
+          "text": "Kita jelaskan baik-baik. Kamu punya alasan yang masuk akal, bukan sekadar ingin menang."
+        },
+        {
+          "speaker": "Fikri",
+          "text": "Kalau kamu ada di situ, mungkin aku lebih berani ngomong."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Anak menunggu Ayah pulang",
+      "theme": "Keluarga",
+      "theme_terms": "keluarga rumah orang tua anak ayah ibu suami istri pasangan pengasuhan rumah tangga",
+      "source_file": "dialog_keluarga_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Ibu",
+          "text": "Raka, kamu belum tidur? Besok harus bangun pagi."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Aku mau cerita ke Ayah soal latihan sepak bola. Katanya beliau pulang sebelum jam delapan."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Ayah mengirim pesan. Rapatnya molor dan mungkin baru sampai setelah kamu tidur."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Minggu ini aku belum sempat ngobrol lama sama Ayah."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Ibu tahu kamu kangen. Besok kita cari waktu setelah makan malam, ya."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Tapi besok Ayah mungkin capek lagi."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Kita tanyakan jadwalnya bersama. Tidak harus lama, yang penting ada waktu khusus untuk kalian."
+        },
+        {
+          "speaker": "Raka",
+          "text": "Kalau begitu aku kirim foto waktu latihan dulu. Biar Ayah tahu aku sudah bisa mencetak gol."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Janji menonton pentas sekolah",
+      "theme": "Keluarga",
+      "theme_terms": "keluarga rumah orang tua anak ayah ibu suami istri pasangan pengasuhan rumah tangga",
+      "source_file": "dialog_keluarga_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Nina",
+          "text": "Yah, hari Jumat Ayah bisa datang ke pentas kelas?"
+        },
+        {
+          "speaker": "Ayah",
+          "text": "Ayah ingin datang. Tapi jadwal kerja belum pasti sampai sore."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Teman-temanku sudah cerita orang tuanya akan menonton. Aku ingin Ayah juga ada."
+        },
+        {
+          "speaker": "Ayah",
+          "text": "Ayah mengerti. Ayah akan bicara dengan atasan dan berusaha mengatur jadwal."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Kalau Ayah benar-benar tidak bisa, kita cari cara supaya tetap bisa melihat rekamannya."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Aku lebih senang kalau Ayah datang langsung, tapi aku tahu Ayah sedang berusaha."
+        },
+        {
+          "speaker": "Ayah",
+          "text": "Terima kasih sudah mengerti. Besok Ayah kabari setelah jadwalnya jelas."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Oke. Aku akan simpan dua kursi kalau Ayah jadi datang."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Mencari waktu bersama di akhir pekan",
+      "theme": "Keluarga",
+      "theme_terms": "keluarga rumah orang tua anak ayah ibu suami istri pasangan pengasuhan rumah tangga",
+      "source_file": "dialog_keluarga_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Ibu",
+          "text": "Akhir-akhir ini kita cuma bertemu sebentar sebelum tidur."
+        },
+        {
+          "speaker": "Ayah",
+          "text": "Iya, pekerjaan sedang padat. Aku juga merasa kehilangan waktu bersama kalian."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Sabtu nanti kita bisa pergi ke taman?"
+        },
+        {
+          "speaker": "Ayah",
+          "text": "Sabtu pagi Ayah ada urusan kantor. Siangnya mungkin bisa."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Kita nggak harus pergi jauh. Makan siang di rumah lalu bersepeda sore juga menyenangkan."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Aku setuju. Yang penting kita nggak sibuk dengan ponsel masing-masing."
+        },
+        {
+          "speaker": "Ayah",
+          "text": "Baik. Ayah kosongkan waktu setelah makan siang dan pekerjaan kantor tidak dibawa ke rumah."
+        },
+        {
+          "speaker": "Ibu",
+          "text": "Kita coba jalankan. Kalau ada perubahan, kabari dari awal supaya semua bisa mengatur waktu."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Tugas di luar tanggung jawab",
+      "theme": "Pekerjaan",
+      "theme_terms": "pekerjaan kantor rekan kerja atasan bawahan rapat tugas karier tempat kerja",
+      "source_file": "dialog_pekerjaan_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Rina",
+          "text": "Pak, saya mau memastikan soal laporan stok yang diminta tadi."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Ada masalah?"
+        },
+        {
+          "speaker": "Rina",
+          "text": "Saya bisa membantu sementara, tetapi laporan itu biasanya dikerjakan bagian gudang. Minggu ini pekerjaan administrasi saya juga sedang menumpuk."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Saya paham. Saya minta kamu karena petugas gudang sedang cuti."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Kalau memang perlu saya ambil, boleh kita tentukan pekerjaan mana yang harus didahulukan dan siapa yang membantu tugas rutin saya?"
+        },
+        {
+          "speaker": "Budi",
+          "text": "Itu masuk akal. Saya akan atur pembagian dengan tim supaya tidak semua berpindah ke kamu."
+        },
+        {
+          "speaker": "Rina",
+          "text": "Terima kasih. Saya ingin membantu, hanya perlu batas dan prioritas yang jelas."
+        },
+        {
+          "speaker": "Budi",
+          "text": "Baik. Kita bahas lagi setelah melihat tenggat masing-masing."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Selalu diminta menggantikan rekan",
+      "theme": "Pekerjaan",
+      "theme_terms": "pekerjaan kantor rekan kerja atasan bawahan rapat tugas karier tempat kerja",
+      "source_file": "dialog_pekerjaan_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Doni",
+          "text": "Minggu ini kamu lagi yang menggantikan Andi?"
+        },
+        {
+          "speaker": "Sari",
+          "text": "Iya, sudah ketiga kalinya. Aku jadi kesulitan menyelesaikan pekerjaan sendiri."
+        },
+        {
+          "speaker": "Doni",
+          "text": "Kamu sudah bicara dengan koordinator?"
+        },
+        {
+          "speaker": "Sari",
+          "text": "Belum. Aku takut dianggap tidak mau bekerja sama."
+        },
+        {
+          "speaker": "Doni",
+          "text": "Menjelaskan kapasitas bukan berarti menolak membantu. Kamu bisa tunjukkan daftar pekerjaan dan tenggatnya."
+        },
+        {
+          "speaker": "Sari",
+          "text": "Betul juga. Aku ingin ada jadwal pengganti yang bergantian, bukan selalu orang yang sama."
+        },
+        {
+          "speaker": "Doni",
+          "text": "Sampaikan usulan itu. Biar koordinator bisa mempertimbangkan pembagian yang lebih adil."
+        },
+        {
+          "speaker": "Sari",
+          "text": "Aku akan bicara setelah rapat pagi."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Prioritas berubah mendadak",
+      "theme": "Pekerjaan",
+      "theme_terms": "pekerjaan kantor rekan kerja atasan bawahan rapat tugas karier tempat kerja",
+      "source_file": "dialog_pekerjaan_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Maya",
+          "text": "Tadi pagi saya diminta menyelesaikan presentasi, sekarang ada permintaan data yang harus selesai siang ini."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Keduanya dari siapa?"
+        },
+        {
+          "speaker": "Maya",
+          "text": "Presentasi dari kepala bagian, data dari tim keuangan. Saya tidak yakin mana yang lebih mendesak."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Sebaiknya jangan menebak. Hubungi keduanya dan jelaskan bahwa waktunya bertabrakan."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Saya khawatir mereka menganggap saya lambat."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Justru lebih baik memberi tahu lebih awal daripada menjanjikan dua pekerjaan selesai bersamaan."
+        },
+        {
+          "speaker": "Maya",
+          "text": "Saya akan minta mereka menentukan prioritas dan memberi perkiraan waktu yang realistis."
+        },
+        {
+          "speaker": "Arif",
+          "text": "Kalau sudah jelas, kita lihat apakah ada bagian yang bisa dibantu anggota tim lain."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Menawar sesuai uang yang dibawa",
+      "theme": "Perdagangan",
+      "theme_terms": "perdagangan pasar jual beli penjual pembeli dagangan harga tawar menawar",
+      "source_file": "dialog_perdagangan_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Penjual",
+          "text": "Silakan, Bu. Mangga yang ini manis, baru datang pagi tadi."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Kelihatannya bagus. Kalau saya ambil dua kilo, bisa kurang sedikit?"
+        },
+        {
+          "speaker": "Penjual",
+          "text": "Harga yang tertera sudah harga pagi, Bu. Tapi kalau dua kilo saya kurangi seribu per kilo."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Uang saya tinggal tiga puluh ribu. Kalau dua kilo tiga puluh ribu pas, boleh?"
+        },
+        {
+          "speaker": "Penjual",
+          "text": "Kalau begitu saya pilihkan yang ukuran sedang, ya. Yang besar harganya memang sedikit lebih tinggi."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Boleh. Asal masih bagus untuk dibuat jus."
+        },
+        {
+          "speaker": "Penjual",
+          "text": "Tentu. Silakan diperiksa dulu sebelum saya timbang."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Terima kasih. Saya cocok dengan yang ini."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Membandingkan harga sebelum membeli",
+      "theme": "Perdagangan",
+      "theme_terms": "perdagangan pasar jual beli penjual pembeli dagangan harga tawar menawar",
+      "source_file": "dialog_perdagangan_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Pembeli",
+          "text": "Mas, tas ini berapa?"
+        },
+        {
+          "speaker": "Pedagang",
+          "text": "Seratus dua puluh ribu. Bahannya tebal dan jahitannya kuat."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Saya suka modelnya, tapi anggaran saya cuma sekitar seratus ribu."
+        },
+        {
+          "speaker": "Pedagang",
+          "text": "Kalau yang warna biru ada sedikit noda di bagian dalam. Saya bisa beri harga seratus lima ribu."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Nodanya kelihatan kalau dipakai?"
+        },
+        {
+          "speaker": "Pedagang",
+          "text": "Tidak dari luar, tapi saya tunjukkan supaya jelas. Kalau tidak cocok, tidak apa-apa."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Saya lihat dulu. Kalau memang hanya di bagian dalam, saya ambil dengan harga itu."
+        },
+        {
+          "speaker": "Pedagang",
+          "text": "Silakan diperiksa. Saya tidak mau pembeli merasa tertipu."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Membeli bahan makanan untuk beberapa hari",
+      "theme": "Perdagangan",
+      "theme_terms": "perdagangan pasar jual beli penjual pembeli dagangan harga tawar menawar",
+      "source_file": "dialog_perdagangan_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Pembeli",
+          "text": "Telurnya kalau saya beli dua rak ada potongan?"
+        },
+        {
+          "speaker": "Penjual",
+          "text": "Bisa saya kurangi lima ribu, asal dua rak ukuran yang sama."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Saya sebenarnya perlu dua rak, tapi uang belanja minggu ini terbatas."
+        },
+        {
+          "speaker": "Penjual",
+          "text": "Kalau begitu ambil satu rak dulu. Besok atau lusa masih ada stok."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Saya takut harga berubah."
+        },
+        {
+          "speaker": "Penjual",
+          "text": "Harga bisa berubah mengikuti pasokan, tapi saya tidak bisa menjanjikan tetap sama."
+        },
+        {
+          "speaker": "Pembeli",
+          "text": "Baik, saya ambil satu dulu supaya belanja lainnya cukup."
+        },
+        {
+          "speaker": "Penjual",
+          "text": "Siap. Saya pilihkan yang cangkangnya utuh."
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Olahraga pagi tertunda hujan",
+      "theme": "Umum",
+      "theme_terms": "percakapan umum kegiatan sehari hari beragam topik kehidupan",
+      "source_file": "dialog_umum_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Dimas",
+          "text": "Sepatunya sudah siap? Katanya kita mau jalan pagi."
+        },
+        {
+          "speaker": "Ayu",
+          "text": "Lihat ke luar dulu. Hujannya makin deras."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Padahal aku sudah bangun lebih awal. Sayang kalau batal."
+        },
+        {
+          "speaker": "Ayu",
+          "text": "Kita bisa tunggu setengah jam. Kalau masih hujan, jangan memaksakan jalan di trotoar licin."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Kalau begitu kita lakukan peregangan di teras saja?"
+        },
+        {
+          "speaker": "Ayu",
+          "text": "Boleh, asal lantainya tidak basah. Setelah hujan reda kita lihat lagi kondisinya."
+        },
+        {
+          "speaker": "Dimas",
+          "text": "Minggu lalu juga gagal karena hujan."
+        },
+        {
+          "speaker": "Ayu",
+          "text": "Kita jadwalkan lagi besok pagi. Yang penting tetap aman, bukan harus memaksakan rencana."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Mengganti rencana latihan",
+      "theme": "Umum",
+      "theme_terms": "percakapan umum kegiatan sehari hari beragam topik kehidupan",
+      "source_file": "dialog_umum_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Rudi",
+          "text": "Taman masih becek setelah hujan semalam. Jadi lari atau tidak?"
+        },
+        {
+          "speaker": "Nina",
+          "text": "Sepertinya kurang aman. Jalur dekat kolam juga banyak genangan."
+        },
+        {
+          "speaker": "Rudi",
+          "text": "Aku sudah menyiapkan waktu khusus pagi ini."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Kita bisa latihan ringan di rumah. Ada video gerakan yang dulu kamu simpan."
+        },
+        {
+          "speaker": "Rudi",
+          "text": "Aku lebih suka olahraga di luar, tapi daripada terpeleset lebih baik pindah tempat."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Nanti sore kita cek lagi. Kalau sudah kering, jalan santai juga cukup."
+        },
+        {
+          "speaker": "Rudi",
+          "text": "Oke. Aku gelar matras dulu."
+        },
+        {
+          "speaker": "Nina",
+          "text": "Aku ambil air minum. Jangan lupa pemanasan."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Menjaga kebiasaan saat cuaca berubah",
+      "theme": "Umum",
+      "theme_terms": "percakapan umum kegiatan sehari hari beragam topik kehidupan",
+      "source_file": "dialog_umum_alami_joni_batch30.txt",
+      "turns": [
+        {
+          "speaker": "Fajar",
+          "text": "Sudah tiga hari aku tidak bersepeda karena hujan terus."
+        },
+        {
+          "speaker": "Lilis",
+          "text": "Kamu biasanya berangkat sebelum matahari terbit, ya?"
+        },
+        {
+          "speaker": "Fajar",
+          "text": "Iya. Kalau menunggu sore, sering sudah gelap dan aku kurang nyaman di jalan."
+        },
+        {
+          "speaker": "Lilis",
+          "text": "Mungkin sementara kamu bisa latihan di dalam rumah atau berjalan saat cuaca memungkinkan."
+        },
+        {
+          "speaker": "Fajar",
+          "text": "Aku takut kebiasaan olahragaku hilang kalau terlalu sering libur."
+        },
+        {
+          "speaker": "Lilis",
+          "text": "Istirahat karena kondisi tidak aman bukan berarti menyerah. Yang penting kamu mulai lagi saat cuaca mendukung."
+        },
+        {
+          "speaker": "Fajar",
+          "text": "Benar. Aku akan atur jadwal yang lebih fleksibel."
+        },
+        {
+          "speaker": "Lilis",
+          "text": "Kalau besok cerah, kabari. Kita bisa berangkat bersama."
         }
       ]
     }
