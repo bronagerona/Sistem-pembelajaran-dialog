@@ -15,6 +15,7 @@ from scripts.evaluasi_generalisasi_tema import CASES as GENERALIZATION_CASES
 MIN_SIMILARITY = 0.08
 MAX_EXPANSION_TERMS = 3
 PER_TERM_CANDIDATES = 8
+MAX_SOURCE_TERMS = 4
 
 
 def expand_query(query, relations, max_terms=MAX_EXPANSION_TERMS):
@@ -25,6 +26,18 @@ def expand_query(query, relations, max_terms=MAX_EXPANSION_TERMS):
     menambah kata; tidak membuat frasa masalah atau jawaban.
     """
     query_terms = _normalize(query) - _STOPWORDS
+    vocabulary = getattr(relations, "word_frequency", None)
+    if vocabulary is not None:
+        query_terms = {
+            term for term in query_terms
+            if term in vocabulary
+        }
+        query_terms = set(sorted(
+            query_terms,
+            key=lambda term: (vocabulary[term], term),
+        )[:MAX_SOURCE_TERMS])
+    else:
+        query_terms = set(sorted(query_terms)[:MAX_SOURCE_TERMS])
     candidates = {}
     cache = getattr(relations, "_theme_expansion_cache", None)
     if cache is None:
