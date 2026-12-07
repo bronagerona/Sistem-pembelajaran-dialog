@@ -104,7 +104,7 @@ ISSUE_GROUPS = {
     ],
     "Saudara": [
         ("nasihat_adik", ("adik tersinggung dinasihati", "adik marah saat dinasihati", "menasihati adik")),
-        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur", "masih marah soal tadi pagi", "pulang setelah bertengkar", "akur setelah cekcok", "diam setelah adu mulut", "saling diam", "saling diam setelah bertengkar", "tidak saling bicara setelah bertengkar", "mendiamkan setelah cekcok")),
+        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur", "masih marah soal tadi pagi", "pulang setelah bertengkar", "akur setelah cekcok", "diam setelah bertengkar", "tidak bicara usai perselisihan", "mendiamkan setelah cekcok")),
         ("pilih_kasih", ("orang tua pilih kasih", "merasa dibandingkan", "iri kepada saudara")),
     ],
     "Tetangga": [
