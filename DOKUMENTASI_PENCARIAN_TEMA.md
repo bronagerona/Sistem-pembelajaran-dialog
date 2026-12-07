@@ -153,3 +153,15 @@ tetangga. Karena itu, asosiasi yang hanya mengandalkan konteks memerlukan
 sedikitnya dua fitur konteks bersama. Asosiasi langsung tetap dapat muncul
 berdasarkan bukti ujaran yang berdekatan. Tes unit memeriksa kedua sisi aturan:
 satu fitur tidak cukup, sedangkan dua fitur bersama dapat menjadi bukti.
+
+
+### Pemisahan bukti konteks lokal dan giliran tetangga
+
+Fitur konteks dari ujaran sebelum/sesudah tetap disimpan sebagai informasi
+tambahan berbobot kecil, tetapi tidak lagi dihitung sebagai bukti kemiripan
+distribusi konteks. Perbandingan konteks dan weighted Jaccard hanya memakai
+kata-kata dalam jendela lokal di sekitar masing-masing istilah. Syarat minimal
+dua fitur bersama juga diterapkan pada fitur lokal tersebut. Dengan demikian,
+kemiripan yang hanya berasal dari giliran percakapan yang berdekatan tidak
+dapat meloloskan asosiasi konteks. Tes unit memeriksa kasus dua fitur tetangga
+bersama dan kasus satu fitur lokal ditambah fitur tetangga.
