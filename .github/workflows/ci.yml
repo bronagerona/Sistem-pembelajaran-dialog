@@ -35,3 +35,5 @@ jobs:
         run: PYTHONPATH=. python scripts/evaluasi_generalisasi_tema.py
       - name: Diagnosis bukti pencarian pada kueri tertahan
         run: PYTHONPATH=. python scripts/diagnosis_generalisasi_tema.py
+      - name: Diagnostik ulang 12 kueri bahasa alami
+        run: PYTHONPATH=. python scripts/diagnostik_12_kueri.py
