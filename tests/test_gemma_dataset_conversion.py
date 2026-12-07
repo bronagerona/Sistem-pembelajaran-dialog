@@ -74,6 +74,21 @@ class GemmaDatasetConversionTests(unittest.TestCase):
             self.assertTrue(all("turns" in row and "messages" not in row for row in rows))
             self.assertTrue(source.exists())
 
+    def test_seed_sft_berisi_dialog_langsung_user_dan_joni(self):
+        root = Path(__file__).resolve().parents[1]
+        dataset = root / "data" / "curated" / "joni_sft_seed.jsonl"
+        rows = [json.loads(line) for line in dataset.read_text(encoding="utf-8").splitlines() if line.strip()]
+        self.assertEqual(len(rows), 20)
+        prompts = set()
+        for row in rows:
+            self.assertEqual([m["role"] for m in row["messages"]], ["system", "user", "assistant"])
+            self.assertIn("Joni si Jagoan Parser", row["messages"][0]["content"])
+            self.assertIn("AI percakapan", row["messages"][0]["content"])
+            self.assertTrue(row["messages"][1]["content"].strip())
+            self.assertTrue(row["messages"][2]["content"].strip())
+            prompts.add(row["messages"][1]["content"])
+        self.assertEqual(len(prompts), 20)
+
     def test_format_memori_yang_salah_ditolak(self):
         with tempfile.TemporaryDirectory() as directory:
             source = Path(directory) / "bad.json"
