@@ -41,6 +41,16 @@ File tersebut berisi percakapan utuh dengan nama pembicara dan teks asli. Pembag
 
 Jangan mengarang balasan Joni secara otomatis hanya dengan mengganti label pembicara. Jika suatu dialog tidak dapat diubah menjadi percakapan satu-lawan-satu tanpa menebak maksud atau menciptakan konteks, sisihkan dari SFT. Dialog itu masih dapat berguna untuk memori pencarian berbasis tema.
 
+## Seed SFT awal yang sudah dikurasi
+
+Tersedia 20 contoh awal percakapan langsung antara pengguna dan Joni di:
+
+- `data/curated/joni_sft_seed.jsonl`
+
+Setiap baris berisi satu objek JSON dengan tiga pesan: `system`, `user`, dan `assistant`. Contoh-contoh ini ditulis khusus agar Joni menjawab sebagai AI, bukan mengambil peran tokoh dalam dialog sumber. Cakupannya masih kecil dan berfungsi sebagai **seed untuk peninjauan kualitas**, bukan dataset final yang cukup untuk melatih model.
+
+Sebelum menambah jumlahnya, periksa apakah jawaban terdengar alami, konsisten dengan persona, tidak mengaku sebagai manusia, tidak terlalu sering memaksakan topik parsing, dan tidak mengarang kepastian saat konteks kurang. Tambahkan variasi pertanyaan secara bertahap; jangan mengejar jumlah dengan mengorbankan mutu.
+
 ## Format SFT yang dituju kemudian
 
 Setelah kurasi manual, dataset SFT dapat disusun dalam format `messages` Hugging Face TRL dengan tiga role:
@@ -53,4 +63,4 @@ Gunakan tokenizer dan chat template bawaan model Gemma. Jangan menambahkan token
 
 ## Batas tahap ini
 
-Skrip saat ini hanya menyiapkan korpus review. Belum ada dataset SFT yang dihasilkan, belum ada model yang diunduh, belum ada training, dan belum ada file GGUF yang dibuat.
+Skrip saat ini hanya menyiapkan korpus review. File seed berisi 20 contoh SFT awal yang dikurasi manual untuk evaluasi, belum menjadi dataset besar atau hasil training. Belum ada dataset SFT yang dihasilkan, belum ada model yang diunduh, belum ada training, dan belum ada file GGUF yang dibuat.
