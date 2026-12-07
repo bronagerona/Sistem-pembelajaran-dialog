@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 
 from src.theme_search import _STOPWORDS
 
-_WORDS = re.compile(r"[\w]+", re.UNICODE)
+_WORDS = re.compile(r"[\\w]+", re.UNICODE)
 _EXTRA_STOPWORDS = {
     "gue", "gua", "lo", "lu", "nih", "sih", "dong", "kok", "deh",
     "aku", "saya", "kamu", "anda", "kami", "kita", "mereka", "dia",
@@ -86,6 +86,15 @@ class SemanticRelations:
     @staticmethod
     def _pair_key(left, right):
         return tuple(sorted((left, right)))
+
+    @staticmethod
+    def _local_vector(vector):
+        """Keluarkan fitur prev/next agar giliran tetangga bukan bukti lokal."""
+        return {
+            context: weight
+            for context, weight in vector.items()
+            if not context.startswith(("prev:", "next:"))
+        }
 
     def _record_direct_evidence(self, conversations):
         for conversation in conversations:
@@ -169,9 +178,9 @@ class SemanticRelations:
                 self.vectors[word] = vector
 
     def _weighted_context_overlap(self, left, right):
-        """Ukur proporsi bobot fitur konteks yang benar-benar bertumpang tindih."""
-        source = self.vectors.get(left)
-        candidate = self.vectors.get(right)
+        """Ukur overlap bobot fitur konteks lokal, tanpa fitur prev/next."""
+        source = self._local_vector(self.vectors.get(left, {}))
+        candidate = self._local_vector(self.vectors.get(right, {}))
         if not source or not candidate:
             return 0.0
         union = source.keys() | candidate.keys()
@@ -186,14 +195,14 @@ class SemanticRelations:
         return shared_mass / union_mass if union_mass else 0.0
 
     def _context_similarity(self, left, right):
-        """Nilai konteks hanya jika ada sedikitnya dua fitur bersama."""
-        source = self.vectors.get(left)
-        candidate = self.vectors.get(right)
+        """Nilai konteks lokal hanya jika ada sedikitnya dua fitur bersama."""
+        source = self._local_vector(self.vectors.get(left, {}))
+        candidate = self._local_vector(self.vectors.get(right, {}))
         if not source or not candidate:
             return 0.0
         shared = source.keys() & candidate.keys()
-        # Satu fitur bersama terlalu mudah muncul karena konteks kebetulan,
-        # terutama fitur dari giliran tetangga. Minta dua jejak terpisah.
+        # Fitur prev/next tidak dihitung: kemiripan harus berasal dari kata-kata
+        # yang berada di sekitar kedua istilah dalam ujaran masing-masing.
         if len(shared) < self.MIN_SHARED_CONTEXTS:
             return 0.0
         source_norm = math.sqrt(sum(value * value for value in source.values()))
@@ -257,8 +266,8 @@ class SemanticRelations:
 
             pair = self._pair_key(word, candidate)
             shared_contexts = sorted(
-                self.vectors.get(word, {}).keys()
-                & self.vectors.get(candidate, {}).keys()
+                self._local_vector(self.vectors.get(word, {})).keys()
+                & self._local_vector(self.vectors.get(candidate, {})).keys()
             )
             results.append({
                 "term": candidate,
