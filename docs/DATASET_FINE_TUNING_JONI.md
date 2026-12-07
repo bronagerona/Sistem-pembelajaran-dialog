@@ -98,7 +98,7 @@ Hasil penyaringan pada snapshot korpus saat dataset dibangun:
 - 2.354 percakapan sumber diperiksa.
 - 2.056 percakapan lolos: minimal empat giliran, teks dan nama pembicara terisi, serta melibatkan minimal dua pembicara.
 - 298 percakapan duplikat dikeluarkan.
-- Ditambah 20 contoh persona Joni; total dataset **2.076 contoh**.
+- Ditambah 20 contoh persona Joni; total dataset awal **2.076 contoh**.
 
 Setiap contoh memiliki tepat tiga role: `system`, `user`, dan `assistant`. Dialog sumber ditampilkan sebagai konteks dalam pesan user. Nama tokoh sumber tetap tertulis di dalam konteks agar Joni dapat merujuk siapa mengatakan apa; tokoh tersebut bukan role percakapan model. Balasan Joni mengambil kutipan dari awal, bagian tengah, dan akhir dialog. Ini adalah format tugas pemahaman/penelusuran isi dialog, bukan percakapan bebas yang seolah-olah tokoh sumber sedang berbicara langsung dengan Joni.
 
@@ -109,3 +109,20 @@ python scripts/bangun_dataset_sft_joni_lengkap.py
 ```
 
 Skrip menyaring percakapan pendek, tidak lengkap, satu pembicara, dan duplikat isi dialog; lalu memvalidasi bahwa semua contoh memiliki role `system/user/assistant` dan ID unik. Dataset lengkap ini belum menjalani penilaian semantik oleh manusia. Sebelum training, perlu diperiksa apakah tugas pemahaman dialog seperti ini memang sesuai dengan perilaku Joni yang diinginkan.
+
+
+## Tambahan 200 dialog langsung Joni
+
+Atas arahan untuk memperluas percakapan langsung satu pengguna dengan Joni, ditambahkan 200 contoh baru yang dikurasi dengan tema keseharian yang beragam. File sumber tambahannya:
+
+- `data/curated/joni_dialog_baru_200.jsonl`
+
+Dataset gabungan terbaru:
+
+- `data/curated/joni_sft_dataset_full.jsonl`
+- 20 seed persona + 2.056 contoh pemahaman dialog dari korpus + 200 dialog langsung baru.
+- Total terbaru: **2.276 contoh**.
+
+Setiap contoh tambahan hanya memakai role `system`, `user`, dan `assistant`. Contoh tambahan disusun sebagai percakapan satu pengguna dengan Joni; tidak memakai tokoh dialog sumber sebagai role. Pemeriksaan format memastikan ID dan pesan pengguna unik serta seluruh isi pesan terisi.
+
+Skrip `scripts/bangun_dataset_sft_joni_lengkap.py` kini ikut memuat file tambahan tersebut saat dataset dibangun ulang. Jangan menghapus file tambahan jika ingin mempertahankan 200 dialog baru.
