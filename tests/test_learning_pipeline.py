@@ -24,6 +24,26 @@ class LearningPipelineTests(unittest.TestCase):
             for item in themed
         ))
 
+
+    def test_batch30_memperluas_tema_yang_sudah_ada(self):
+        batches = {
+            "dialog_sekolah_alami_joni_batch30.txt": "Sekolah",
+            "dialog_saudara_alami_joni_batch30.txt": "Saudara",
+            "dialog_keluarga_alami_joni_batch30.txt": "Keluarga",
+            "dialog_pekerjaan_alami_joni_batch30.txt": "Pekerjaan",
+            "dialog_perdagangan_alami_joni_batch30.txt": "Perdagangan",
+            "dialog_umum_alami_joni_batch30.txt": "Umum",
+        }
+        total = 0
+        for filename, theme in batches.items():
+            conversations = parse_conversations(ROOT / "data" / filename, theme)
+            self.assertEqual(len(conversations), 3, filename)
+            self.assertTrue(all(item["theme"] == theme for item in conversations))
+            self.assertTrue(all(item["source_file"] == filename for item in conversations))
+            self.assertTrue(all(len(item["turns"]) >= 6 for item in conversations))
+            total += len(conversations)
+        self.assertEqual(total, 18)
+
     def test_memori_hanya_membangun_konteks_percakapan_tema(self):
         pairs = [{"instruction": "Aku lapar", "response": "Sudah makan?"}]
         conversations = [{
