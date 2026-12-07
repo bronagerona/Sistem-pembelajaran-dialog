@@ -129,3 +129,6 @@ tidak otomatis terhubung.
 Perubahan ini adalah eksperimen untuk mengurangi kebisingan, bukan bukti bahwa
 sistem sudah memahami makna. Evaluasi korpus nyata tetap menjadi penentu apakah
 asosiasi yang dihasilkan cukup relevan untuk dipertimbangkan lebih lanjut.
+
+
+Pada korpus kecil, fitur konteks dengan PMI nonpositif tidak langsung dibuang seluruhnya. Mesin mempertahankannya sebagai jejak berbobot IDF rendah; ini membantu konteks bersama tetap terwakili tanpa memberi bobot besar pada kata yang tersebar luas.
