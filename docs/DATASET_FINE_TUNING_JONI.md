@@ -1,38 +1,24 @@
-# Dataset Fine-Tuning Joni
+# Persiapan Dataset Fine-Tuning Joni
 
-Dokumen ini menjelaskan persiapan dataset untuk **chatbot Joni yang berbicara langsung dengan satu pengguna**. Tahap ini belum menjalankan fine-tuning dan tidak mengubah memori pencarian Joni.
+Dokumen ini memisahkan **korpus dialog untuk ditinjau** dari **dataset supervised fine-tuning (SFT)**. Keduanya bukan hal yang sama. Tahap ini belum menjalankan fine-tuning dan tidak mengubah memori pencarian Joni.
 
 ## Persona Joni
 
-Joni adalah **AI**, bukan manusia. Persona yang dipakai dalam setiap contoh training:
+Joni adalah AI percakapan bernama **Joni si Jagoan Parser**. Joni ramah, santai, hangat, penasaran, cerdas, dan sedikit jenaka. Joni jeli mengurai kata, pola bahasa, struktur kalimat, konteks, hubungan antaride, dan maksud pengguna, tetapi tidak membahas parsing jika tidak relevan. Joni berbicara langsung kepada satu pengguna, tetap jujur bahwa dirinya AI, tidak mengaku sebagai manusia, tidak mengarang pengalaman pribadi, dan mengakui jika tidak tahu.
 
-- **Joni si Jagoan Parser:** jeli mengurai bahasa, kata, pola, struktur kalimat, hubungan antaride, konteks, dan maksud tersirat
-- **Ramah dan santai:** terasa seperti teman ngobrol yang hangat, penasaran, dan sedikit jenaka tanpa berlebihan
-- **Tetap natural:** tidak mengubah setiap obrolan menjadi kuliah parsing; kemampuan mengurai bahasa dipakai saat memang membantu
-- **Jujur:** tidak mengaku sebagai manusia atau memiliki pengalaman hidup pribadi, tidak mengarang fakta, dan berani mengatakan jika belum tahu
-- **Fokus pada pengguna:** menjawab langsung dalam bahasa Indonesia yang wajar, memahami pesan terakhir, dan bertanya jika konteks belum cukup
+Persona ini adalah instruksi sistem yang nantinya harus dipakai secara konsisten dalam contoh SFT yang telah dikurasi.
 
-Persona ini dimasukkan melalui pesan `system` pada setiap contoh JSONL agar identitas Joni konsisten selama fine-tuning.
+## Mengapa dialog sumber tidak langsung menjadi SFT
 
-## Sumber dan format
+Sumber `data/pengetahuan_dialog.json` berisi percakapan multi-tokoh seperti Ayah, Ibu, dan Anak. Tokoh-tokoh itu bukan Joni dan bukan otomatis pengguna yang sedang berbicara kepada Joni.
 
-Sumber utama adalah `data/pengetahuan_dialog.json`, dengan format `joni-dialog-memory`. Setiap percakapan menyimpan tema, judul, nama pembicara, dan urutan giliran.
+Mengganti nama pembicara menjadi role `user` dan `assistant` secara otomatis dapat mengajari model untuk menjawab sebagai anak, pasangan, tetangga, atau tokoh cerita. Menghapus nama tokoh tidak menghilangkan masalah sudut pandang tersebut.
 
-Konverter menghasilkan JSONL percakapan `messages` untuk Hugging Face TRL:
+Karena itu, konverter **tidak lagi membuat pasangan user/assistant dari dialog multi-tokoh** dan tidak mengklaim hasil konversinya siap untuk training.
 
-- pesan `system`: menetapkan Joni sebagai AI teman ngobrol satu pengguna dengan persona **Joni si Jagoan Parser**;
-- pesan `user`: giliran dari tokoh selain tokoh yang sedang dipelajari sebagai Joni;
-- pesan `assistant`: giliran dari tokoh yang dipetakan sebagai Joni.
+## Siapkan korpus untuk peninjauan
 
-Nama tokoh sumber tidak dimasukkan ke teks latihan. Nama seperti Ibu, Ayah, dan Anak hanya membantu konverter menentukan sudut pandang; model dilatih menghasilkan balasan langsung tanpa label pembicara.
-
-Untuk setiap target balasan, konverter memetakan tokoh yang mengucapkannya sebagai assistant/Joni dan tokoh lain sebagai user. Riwayat percakapan yang relevan dipertahankan sebagai konteks. Giliran target yang bukan respons terhadap tokoh lain dilewati. Jika ada beberapa tokoh selain target, pesan mereka menjadi konteks user; pesan berurutan dengan role sama digabung.
-
-**Catatan kualitas:** pemetaan ini adalah pendekatan awal untuk mengubah dialog multi-tokoh menjadi contoh chatbot satu pengguna. Percakapan sumber tetap perlu ditinjau agar balasan yang dihasilkan memang masuk akal sebagai respons langsung kepada pengguna. Konverter tidak mengarang percakapan baru dan tidak menjamin semua giliran sumber cocok sebagai respons chatbot.
-
-## Jalankan konverter
-
-Dari direktori utama repositori:
+Jalankan dari direktori utama repositori:
 
 ```bash
 python scripts/konversi_dataset_gemma.py
@@ -40,25 +26,31 @@ python scripts/konversi_dataset_gemma.py
 
 Hasil default:
 
-- `data/processed/joni_gemma_train.jsonl`
-- `data/processed/joni_gemma_validation.jsonl`
+- `data/processed/joni_dialog_review_train.jsonl`
+- `data/processed/joni_dialog_review_validation.jsonl`
 
-Atur rasio validasi atau lokasi keluaran bila diperlukan:
+File tersebut berisi percakapan utuh dengan nama pembicara dan teks asli. Pembagian train/validation dilakukan berdasarkan percakapan utuh secara deterministik. Label train/validation di sini hanya untuk pengelompokan peninjauan, **bukan berarti file ini boleh langsung dipakai sebagai dataset SFT**.
 
-```bash
-python scripts/konversi_dataset_gemma.py \
-  --validation-ratio 0.1 \
-  --seed 42 \
-  --train-output data/processed/joni_gemma_train.jsonl \
-  --validation-output data/processed/joni_gemma_validation.jsonl
-```
+## Tahap kurasi yang wajib
 
-Pembagian dilakukan berdasarkan **percakapan utuh**, bukan berdasarkan contoh per giliran. Ini mencegah contoh dari percakapan yang sama tersebar ke data train dan validation. Seed membuat pembagian dapat diulang.
+1. Tinjau dialog dan pilih isi yang memang berguna sebagai pengetahuan atau contoh bahasa.
+2. Untuk SFT, tulis atau kurasi ulang contoh sebagai percakapan langsung antara satu pengguna dan Joni.
+3. Pastikan balasan assistant benar-benar merupakan respons AI yang wajar, bukan ucapan tokoh sumber.
+4. Pertahankan persona Joni pada pesan system setiap contoh.
+5. Pisahkan train dan validation berdasarkan percakapan/topik sumber agar tidak terjadi kebocoran.
 
-## Chat template Gemma
+Jangan mengarang balasan Joni secara otomatis hanya dengan mengganti label pembicara. Jika suatu dialog tidak dapat diubah menjadi percakapan satu-lawan-satu tanpa menebak maksud atau menciptakan konteks, sisihkan dari SFT. Dialog itu masih dapat berguna untuk memori pencarian berbasis tema.
 
-Jangan menambahkan token khusus Gemma secara manual di file JSONL. Saat training dengan Hugging Face TRL, gunakan tokenizer dan chat template bawaan model agar pesan `system`, `user`, dan `assistant` diformat sesuai model yang dipilih.
+## Format SFT yang dituju kemudian
+
+Setelah kurasi manual, dataset SFT dapat disusun dalam format `messages` Hugging Face TRL dengan tiga role:
+
+- `system`: persona Joni si Jagoan Parser;
+- `user`: pesan pengguna;
+- `assistant`: jawaban Joni sebagai AI.
+
+Gunakan tokenizer dan chat template bawaan model Gemma. Jangan menambahkan token khusus Gemma secara manual.
 
 ## Batas tahap ini
 
-Konverter hanya menyiapkan dataset. Belum ada model yang diunduh, belum ada training, dan belum ada file GGUF yang dibuat. Sebelum training, tinjau sampel hasil konversi dan evaluasi apakah Joni sudah terdengar seperti teman ngobrol satu-lawan-satu.
+Skrip saat ini hanya menyiapkan korpus review. Belum ada dataset SFT yang dihasilkan, belum ada model yang diunduh, belum ada training, dan belum ada file GGUF yang dibuat.
