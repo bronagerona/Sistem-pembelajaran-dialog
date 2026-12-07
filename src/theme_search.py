@@ -97,14 +97,14 @@ THEMES = {
 ISSUE_GROUPS = {
     "Keluarga": [
         ("komunikasi_pasangan", ("membicarakan masalah rumah tangga", "komunikasi dengan pasangan", "sulit bicara dengan suami", "sulit bicara dengan istri")),
-        ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "membagi waktu pekerjaan dan rumah", "mengatur urusan rumah saat jadwal padat", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga", "menyeimbangkan tuntutan kantor dan mengasuh anak")),
+        ("waktu_anak_pekerjaan", ("membagi waktu kerja dan anak", "membagi waktu pekerjaan dan rumah", "mengatur urusan rumah saat jadwal padat", "mengurus anak sambil bekerja", "keseimbangan pekerjaan dan keluarga", "menyeimbangkan tuntutan kantor dan mengasuh anak", "waktu bersama", "kehilangan waktu bersama", "jarang punya waktu bersama anak", "pekerjaan menyita waktu keluarga", "pulang terlambat dari pekerjaan")),
         ("konflik_keluarga", ("bertengkar dengan keluarga", "konflik keluarga", "cekcok dengan pasangan")),
         ("rencana_perjalanan", ("rencana liburan keluarga", "menentukan tujuan liburan", "memilih tujuan liburan", "bepergian saat libur", "perjalanan keluarga saat liburan")),
         ("cuaca_olahraga", ("hujan mengganggu olahraga pagi", "hujan olahraga", "olahraga bersama hujan", "mengganti jadwal olahraga saat hujan")),
     ],
     "Saudara": [
         ("nasihat_adik", ("adik tersinggung dinasihati", "adik marah saat dinasihati", "menasihati adik")),
-        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur", "masih marah soal tadi pagi", "pulang setelah bertengkar", "akur setelah cekcok")),
+        ("perselisihan_kakak_adik", ("kakak adik berselisih", "kakak dan adik bertengkar", "saudara tidak akur", "masih marah soal tadi pagi", "pulang setelah bertengkar", "akur setelah cekcok", "diam setelah adu mulut", "saling diam", "saling diam setelah bertengkar", "tidak saling bicara setelah bertengkar", "mendiamkan setelah cekcok")),
         ("pilih_kasih", ("orang tua pilih kasih", "merasa dibandingkan", "iri kepada saudara")),
     ],
     "Tetangga": [
