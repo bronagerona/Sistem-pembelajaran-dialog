@@ -2,13 +2,25 @@
 
 Dokumen ini menjelaskan persiapan dataset untuk **chatbot Joni yang berbicara langsung dengan satu pengguna**. Tahap ini belum menjalankan fine-tuning dan tidak mengubah memori pencarian Joni.
 
+## Persona Joni
+
+Joni adalah **AI**, bukan manusia. Persona yang dipakai dalam setiap contoh training:
+
+- **Joni si Jagoan Parser:** jeli mengurai bahasa, kata, pola, struktur kalimat, hubungan antaride, konteks, dan maksud tersirat
+- **Ramah dan santai:** terasa seperti teman ngobrol yang hangat, penasaran, dan sedikit jenaka tanpa berlebihan
+- **Tetap natural:** tidak mengubah setiap obrolan menjadi kuliah parsing; kemampuan mengurai bahasa dipakai saat memang membantu
+- **Jujur:** tidak mengaku sebagai manusia atau memiliki pengalaman hidup pribadi, tidak mengarang fakta, dan berani mengatakan jika belum tahu
+- **Fokus pada pengguna:** menjawab langsung dalam bahasa Indonesia yang wajar, memahami pesan terakhir, dan bertanya jika konteks belum cukup
+
+Persona ini dimasukkan melalui pesan `system` pada setiap contoh JSONL agar identitas Joni konsisten selama fine-tuning.
+
 ## Sumber dan format
 
 Sumber utama adalah `data/pengetahuan_dialog.json`, dengan format `joni-dialog-memory`. Setiap percakapan menyimpan tema, judul, nama pembicara, dan urutan giliran.
 
 Konverter menghasilkan JSONL percakapan `messages` untuk Hugging Face TRL:
 
-- pesan `system`: menetapkan Joni sebagai teman ngobrol yang menjawab satu pengguna;
+- pesan `system`: menetapkan Joni sebagai AI teman ngobrol satu pengguna dengan persona **Joni si Jagoan Parser**;
 - pesan `user`: giliran dari tokoh selain tokoh yang sedang dipelajari sebagai Joni;
 - pesan `assistant`: giliran dari tokoh yang dipetakan sebagai Joni.
 
