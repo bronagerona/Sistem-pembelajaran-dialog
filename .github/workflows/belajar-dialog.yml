@@ -69,7 +69,19 @@ jobs:
             --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch28.txt \
             --conversation-theme Perdagangan \
             --conversation-input data/dialog_pasar_jual_beli_alami_joni_batch29.txt \
-            --conversation-theme Perdagangan
+            --conversation-theme Perdagangan \
+            --conversation-input data/dialog_sekolah_alami_joni_batch30.txt \
+            --conversation-theme Sekolah \
+            --conversation-input data/dialog_saudara_alami_joni_batch30.txt \
+            --conversation-theme Saudara \
+            --conversation-input data/dialog_keluarga_alami_joni_batch30.txt \
+            --conversation-theme Keluarga \
+            --conversation-input data/dialog_pekerjaan_alami_joni_batch30.txt \
+            --conversation-theme Pekerjaan \
+            --conversation-input data/dialog_perdagangan_alami_joni_batch30.txt \
+            --conversation-theme Perdagangan \
+            --conversation-input data/dialog_umum_alami_joni_batch30.txt \
+            --conversation-theme Umum
       - name: Tes hasil pembelajaran
         run: python -m unittest discover -s tests -v
       - name: Simpan hasil belajar
