@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Ubah memori dialog Joni menjadi dataset percakapan untuk fine-tuning Gemma/TRL.
+"""Ubah memori dialog Joni menjadi dataset chatbot satu pengguna untuk Gemma/TRL.
 
-Setiap contoh meminta model melanjutkan transkrip dengan satu giliran berikutnya.
-Pembagian train/validation dilakukan per percakapan agar giliran dari percakapan
-yang sama tidak bocor ke kedua set.
+Setiap contoh mengubah satu tokoh dalam percakapan sumber menjadi assistant
+(Joni), sedangkan tokoh lain menjadi user. Nama tokoh tidak dimasukkan ke teks
+latihan. Pembagian train/validation dilakukan per percakapan utuh.
 """
 from __future__ import annotations
 
@@ -18,10 +18,11 @@ DEFAULT_INPUT = "data/pengetahuan_dialog.json"
 DEFAULT_TRAIN = "data/processed/joni_gemma_train.jsonl"
 DEFAULT_VALIDATION = "data/processed/joni_gemma_validation.jsonl"
 
-INSTRUCTION = (
-    "Lanjutkan percakapan berikut dengan tepat satu giliran berikutnya. "
-    "Pertahankan nama pembicara, konteks, dan gaya bahasa alami. "
-    "Jangan mengulang giliran yang sudah ada."
+SYSTEM_PROMPT = (
+    "Kamu adalah Joni, teman ngobrol yang ramah dan alami. "
+    "Jawab langsung kepada satu pengguna dalam bahasa Indonesia yang wajar. "
+    "Pahami konteks percakapan, tanggapi pesan terakhir dengan relevan, "
+    "dan jangan menampilkan nama tokoh atau label pembicara."
 )
 
 
@@ -72,32 +73,66 @@ def split_conversations(
     return train, validation
 
 
+def _append_message(messages: list[dict[str, str]], role: str, content: str) -> None:
+    """Gabungkan giliran berurutan dengan role sama menjadi satu pesan chat."""
+    content = content.strip()
+    if not content:
+        return
+    if messages and messages[-1]["role"] == role:
+        messages[-1]["content"] += "\n" + content
+    else:
+        messages.append({"role": role, "content": content})
+
+
 def examples_for_conversation(conversation: dict[str, Any]) -> list[dict[str, Any]]:
-    """Buat satu contoh kelanjutan untuk setiap giliran setelah giliran pertama."""
+    """Buat contoh chat satu pengguna untuk setiap giliran balasan yang valid.
+
+    Untuk setiap giliran target, tokoh yang mengucapkan giliran itu dipetakan
+    menjadi assistant/Joni. Semua tokoh lain dipetakan menjadi user. Riwayat
+    dimulai dari giliran pertama tokoh non-target agar pesan pertama selalu user.
+    Nama tokoh sengaja dibuang dari konten agar model tidak meniru label tokoh.
+    """
     turns = conversation["turns"]
-    title = str(conversation.get("title") or "Percakapan")
-    theme = str(conversation.get("theme") or "Umum")
-    examples = []
+    examples: list[dict[str, Any]] = []
 
     for target_index in range(1, len(turns)):
+        target_speaker = turns[target_index]["speaker"].strip()
+        # Target harus merupakan balasan terhadap tokoh lain, bukan giliran
+        # lanjutan dari tokoh yang sama.
+        if turns[target_index - 1]["speaker"].strip() == target_speaker:
+            continue
+
         history = turns[:target_index]
-        transcript = "\n".join(
-            f"{turn['speaker'].strip()}: {turn['text'].strip()}"
-            for turn in history
+        first_user_index = next(
+            (
+                index for index, turn in enumerate(history)
+                if turn["speaker"].strip() != target_speaker
+            ),
+            None,
         )
-        target = turns[target_index]
-        prompt = (
-            f"{INSTRUCTION}\n"
-            f"Tema: {theme}\n"
-            f"Judul: {title}\n\n"
-            f"Transkrip sejauh ini:\n{transcript}"
-        )
-        completion = f"{target['speaker'].strip()}: {target['text'].strip()}"
+        if first_user_index is None:
+            continue
+
+        messages: list[dict[str, str]] = [
+            {"role": "system", "content": SYSTEM_PROMPT}
+        ]
+        for turn in history[first_user_index:]:
+            role = (
+                "assistant"
+                if turn["speaker"].strip() == target_speaker
+                else "user"
+            )
+            _append_message(messages, role, turn["text"])
+
+        # Prefix harus berakhir sebagai pesan user agar target menjadi balasan Joni.
+        if messages[-1]["role"] != "user":
+            continue
+
         examples.append({
-            "messages": [
-                {"role": "user", "content": prompt},
-                {"role": "assistant", "content": completion},
-            ]
+            "messages": messages + [{
+                "role": "assistant",
+                "content": turns[target_index]["text"].strip(),
+            }]
         })
     return examples
 
@@ -172,7 +207,7 @@ def main() -> int:
         args.validation_ratio,
         args.seed,
     )
-    print("Konversi dataset Joni selesai.")
+    print("Konversi dataset chatbot Joni selesai.")
     for key, value in stats.items():
         print(f"{key}: {value}")
     print(f"train: {args.train_output}")
