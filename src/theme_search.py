@@ -19,7 +19,7 @@ _STOPWORDS = {
 
 THEMES = {
     "Keluarga": {
-        "aliases": {"keluarga", "rumah", "orangtua", "orang", "ayah", "ibu", "suami", "istri", "anak", "pasangan", "rumah tangga"},
+        "aliases": {"keluarga", "orangtua", "ayah", "ibu", "suami", "istri", "anak", "pasangan", "rumah tangga"},
         "concepts": [
             {"ayah", "bapak", "papa"}, {"ibu", "mama", "bunda"},
             {"anak", "putra", "putri", "buah hati"}, {"suami", "istri", "pasangan"},
@@ -41,9 +41,7 @@ THEMES = {
         "aliases": {"tetangga", "warga", "lingkungan", "rt", "rw", "komplek", "kompleks"},
         "concepts": [
             {"tetangga", "warga", "penduduk"}, {"lingkungan", "komplek", "kompleks", "perumahan"},
-            {"berisik", "bising", "musik", "suara", "ribut"},
             {"gotong royong", "kerja bakti", "siskamling"},
-            {"menegur", "menyapa", "berkunjung", "silaturahmi"},
             {"perselisihan", "cekcok", "konflik", "rukun"},
         ],
     },
