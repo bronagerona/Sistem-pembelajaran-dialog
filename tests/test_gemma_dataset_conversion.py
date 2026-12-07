@@ -4,6 +4,7 @@ import unittest
 from pathlib import Path
 
 from scripts.konversi_dataset_gemma import (
+    SYSTEM_PROMPT,
     convert_memory,
     examples_for_conversation,
     load_conversations,
@@ -17,29 +18,63 @@ def sample_conversation(number):
         "title": f"Topik {number}",
         "theme": "Umum",
         "turns": [
-            {"speaker": "Ayu", "text": f"Pembuka unik {number}."},
-            {"speaker": "Bima", "text": f"Jawaban pertama {number}."},
-            {"speaker": "Ayu", "text": f"Pertanyaan lanjutan {number}."},
+            {"speaker": "Ayu", "text": f"Hari ini aku capek, {number}."},
+            {"speaker": "Bima", "text": f"Kenapa? Ada masalah? {number}"},
+            {"speaker": "Ayu", "text": f"Pekerjaanku sedang banyak, {number}."},
         ],
     }
 
 
 class GemmaDatasetConversionTests(unittest.TestCase):
-    def test_satu_contoh_untuk_setiap_giliran_lanjutan(self):
+    def test_dialog_diubah_menjadi_chat_user_dan_assistant(self):
         examples = examples_for_conversation(sample_conversation(1))
         self.assertEqual(len(examples), 2)
-        self.assertEqual(examples[0]["messages"][0]["role"], "user")
-        self.assertEqual(examples[0]["messages"][1]["role"], "assistant")
-        self.assertIn("Ayu: Pembuka unik 1.", examples[0]["messages"][0]["content"])
+
+        first = examples[0]["messages"]
+        self.assertEqual(first[0], {"role": "system", "content": SYSTEM_PROMPT})
+        self.assertEqual(first[1]["role"], "user")
+        self.assertEqual(first[1]["content"], "Hari ini aku capek, 1.")
+        self.assertEqual(first[2]["role"], "assistant")
+        self.assertEqual(first[2]["content"], "Kenapa? Ada masalah? 1")
+
+        second = examples[1]["messages"]
+        self.assertEqual(second[1]["role"], "user")
+        self.assertEqual(second[1]["content"], "Kenapa? Ada masalah? 1")
+        self.assertEqual(second[2]["role"], "assistant")
+        self.assertEqual(second[2]["content"], "Pekerjaanku sedang banyak, 1.")
+
+        all_content = "\n".join(message["content"] for row in examples for message in row["messages"])
+        self.assertNotIn("Ayu:", all_content)
+        self.assertNotIn("Bima:", all_content)
+
+    def test_tokoh_lain_diperlakukan_sebagai_pengguna_dan_konteks_digabung(self):
+        conversation = {
+            "theme": "Keluarga",
+            "turns": [
+                {"speaker": "Ibu", "text": "Kita makan malam bersama."},
+                {"speaker": "Ayah", "text": "Ayah pulang agak terlambat."},
+                {"speaker": "Anak", "text": "Aku sudah menunggu dari tadi."},
+                {"speaker": "Ayah", "text": "Maaf, besok Ayah usahakan pulang cepat."},
+            ],
+        }
+        examples = examples_for_conversation(conversation)
+        target = examples[-1]["messages"]
+        # Saat Ayah menjadi assistant, pesan Ibu dan Anak adalah konteks user.
+        self.assertEqual(target[-1]["role"], "assistant")
         self.assertEqual(
-            examples[0]["messages"][1]["content"],
-            "Bima: Jawaban pertama 1.",
+            target[-1]["content"],
+            "Maaf, besok Ayah usahakan pulang cepat.",
         )
-        self.assertIn("Bima: Jawaban pertama 1.", examples[1]["messages"][0]["content"])
-        self.assertEqual(
-            examples[1]["messages"][1]["content"],
-            "Ayu: Pertanyaan lanjutan 1.",
-        )
+        self.assertTrue(any(
+            message["role"] == "user"
+            and "Kita makan malam bersama." in message["content"]
+            for message in target
+        ))
+        self.assertTrue(any(
+            message["role"] == "user"
+            and "Aku sudah menunggu dari tadi." in message["content"]
+            for message in target
+        ))
 
     def test_pemisahan_deterministik_dan_per_percakapan(self):
         conversations = [sample_conversation(i) for i in range(1, 11)]
@@ -84,6 +119,10 @@ class GemmaDatasetConversionTests(unittest.TestCase):
             self.assertEqual(len(train_rows), stats["train_examples"])
             self.assertEqual(len(validation_rows), stats["validation_examples"])
             self.assertTrue(all("messages" in row for row in train_rows + validation_rows))
+            self.assertTrue(all(
+                row["messages"][-1]["role"] == "assistant"
+                for row in train_rows + validation_rows
+            ))
             self.assertTrue(source.exists())
 
     def test_format_memori_yang_salah_ditolak(self):
