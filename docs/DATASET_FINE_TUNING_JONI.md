@@ -51,6 +51,28 @@ Setiap baris berisi satu objek JSON dengan tiga pesan: `system`, `user`, dan `as
 
 Sebelum menambah jumlahnya, periksa apakah jawaban terdengar alami, konsisten dengan persona, tidak mengaku sebagai manusia, tidak terlalu sering memaksakan topik parsing, dan tidak mengarang kepastian saat konteks kurang. Tambahkan variasi pertanyaan secara bertahap; jangan mengejar jumlah dengan mengorbankan mutu.
 
+## Dataset SFT awal 200 contoh
+
+Dataset gabungan tersedia di:
+
+- `data/curated/joni_sft_dataset_200.jsonl`
+
+Komposisinya:
+- 20 contoh seed yang ditulis khusus untuk identitas dan gaya Joni.
+- 180 contoh yang memakai percakapan asli dari `data/pengetahuan_dialog.json`, tersebar pada delapan tema.
+
+Pada 180 contoh berbasis korpus, dialog asli ditampilkan sebagai konteks yang diberikan pengguna. Tugas Joni divariasikan menjadi merangkum alur, mengenali topik dengan bukti, dan mengambil pernyataan pembicara terakhir. Nama tokoh dan isi dialog dipertahankan; tidak ada penggantian tokoh menjadi role pengguna atau assistant.
+
+Dataset dapat dibangun ulang dengan:
+
+```bash
+python scripts/bangun_dataset_sft_joni.py
+```
+
+Skrip memeriksa format memori, memilih percakapan secara deterministik dan seimbang per tema, lalu menggabungkannya dengan 20 seed. Metadata `source` pada 180 contoh melacak tema, ID percakapan, judul, dan file sumber.
+
+**Catatan mutu:** 180 contoh ini adalah tugas pemahaman dialog berbasis konteks, bukan 180 percakapan bebas baru antara pengguna dan Joni. Sebelum dipakai untuk fine-tuning, tinjau jawaban dan variasi tugasnya; pola ringkasan/ekstraksi yang terlalu dominan dapat membuat model terlalu sering menjawab seperti peringkas dialog.
+
 ## Format SFT yang dituju kemudian
 
 Setelah kurasi manual, dataset SFT dapat disusun dalam format `messages` Hugging Face TRL dengan tiga role:
@@ -63,4 +85,4 @@ Gunakan tokenizer dan chat template bawaan model Gemma. Jangan menambahkan token
 
 ## Batas tahap ini
 
-Skrip saat ini hanya menyiapkan korpus review. File seed berisi 20 contoh SFT awal yang dikurasi manual untuk evaluasi, belum menjadi dataset besar atau hasil training. Belum ada dataset SFT yang dihasilkan, belum ada model yang diunduh, belum ada training, dan belum ada file GGUF yang dibuat.
+Skrip review tetap menyiapkan korpus sumber tanpa mengubahnya. Skrip dataset menghasilkan 200 contoh berformat SFT untuk ditinjau, bukan hasil training. Belum ada model yang diunduh, belum ada fine-tuning, dan belum ada file GGUF yang dibuat.

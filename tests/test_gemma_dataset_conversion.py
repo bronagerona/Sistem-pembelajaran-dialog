@@ -89,6 +89,27 @@ class GemmaDatasetConversionTests(unittest.TestCase):
             prompts.add(row["messages"][1]["content"])
         self.assertEqual(len(prompts), 20)
 
+    def test_dataset_sft_200_menggabungkan_seed_dan_korpus_delapan_tema(self):
+        root = Path(__file__).resolve().parents[1]
+        dataset = root / "data" / "curated" / "joni_sft_dataset_200.jsonl"
+        rows = [json.loads(line) for line in dataset.read_text(encoding="utf-8").splitlines() if line.strip()]
+        self.assertEqual(len(rows), 200)
+        self.assertEqual(sum(1 for row in rows if row["id"].startswith("joni-seed-")), 20)
+        corpus_rows = [row for row in rows if row.get("source", {}).get("type") == "joni_dialog_memory"]
+        self.assertEqual(len(corpus_rows), 180)
+        self.assertEqual(
+            {row["source"]["theme"] for row in corpus_rows},
+            {"Keluarga", "Tetangga", "Umum", "Saudara", "Pekerjaan", "Sekolah", "Kampus", "Perdagangan"},
+        )
+        self.assertEqual(len({row["messages"][1]["content"] for row in rows}), 200)
+        for row in rows:
+            self.assertEqual([message["role"] for message in row["messages"]], ["system", "user", "assistant"])
+            self.assertIn("Joni si Jagoan Parser", row["messages"][0]["content"])
+            self.assertTrue(row["messages"][1]["content"].strip())
+            self.assertTrue(row["messages"][2]["content"].strip())
+        self.assertTrue(all("speaker" not in row for row in corpus_rows))
+        self.assertEqual(len({(row["source"]["theme"], row["source"]["conversation_id"]) for row in corpus_rows}), 180)
+
     def test_format_memori_yang_salah_ditolak(self):
         with tempfile.TemporaryDirectory() as directory:
             source = Path(directory) / "bad.json"
