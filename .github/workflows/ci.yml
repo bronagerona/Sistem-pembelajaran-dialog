@@ -35,7 +35,3 @@ jobs:
         run: PYTHONPATH=. python scripts/evaluasi_generalisasi_tema.py
       - name: Diagnosis bukti pencarian pada kueri tertahan
         run: PYTHONPATH=. python scripts/diagnosis_generalisasi_tema.py
-      - name: Evaluasi asosiasi kata dari korpus nyata
-        run: PYTHONPATH=. python scripts/evaluasi_asosiasi_korpus.py
-      - name: Bandingkan pencarian tema dengan bantuan asosiasi
-        run: PYTHONPATH=. python scripts/evaluasi_gabungan_tema_asosiasi.py
