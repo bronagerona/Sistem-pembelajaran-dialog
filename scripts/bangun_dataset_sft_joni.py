@@ -125,6 +125,7 @@ def make_corpus_example(conversation: dict[str, Any], number: int, system_prompt
             "type": "joni_dialog_memory",
             "theme": conversation["theme"],
             "conversation_id": conversation.get("id"),
+            "source_key": f'{conversation["theme"]}|{conversation.get("source_file", "")}|{conversation["title"]}',
             "title": conversation["title"],
             "source_file": conversation.get("source_file", ""),
         },

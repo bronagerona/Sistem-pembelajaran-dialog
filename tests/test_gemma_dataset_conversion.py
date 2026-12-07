@@ -108,7 +108,8 @@ class GemmaDatasetConversionTests(unittest.TestCase):
             self.assertTrue(row["messages"][1]["content"].strip())
             self.assertTrue(row["messages"][2]["content"].strip())
         self.assertTrue(all("speaker" not in row for row in corpus_rows))
-        self.assertEqual(len({(row["source"]["theme"], row["source"]["conversation_id"]) for row in corpus_rows}), 180)
+        # ID percakapan dapat berulang antar-batch; source_key memakai file + judul.
+        self.assertEqual(len({row["source"]["source_key"] for row in corpus_rows}), 180)
 
     def test_format_memori_yang_salah_ditolak(self):
         with tempfile.TemporaryDirectory() as directory:
