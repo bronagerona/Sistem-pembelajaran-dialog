@@ -6,9 +6,10 @@
   "removed_duplicate_user_prompts": 201,
   "source_composition": {
     "persona_seed": 20,
-    "natural_dialogue_and_curated": 600,
-    "corpus_dialogue_understanding": 2056,
-    "batch_01_to_10_additions": 800
+    "natural_dialogue_main_dataset": 600,
+    "natural_dialogue_batches_01_to_10_with_source_metadata": 1034,
+    "natural_dialogue_batches_01_to_10_without_source_metadata": 800,
+    "corpus_dialogue_understanding": 2056
   },
   "system_prompt_standardized": true,
   "schema": "messages: system, user, assistant",
