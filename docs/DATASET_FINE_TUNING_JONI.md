@@ -1,17 +1,22 @@
 # Dataset Fine-Tuning Joni
 
-Dokumen ini menjelaskan tahap persiapan dataset. Tahap ini **belum menjalankan fine-tuning** dan tidak mengubah memori pencarian Joni.
+Dokumen ini menjelaskan persiapan dataset untuk **chatbot Joni yang berbicara langsung dengan satu pengguna**. Tahap ini belum menjalankan fine-tuning dan tidak mengubah memori pencarian Joni.
 
 ## Sumber dan format
 
 Sumber utama adalah `data/pengetahuan_dialog.json`, dengan format `joni-dialog-memory`. Setiap percakapan menyimpan tema, judul, nama pembicara, dan urutan giliran.
 
-Konverter menghasilkan JSONL percakapan yang kompatibel dengan format `messages` Hugging Face TRL:
+Konverter menghasilkan JSONL percakapan `messages` untuk Hugging Face TRL:
 
-- pesan `user`: instruksi untuk melanjutkan transkrip beserta seluruh konteks sebelumnya;
-- pesan `assistant`: tepat satu giliran berikutnya, termasuk nama pembicara.
+- pesan `system`: menetapkan Joni sebagai teman ngobrol yang menjawab satu pengguna;
+- pesan `user`: giliran dari tokoh selain tokoh yang sedang dipelajari sebagai Joni;
+- pesan `assistant`: giliran dari tokoh yang dipetakan sebagai Joni.
 
-Satu percakapan menghasilkan satu contoh untuk setiap giliran setelah giliran pertama. Dengan demikian, model belajar melanjutkan percakapan sambil mempertahankan konteks dan identitas pembicara.
+Nama tokoh sumber tidak dimasukkan ke teks latihan. Nama seperti Ibu, Ayah, dan Anak hanya membantu konverter menentukan sudut pandang; model dilatih menghasilkan balasan langsung tanpa label pembicara.
+
+Untuk setiap target balasan, konverter memetakan tokoh yang mengucapkannya sebagai assistant/Joni dan tokoh lain sebagai user. Riwayat percakapan yang relevan dipertahankan sebagai konteks. Giliran target yang bukan respons terhadap tokoh lain dilewati. Jika ada beberapa tokoh selain target, pesan mereka menjadi konteks user; pesan berurutan dengan role sama digabung.
+
+**Catatan kualitas:** pemetaan ini adalah pendekatan awal untuk mengubah dialog multi-tokoh menjadi contoh chatbot satu pengguna. Percakapan sumber tetap perlu ditinjau agar balasan yang dihasilkan memang masuk akal sebagai respons langsung kepada pengguna. Konverter tidak mengarang percakapan baru dan tidak menjamin semua giliran sumber cocok sebagai respons chatbot.
 
 ## Jalankan konverter
 
@@ -21,7 +26,7 @@ Dari direktori utama repositori:
 python scripts/konversi_dataset_gemma.py
 ```
 
-Secara default, hasil disimpan ke:
+Hasil default:
 
 - `data/processed/joni_gemma_train.jsonl`
 - `data/processed/joni_gemma_validation.jsonl`
@@ -36,14 +41,12 @@ python scripts/konversi_dataset_gemma.py \
   --validation-output data/processed/joni_gemma_validation.jsonl
 ```
 
-Pembagian dilakukan berdasarkan **percakapan utuh**, bukan berdasarkan giliran. Ini mencegah giliran dari percakapan yang sama tersebar ke data train dan validation. Seed membuat pembagian dapat diulang.
+Pembagian dilakukan berdasarkan **percakapan utuh**, bukan berdasarkan contoh per giliran. Ini mencegah contoh dari percakapan yang sama tersebar ke data train dan validation. Seed membuat pembagian dapat diulang.
 
-## Batas tujuan dataset
+## Chat template Gemma
 
-Format ini melatih tugas **melanjutkan transkrip dialog multi-pembicara**. Model akan belajar menghasilkan giliran dengan label pembicara, misalnya `Ibu: ...`. Ini belum sama dengan model asisten satu-lawan-satu yang menjawab pengguna tanpa label pembicara.
+Jangan menambahkan token khusus Gemma secara manual di file JSONL. Saat training dengan Hugging Face TRL, gunakan tokenizer dan chat template bawaan model agar pesan `system`, `user`, dan `assistant` diformat sesuai model yang dipilih.
 
-Sebelum fine-tuning, contoh hasil perlu ditinjau dan tujuan perilaku model perlu dipastikan. Jangan langsung menganggap hasil konversi sebagai dataset final untuk semua bentuk percakapan.
+## Batas tahap ini
 
-## Chat template
-
-Jangan menambahkan token khusus Gemma secara manual di file JSONL. Saat training dengan Hugging Face TRL, gunakan tokenizer dan chat template bawaan model agar pesan diformat sesuai model yang dipilih.
+Konverter hanya menyiapkan dataset. Belum ada model yang diunduh, belum ada training, dan belum ada file GGUF yang dibuat. Sebelum training, tinjau sampel hasil konversi dan evaluasi apakah Joni sudah terdengar seperti teman ngobrol satu-lawan-satu.
