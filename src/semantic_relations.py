@@ -175,7 +175,25 @@ class SemanticRelations:
             if vector:
                 self.vectors[word] = vector
 
+    def _weighted_context_overlap(self, left, right):
+        """Ukur proporsi bobot fitur konteks yang benar-benar bertumpang tindih."""
+        source = self.vectors.get(left)
+        candidate = self.vectors.get(right)
+        if not source or not candidate:
+            return 0.0
+        union = source.keys() | candidate.keys()
+        shared_mass = sum(
+            min(source.get(context, 0.0), candidate.get(context, 0.0))
+            for context in union
+        )
+        union_mass = sum(
+            max(source.get(context, 0.0), candidate.get(context, 0.0))
+            for context in union
+        )
+        return shared_mass / union_mass if union_mass else 0.0
+
     def _context_similarity(self, left, right):
+        """Gabungkan arah kesamaan vektor dan proporsi bobot konteks bersama."""
         source = self.vectors.get(left)
         candidate = self.vectors.get(right)
         if not source or not candidate:
@@ -188,7 +206,11 @@ class SemanticRelations:
         if not source_norm or not candidate_norm:
             return 0.0
         dot = sum(source[key] * candidate[key] for key in shared)
-        return dot / (source_norm * candidate_norm)
+        cosine = dot / (source_norm * candidate_norm)
+        overlap = self._weighted_context_overlap(left, right)
+        # Cosine menangkap keselarasan bobot; overlap menangkap proporsi
+        # konteks bersama agar fitur yang sama tidak tenggelam oleh fitur unik.
+        return (cosine + overlap) / 2.0
 
     def _direct_association(self, left, right):
         pair = self._pair_key(left, right)
