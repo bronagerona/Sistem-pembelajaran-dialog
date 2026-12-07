@@ -232,5 +232,22 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertEqual(len(outcome["matching_results"]), 1)
         self.assertEqual(outcome["matching_results"][0]["title"], "Pulang setelah bertengkar")
 
+
+    def test_kata_orang_umum_tidak_mengarahkan_ke_keluarga(self):
+        search = self.make_search([])
+        detected = search.detect_themes("Orang sebelah membuat suara keras pada malam hari")
+        self.assertFalse(any(item["theme"] == "Keluarga" for item in detected))
+
+    def test_kata_menyapa_saja_tidak_dianggap_tema_tetangga(self):
+        search = self.make_search([])
+        detected = search.detect_themes("Mereka belum saling menyapa sejak kemarin")
+        self.assertFalse(any(item["theme"] == "Tetangga" for item in detected))
+
+    def test_konteks_tes_anak_diarahkan_ke_sekolah(self):
+        search = self.make_search([])
+        detected = search.detect_themes("Anakku besok ada tes, tetapi terlihat murung")
+        self.assertTrue(detected)
+        self.assertEqual(detected[0]["theme"], "Sekolah")
+
 if __name__ == "__main__":
     unittest.main()
