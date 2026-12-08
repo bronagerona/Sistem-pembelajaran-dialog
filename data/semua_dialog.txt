@@ -18625,3 +18625,330 @@ Nina: Tempat lain lebih murah, tapi jaraknya jauh dari tempat kerja.
 Rafi: Kita hitung total biaya transportasi juga. Jangan cuma bandingkan uang sewa.
 Nina: Gue sudah catat dua pilihan. Nanti malam kita lihat bareng.
 Rafi: Oke. Keputusan jangan diburu-buru, tapi tenggatnya juga jangan kelewat.
+
+
+==============================================================================
+SUMBER: dialog_lingkungan_kerja_alami_joni_batch20.txt
+==============================================================================
+
+# Batch 20 — Percakapan Alami di Lingkungan Kerja
+
+# 1 — Berbagi meja rapat
+Dina: Meja rapat kecil sudah dipakai tim pemasaran?
+Arman: Belum, mereka pindah ke ruang utama. Kenapa?
+Dina: Tim kami perlu tempat buat membahas laporan sebentar.
+Arman: Pakai saja sampai jam sebelas. Setelah itu ada jadwal dari bagian keuangan.
+Dina: Oke, kami nggak akan meninggalkan dokumen di sana.
+Arman: Sip. Papan tulisnya juga boleh dipakai.
+
+# 2 — Revisi mendadak
+Riko: Klien minta angka di halaman terakhir diperbarui.
+Sari: Padahal laporan mau dikirim siang ini.
+Riko: Perubahannya cuma data penjualan bulan lalu, bukan seluruh laporan.
+Sari: Kirim sumber angkanya, ya. Gue cocokkan dulu dengan catatan.
+Riko: Sudah gue kirim lewat folder bersama.
+Sari: Oke. Kalau datanya cocok, gue perbarui dan minta lo periksa sekali lagi.
+
+# 3 — Mesin kopi rusak
+Maya: Mesin kopi di pantry cuma mengeluarkan air dingin.
+Tono: Kemarin masih normal. Sudah dicoba dimatikan sebentar?
+Maya: Sudah, tetap begitu.
+Tono: Gue pasang catatan supaya orang lain nggak terus mencoba.
+Maya: Bagus. Gue laporkan ke petugas gedung.
+Tono: Untuk sementara, teko air panas masih bisa dipakai.
+
+# 4 — Karyawan baru
+Nadia: Anak baru di meja dekat jendela itu mulai hari ini?
+Beni: Iya, namanya Farhan. Dia masuk tim administrasi.
+Nadia: Tadi dia kelihatan bingung mencari ruang arsip.
+Beni: Gue sudah tunjukkan lokasinya, tapi mungkin belum hafal semua bagian.
+Nadia: Nanti kalau ketemu, gue kenalkan ke tim.
+Beni: Boleh. Minggu pertama biasanya banyak hal yang harus dia pelajari.
+
+# 5 — Salah kirim lampiran
+Fajar: Aduh, gue baru sadar lampiran email ke vendor salah.
+Lina: Salah file atau versi lama?
+Fajar: Versi lama. Isinya belum memuat harga yang sudah disepakati.
+Lina: Cepat kirim email koreksi dan jelaskan file sebelumnya jangan dipakai.
+Fajar: Gue juga telepon mereka supaya nggak terlanjur diproses.
+Lina: Bagus. Setelah itu periksa ulang penerima dan nama file.
+
+# 6 — Jadwal istirahat bergantian
+Rani: Lo sudah makan siang?
+Dodi: Belum. Gue jaga meja layanan sampai jam satu.
+Rani: Gue bisa gantikan lima belas menit kalau lo mau makan dulu.
+Dodi: Serius? Makasih. Nanti gue gantian waktu lo istirahat.
+Rani: Oke. Kalau ada pertanyaan yang perlu keputusan supervisor, catat dulu.
+Dodi: Siap. Gue nggak akan menjanjikan sesuatu di luar kewenangan.
+
+# 7 — Printer kehabisan tinta
+Ilham: Printer lantai dua berhenti di tengah dokumen.
+Putri: Tinta hitamnya habis?
+Ilham: Sepertinya. Ada pesan peringatan di layarnya.
+Putri: Stok tinta cadangan biasanya di lemari alat tulis.
+Ilham: Gue cek dulu. Kalau kosong, gue ajukan permintaan pembelian.
+Putri: Jangan dipaksa mencetak berulang kali. Nanti kertasnya malah menumpuk.
+
+# 8 — Umpan balik presentasi
+Vina: Menurut lo presentasi gue tadi terlalu cepat?
+Damar: Bagian awal cukup jelas, tapi waktu menjelaskan grafik lo agak terburu-buru.
+Vina: Gue takut waktunya habis.
+Damar: Mungkin beberapa detail bisa dipindah ke lampiran.
+Vina: Masuk akal. Bagian kesimpulannya sudah cukup kuat?
+Damar: Sudah. Tinggal beri jeda setelah menyampaikan angka penting supaya peserta sempat mencerna.
+
+# 9 — Barang tertinggal di ruang kerja
+Bayu: Ada yang menemukan flashdisk hitam di ruang rapat?
+Siska: Gue lihat di dekat layar proyektor. Punya lo?
+Bayu: Mungkin. Ada label kecil inisial B di belakangnya.
+Siska: Gue serahkan ke resepsionis supaya aman.
+Bayu: Oke, gue ambil setelah ini. Makasih sudah nggak langsung membukanya.
+Siska: Tentu. Barang pribadi sebaiknya dikembalikan lewat prosedur yang jelas.
+
+# 10 — Perubahan tenggat
+Niko: Tenggat pengumpulan materi ternyata dimajukan dua hari.
+Ayu: Kita baru dapat kabar sekarang?
+Niko: Iya, ada perubahan jadwal dari kantor pusat.
+Ayu: Berarti kita perlu tentukan bagian yang harus selesai lebih dulu.
+Niko: Gue usulkan kerangka dan data utama dikirim besok, desain menyusul.
+Ayu: Setuju, asal tim diberi tahu bahwa versi awal belum final.
+
+# 11 — Ruangan terlalu bising
+Raka: Bisa kecilkan suara video itu sedikit?
+Mira: Maaf, gue sedang ikut pelatihan daring.
+Raka: Nggak apa-apa. Suaranya terdengar sampai meja sebelah.
+Mira: Gue pindah ke ruang fokus saja. Tadi ruangnya kelihatan kosong.
+Raka: Coba cek dulu apakah sudah dipesan.
+Mira: Iya, gue lihat kalender ruangan sebelum pindah.
+
+# 12 — Menjelaskan prosedur ke pelanggan
+Tari: Pelanggan tadi kesal karena harus mengisi formulir lagi.
+Hendra: Data yang lama belum lengkap, ya?
+Tari: Ada kolom persetujuan yang belum ditandatangani.
+Hendra: Jelaskan kenapa bagian itu diperlukan, jangan cuma bilang harus diisi.
+Tari: Sudah. Setelah dijelaskan, dia akhirnya mengerti.
+Hendra: Bagus. Kadang orang lebih bisa menerima prosedur kalau tahu alasannya.
+
+# 13 — Membagi tugas proyek
+Dewi: Untuk proyek baru, siapa yang pegang komunikasi dengan pemasok?
+Gilang: Gue bisa, tapi perlu satu orang yang bantu memeriksa jadwal pengiriman.
+Dewi: Gue ambil bagian itu. Kita buat daftar tanggung jawab supaya nggak tumpang tindih.
+Gilang: Setuju. Cantumkan juga siapa pengganti kalau salah satu dari kita cuti.
+Dewi: Nanti gue kirim draf pembagian tugas ke grup.
+Gilang: Gue periksa sebelum kita sampaikan ke manajer.
+
+# 14 — Koneksi internet terputus
+Adit: Internet kantor putus lagi. Rapat daring gue mulai sepuluh menit lagi.
+Nina: Wi-Fi tamu juga nggak tersambung.
+Adit: Gue hubungi tim teknologi informasi.
+Nina: Sementara itu, coba pindah ke ruang rapat bawah. Jaringannya kadang lebih stabil.
+Adit: Boleh, tapi gue cek dulu apakah ada jadwal.
+Nina: Kalau belum pulih, kabari peserta dan minta mereka menunggu sebentar.
+
+# 15 — Mengajukan cuti
+Reno: Gue mau ajukan cuti tiga hari bulan depan.
+Mela: Sudah bicara dengan koordinator tim?
+Reno: Belum. Gue mau pastikan jadwal proyek dulu.
+Mela: Bagus. Kalau ada pekerjaan yang jatuh pada tanggal itu, siapkan serah terima.
+Reno: Gue bisa selesaikan laporan sebelum berangkat.
+Mela: Jangan lupa ajukan lewat sistem resmi, bukan cuma bilang secara lisan.
+
+# 16 — Perbedaan pendapat saat rapat
+Sinta: Tadi gue merasa diskusi kita agak panas.
+Yoga: Karena kita beda pandangan soal anggaran?
+Sinta: Iya. Gue nggak bermaksud menolak usulan lo.
+Yoga: Gue juga mungkin terlalu cepat membantah.
+Sinta: Kita bisa bandingkan dua pilihan berdasarkan biaya dan dampaknya.
+Yoga: Setuju. Biar keputusan diambil dari data, bukan karena siapa yang paling keras bicara.
+
+# 17 — Mengganti jadwal piket
+Bimo: Ada yang bisa tukar jadwal piket Jumat sama gue?
+Lala: Kenapa? Ada keperluan?
+Bimo: Gue harus mengantar orang tua kontrol.
+Lala: Gue bisa tukar, asalkan jadwal Senin gue diganti orang lain.
+Bimo: Gue coba tanya Rudi untuk bagian Senin.
+Lala: Pastikan koordinator tahu perubahan ini supaya daftar piketnya ikut diperbarui.
+
+# 18 — Dokumen sulit dibaca
+Nanda: Hasil pindai kontrak ini buram sekali.
+Fikri: Bagian tanda tangannya juga hampir nggak kelihatan.
+Nanda: Gue minta salinan yang lebih jelas ke bagian legal.
+Fikri: Jangan menebak isi tulisan yang kabur.
+Nanda: Iya. Dokumen ini perlu dibaca dengan benar sebelum dimasukkan ke arsip.
+Fikri: Kalau sudah dapat versi baru, simpan dengan nama file yang berbeda.
+
+# 19 — Bekal makan siang
+Mira: Aroma masakan dari kotak makan lo enak banget.
+Doni: Tumis tempe buatan istri gue. Mau coba sedikit?
+Mira: Boleh, kalau nggak keberatan.
+Doni: Ambil saja. Lo bawa makan siang hari ini?
+Mira: Nggak sempat masak. Tadi pagi harus berangkat lebih awal.
+Doni: Di dekat kantor ada warung baru juga. Besok kita coba kalau mau.
+
+# 20 — Menangani keluhan rekan kerja
+Arif: Ada pesan dari tim gudang. Mereka bilang permintaan barang sering terlambat diproses.
+Dina: Mungkin formulirnya masuk ke kotak email yang jarang diperiksa.
+Arif: Kita perlu cek alurnya dulu sebelum menyimpulkan.
+Dina: Gue bisa telusuri beberapa permintaan terakhir dan catat waktu masuknya.
+Arif: Bagus. Setelah itu kita bahas dengan penanggung jawab gudang.
+Dina: Jangan sampai mereka merasa keluhannya diabaikan.
+
+# 21 — Orientasi keselamatan
+Wulan: Besok ada pengarahan keselamatan untuk pegawai baru?
+Rizal: Iya, jam sembilan di ruang pelatihan.
+Wulan: Gue diminta bantu menyiapkan daftar hadir.
+Rizal: Sekalian pastikan jalur evakuasi di denah masih sesuai.
+Wulan: Kalau ada perubahan lokasi alat pemadam, siapa yang harus memperbarui?
+Rizal: Hubungi petugas keselamatan gedung. Informasinya harus akurat.
+
+# 22 — Menghadapi pelanggan yang marah
+Sari: Pelanggan tadi bicara keras sekali di meja layanan.
+Tono: Lo berhasil menyelesaikan masalahnya?
+Sari: Belum sepenuhnya. Pesanannya tertukar dan dia butuh barang itu hari ini.
+Tono: Kita cek stok di cabang lain. Jangan berdebat soal siapa yang salah dulu.
+Sari: Gue sudah minta maaf atas ketidaknyamanannya.
+Tono: Bagus. Setelah ada solusi, catat kejadian itu agar kesalahan serupa nggak terulang.
+
+# 23 — Lampu ruang kerja mati
+Rudi: Lampu di dekat meja belakang mati sejak pagi.
+Ayu: Gue kira memang sengaja dimatikan.
+Rudi: Agak gelap kalau membaca dokumen.
+Ayu: Gue laporkan ke pengelola gedung. Jangan coba bongkar sendiri.
+Rudi: Betul. Ada tangga di gudang, tapi lebih aman ditangani petugas.
+Ayu: Sementara pindah ke meja yang pencahayaannya cukup.
+
+# 24 — Mengatur pelatihan tim
+Fajar: Kita perlu pelatihan penggunaan aplikasi baru.
+Nadia: Semua orang harus ikut di waktu yang sama?
+Fajar: Penyedia hanya punya dua sesi.
+Nadia: Bagaimana kalau tim dibagi dua kelompok agar layanan tetap berjalan?
+Fajar: Bisa. Gue minta jadwal dan materi dari penyedia dulu.
+Nadia: Kirim juga rekaman sesi kalau mereka mengizinkan, supaya yang berhalangan bisa belajar.
+
+# 25 — Kesalahan pada laporan stok
+Gita: Jumlah barang di laporan beda dengan catatan gudang.
+Damar: Selisihnya besar?
+Gita: Dua belas unit. Bisa jadi ada transaksi yang belum dicatat.
+Damar: Kita cocokkan nomor bukti keluar-masuk satu per satu.
+Gita: Gue mulai dari transaksi minggu ini.
+Damar: Jangan ubah angka laporan sebelum sumber selisihnya ditemukan.
+
+# 26 — Meminta bantuan tanpa sungkan
+Ilham: Lo sempat bantu gue memahami rumus di lembar kerja?
+Putri: Bisa. Bagian mana yang bikin bingung?
+Ilham: Rumusnya jalan, tapi hasil totalnya malah dobel.
+Putri: Coba tunjukkan datanya. Mungkin ada baris yang terhitung dua kali.
+Ilham: Ini filenya. Gue sudah coba periksa, tapi belum ketemu.
+Putri: Kita telusuri pelan-pelan. Nggak perlu malu bertanya, daripada salah kirim laporan.
+
+# 27 — Acara perpisahan rekan kerja
+Maya: Pak Anton pindah kantor akhir bulan ini, ya?
+Beni: Iya. Tim mau bikin acara kecil sebelum beliau berangkat.
+Maya: Kita kumpulkan pesan singkat dari semua orang?
+Beni: Ide bagus. Beliau banyak membantu pegawai baru.
+Maya: Gue urus kartu ucapan. Lo koordinasi soal waktu dan tempat.
+Beni: Oke. Kita buat sederhana supaya nggak mengganggu jam kerja.
+
+# 28 — Sepatu kerja basah
+Niko: Sepatu gue basah kena hujan tadi pagi.
+Tari: Ada sandal cadangan di loker?
+Niko: Ada, tapi nggak pantas dipakai kalau harus bertemu tamu.
+Tari: Di ruang penyimpanan ada pengering sepatu kecil, coba tanya petugas.
+Niko: Gue cek. Kalau nggak bisa, gue pinjam sepatu formal cadangan kantor.
+Tari: Pastikan ukurannya pas. Jangan sampai malah bikin kaki sakit.
+
+# 29 — Menyusun jadwal wawancara
+Lina: Ada tiga pelamar yang perlu dijadwalkan wawancara.
+Raka: Dua orang bisa hari Selasa, satu lagi hanya Kamis.
+Lina: Ruang wawancara hari Kamis sudah dipesan.
+Raka: Kita bisa pakai ruang kecil di lantai empat.
+Lina: Cek dulu apakah fasilitas panggilan videonya berfungsi. Salah satu pewawancara ikut dari luar kota.
+Raka: Gue tes kamera dan mikrofonnya sebelum undangan dikirim.
+
+# 30 — Membahas target yang realistis
+Dewi: Target bulan ini naik cukup tinggi.
+Adit: Tim kita juga sedang kekurangan satu orang.
+Dewi: Gue khawatir kualitas pekerjaan turun kalau semua dikejar sekaligus.
+Adit: Kita sampaikan kapasitas tim dengan data, termasuk pekerjaan yang sedang berjalan.
+Dewi: Jangan cuma bilang targetnya mustahil.
+Adit: Betul. Kita bisa ajukan tahapan atau prioritas yang lebih masuk akal.
+
+# 31 — Mengembalikan alat kantor
+Gilang: Proyektor yang dipinjam tim acara sudah kembali?
+Rani: Sudah, tapi kabel penghubungnya belum ada.
+Gilang: Coba hubungi orang yang terakhir meminjam.
+Rani: Gue kirim pesan sekarang. Proyektor harus lengkap sebelum dipakai besok.
+Gilang: Catat juga kondisi barang saat dikembalikan.
+Rani: Iya, biar kalau ada bagian yang hilang kita tahu kapan kejadiannya.
+
+# 32 — Bekerja dari rumah
+Siska: Besok lo kerja dari rumah atau datang ke kantor?
+Bayu: Dari rumah. Ada teknisi yang datang memperbaiki pipa.
+Siska: Rapat tim tetap jam sepuluh?
+Bayu: Tetap. Gue ikut lewat video.
+Siska: Oke, pastikan dokumen presentasinya bisa dibuka bersama.
+Bayu: Sudah gue unggah ke folder tim. Kalau koneksi bermasalah, gue kabari lewat pesan.
+
+# 33 — Menjaga batas waktu kerja
+Hendra: Lo masih balas email kantor malam-malam?
+Mela: Tadi ada pesan yang kelihatannya mendesak.
+Hendra: Kalau memang bukan keadaan darurat, bisa dijawab besok.
+Mela: Gue takut dianggap nggak responsif.
+Hendra: Tim juga perlu tahu jam kerja yang disepakati. Kalau selalu tersedia, orang bisa menganggap itu kewajiban.
+Mela: Iya, gue akan atur notifikasi setelah jam kerja.
+
+# 34 — Menerima kritik dari atasan
+Doni: Atasan gue bilang cara gue menyusun laporan kurang ringkas.
+Mira: Dia kasih contoh bagian yang perlu diperbaiki?
+Doni: Katanya terlalu banyak penjelasan yang berulang.
+Mira: Mungkin lo bisa mulai dengan kesimpulan, lalu detail pendukung di bawahnya.
+Doni: Gue mau minta contoh laporan yang dianggap baik.
+Mira: Bagus. Kritik jadi lebih berguna kalau kita tahu standar yang diharapkan.
+
+# 35 — Ruang arsip penuh
+Putri: Lemari arsip sudah hampir penuh.
+Fikri: Banyak dokumen lama yang masih disimpan di sana.
+Putri: Kita nggak boleh membuang sembarangan, kan?
+Fikri: Betul. Cek dulu jadwal retensi dan aturan penyimpanan.
+Putri: Gue minta arahan bagian administrasi sebelum memindahkan berkas.
+Fikri: Setelah itu kita bisa susun ulang berdasarkan tahun dan kategori.
+
+# 36 — Perjalanan dinas
+Reno: Tiket perjalanan dinas gue belum disetujui.
+Nina: Sudah kirim rincian biaya dan tujuan?
+Reno: Sudah, tapi belum ada konfirmasi penginapan.
+Nina: Hubungi bagian perjalanan. Jangan pesan sendiri kalau kebijakannya mengharuskan persetujuan dulu.
+Reno: Iya. Jadwal keberangkatannya tinggal beberapa hari.
+Nina: Jelaskan tenggatnya dengan sopan dan lampirkan dokumen yang diperlukan.
+
+# 37 — Rekan kerja sedang berduka
+Ayu: Dengar kabar ayahnya Pak Deni meninggal.
+Sari: Iya, beliau izin beberapa hari.
+Ayu: Tim mau mengirim ucapan belasungkawa dan bantuan.
+Sari: Sebaiknya tanyakan dulu siapa yang mengoordinasikan, supaya nggak membanjiri beliau dengan pesan.
+Ayu: Benar. Kita bisa kirim satu pesan dari seluruh tim.
+Sari: Dan beri ruang buat beliau. Nggak perlu menuntut balasan.
+
+# 38 — Menguji aplikasi sebelum digunakan
+Bimo: Fitur pencarian di aplikasi baru sudah bisa dicoba?
+Lala: Bisa, tapi tim pengembang minta kita laporkan kalau menemukan kesalahan.
+Bimo: Gue coba cari data dengan nama yang punya dua kata.
+Lala: Gue tes pencarian berdasarkan tanggal.
+Bimo: Hasilnya muncul, tapi urutannya aneh.
+Lala: Catat langkah yang kita lakukan dan tangkapan layarnya. Laporan bug harus bisa diulang.
+
+# 39 — Memperjelas instruksi pekerjaan
+Rizal: Instruksi dari manajer tadi masih agak umum.
+Wulan: Bagian mana yang belum jelas?
+Rizal: Dia minta ringkasan kegiatan, tapi nggak menyebut periode dan formatnya.
+Wulan: Tanyakan saja sebelum mulai. Lebih baik memastikan daripada membuat ulang.
+Rizal: Gue kirim pertanyaan singkat lewat email.
+Wulan: Sertakan usulan format supaya beliau lebih mudah menentukan.
+
+# 40 — Menutup pekerjaan sebelum pulang
+Tono: Lo sudah selesai untuk hari ini?
+Dina: Tinggal menyimpan berkas dan mematikan komputer.
+Tono: Meja rapat tadi sudah dirapikan?
+Dina: Sudah. Catatan rapat juga gue kirim ke peserta.
+Tono: Bagus. Gue tinggal pastikan pintu lemari dokumen terkunci.
+Dina: Jangan lupa matikan lampu area kita. Besok kita lanjut dari daftar tugas yang sudah diperbarui.
