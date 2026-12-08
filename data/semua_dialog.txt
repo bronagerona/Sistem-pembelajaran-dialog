@@ -22146,3 +22146,40 @@ Maya: Saya khawatir mereka menganggap saya lambat.
 Arif: Justru lebih baik memberi tahu lebih awal daripada menjanjikan dua pekerjaan selesai bersamaan.
 Maya: Saya akan minta mereka menentukan prioritas dan memberi perkiraan waktu yang realistis.
 Arif: Kalau sudah jelas, kita lihat apakah ada bagian yang bisa dibantu anggota tim lain.
+
+
+==============================================================================
+SUMBER: dialog_perdagangan_alami_joni_batch30.txt
+==============================================================================
+
+# Batch 30 — Percakapan Alami Jual Beli
+
+# 1 — Menawar sesuai uang yang dibawa
+Penjual: Silakan, Bu. Mangga yang ini manis, baru datang pagi tadi.
+Pembeli: Kelihatannya bagus. Kalau saya ambil dua kilo, bisa kurang sedikit?
+Penjual: Harga yang tertera sudah harga pagi, Bu. Tapi kalau dua kilo saya kurangi seribu per kilo.
+Pembeli: Uang saya tinggal tiga puluh ribu. Kalau dua kilo tiga puluh ribu pas, boleh?
+Penjual: Kalau begitu saya pilihkan yang ukuran sedang, ya. Yang besar harganya memang sedikit lebih tinggi.
+Pembeli: Boleh. Asal masih bagus untuk dibuat jus.
+Penjual: Tentu. Silakan diperiksa dulu sebelum saya timbang.
+Pembeli: Terima kasih. Saya cocok dengan yang ini.
+
+# 2 — Membandingkan harga sebelum membeli
+Pembeli: Mas, tas ini berapa?
+Pedagang: Seratus dua puluh ribu. Bahannya tebal dan jahitannya kuat.
+Pembeli: Saya suka modelnya, tapi anggaran saya cuma sekitar seratus ribu.
+Pedagang: Kalau yang warna biru ada sedikit noda di bagian dalam. Saya bisa beri harga seratus lima ribu.
+Pembeli: Nodanya kelihatan kalau dipakai?
+Pedagang: Tidak dari luar, tapi saya tunjukkan supaya jelas. Kalau tidak cocok, tidak apa-apa.
+Pembeli: Saya lihat dulu. Kalau memang hanya di bagian dalam, saya ambil dengan harga itu.
+Pedagang: Silakan diperiksa. Saya tidak mau pembeli merasa tertipu.
+
+# 3 — Membeli bahan makanan untuk beberapa hari
+Pembeli: Telurnya kalau saya beli dua rak ada potongan?
+Penjual: Bisa saya kurangi lima ribu, asal dua rak ukuran yang sama.
+Pembeli: Saya sebenarnya perlu dua rak, tapi uang belanja minggu ini terbatas.
+Penjual: Kalau begitu ambil satu rak dulu. Besok atau lusa masih ada stok.
+Pembeli: Saya takut harga berubah.
+Penjual: Harga bisa berubah mengikuti pasokan, tapi saya tidak bisa menjanjikan tetap sama.
+Pembeli: Baik, saya ambil satu dulu supaya belanja lainnya cukup.
+Penjual: Siap. Saya pilihkan yang cangkangnya utuh.
