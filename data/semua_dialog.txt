@@ -20677,3 +20677,331 @@ Bram: Ajak mereka berkumpul setelah kelas terakhir.
 Yuni: Gue ingin tetap menjaga komunikasi, tapi nggak mau cuma membuat grup lalu sepi.
 Bram: Bisa mulai dengan berbagi kabar sesekali atau merencanakan kunjungan kalau ada kesempatan.
 Yuni: Setidaknya sekarang kita punya banyak kenangan dan teman baru.
+
+
+==============================================================================
+SUMBER: dialog_mahasiswa_kampus_alami_joni_batch26.txt
+==============================================================================
+
+# Batch 26 — Percakapan Alami Para Mahasiswa di Kampus
+
+# 1 — Menukar jadwal presentasi
+Dewangga: Kelompok kita kebagian presentasi paling akhir, ya?
+Mila: Iya, kelompok sebelum kita minta tukar karena salah satu anggotanya ada urusan keluarga.
+Dewangga: Gue sebenarnya harus berangkat ke stasiun sore.
+Mila: Coba tanyakan ke kelompok lain apakah ada yang bersedia bertukar slot.
+Dewangga: Jangan sampai dosen mengira kita mengatur sendiri.
+Mila: Tenang, kita minta persetujuan beliau dulu. Kalau nggak bisa, kita sesuaikan rencana perjalanan.
+
+# 2 — Mendaftar program pertukaran
+Aqil: Formulir pertukaran mahasiswa minta esai motivasi.
+Nadya: Lo mau menulis tentang alasan akademik atau pengalaman budaya?
+Aqil: Dua-duanya, tapi batas katanya cuma lima ratus.
+Nadya: Pilih satu tujuan utama, lalu dukung dengan pengalaman yang relevan.
+Aqil: Gue takut terdengar seperti menyalin contoh di internet.
+Nadya: Tulis dengan suara lo sendiri. Ceritakan hal yang benar-benar ingin lo pelajari.
+
+# 3 — Menunggu dosen di ruang konsultasi
+Reno: Kita sudah menunggu hampir setengah jam.
+Maya: Mungkin konsultasi sebelumnya belum selesai.
+Reno: Gue ada kelas berikutnya dua puluh menit lagi.
+Maya: Coba kirim pesan singkat ke asisten dosen, tanyakan apakah masih sempat.
+Reno: Gue nggak mau menyela kalau beliau sedang membahas hal penting.
+Maya: Tanyakan dengan sopan. Kalau harus dijadwalkan ulang, setidaknya kita tahu.
+
+# 4 — Mengurus pengembalian uang kegiatan
+Salsa: Ada peserta yang membatalkan ikut kunjungan industri.
+Dimas: Dia sudah membayar biaya bus?
+Salsa: Sudah, dan sekarang menanyakan apakah uangnya bisa dikembalikan.
+Dimas: Cek dulu aturan pembatalan yang disepakati panitia.
+Salsa: Sebagian biaya sudah dibayarkan ke penyedia bus.
+Dimas: Jelaskan rinciannya dengan jujur, jangan menjanjikan pengembalian sebelum bendahara memastikan.
+
+# 5 — Menemukan ruang menyusui yang terkunci
+Putri: Ruang laktasi di gedung utama terkunci.
+Ilham: Ada nomor petugas yang bisa dihubungi di pintunya?
+Putri: Ada, tapi belum diangkat.
+Ilham: Mungkin bagian layanan mahasiswa punya akses atau tahu ruang alternatif.
+Putri: Gue temani kakak tingkat itu bertanya, ya.
+Ilham: Boleh. Yang penting jangan mengambil foto atau membicarakan kebutuhannya ke orang lain tanpa izin.
+
+# 6 — Membuat prototipe alat
+Rafi: Sensor di prototipe kita membaca angka yang berubah-ubah.
+Tami: Sudah dicoba dengan sumber daya yang stabil?
+Rafi: Belum. Kita langsung menguji seluruh rangkaian.
+Tami: Pisahkan pengujian komponennya. Bisa jadi masalahnya ada di sambungan.
+Rafi: Gue cek kabel dan catatan rangkaian dulu.
+Tami: Catat setiap perubahan supaya kita tahu mana yang membuat hasilnya membaik.
+
+# 7 — Teman lupa membayar iuran kelas
+Beni: Nama gue masuk daftar yang belum bayar iuran, padahal sudah transfer.
+Laras: Bukti transfernya masih ada?
+Beni: Ada, tapi gue kirim ke bendahara lama.
+Laras: Kirim ulang ke bendahara sekarang, mungkin catatannya belum berpindah.
+Beni: Gue takut dianggap menuduh.
+Laras: Sertakan tanggal dan nominal saja. Fokusnya mencocokkan catatan, bukan menyalahkan.
+
+# 8 — Menonton sidang terbuka
+Nisa: Besok ada sidang terbuka tugas akhir di fakultas sebelah.
+Rizky: Mahasiswa umum boleh masuk?
+Nisa: Pengumumannya bilang terbuka, tapi kapasitas ruang terbatas.
+Rizky: Gue ingin melihat bagaimana mahasiswa mempertahankan hasil penelitiannya.
+Nisa: Datang lebih awal dan duduk di bagian belakang kalau masih ada tempat.
+Rizky: Kita juga harus menghormati aturan kalau ada bagian yang tidak boleh direkam.
+
+# 9 — Mengatur jadwal kerja paruh waktu
+Adit: Manajer kafe minta gue menambah shift hari Kamis.
+Sinta: Bukannya Kamis ada kelas wajib sampai sore?
+Adit: Iya. Gue sedang bingung mau menolak atau tukar shift.
+Sinta: Coba jelaskan jadwal kuliah lo dan tawarkan waktu lain yang memang kosong.
+Adit: Gue perlu pendapatan tambahan, tapi nggak mau sering absen.
+Sinta: Cari jadwal yang bisa dijalani terus-menerus, bukan cuma cocok untuk minggu ini.
+
+# 10 — Menggunakan data penelitian teman
+Farel: Kakak tingkat menawarkan data penelitiannya untuk latihan analisis.
+Tika: Data itu boleh dibagikan?
+Farel: Katanya sudah dihapus nama respondennya.
+Tika: Tetap pastikan izin penggunaan dan ketentuan penyimpanannya.
+Farel: Gue akan tanya apakah ada persetujuan untuk dipakai di luar penelitian awal.
+Tika: Bagus. Data tanpa nama pun bisa saja memuat informasi yang sensitif.
+
+# 11 — Membeli bahan praktikum bersama
+Candra: Daftar bahan praktikum dari kelompok kita ternyata ada yang sama.
+Meli: Kalau dibeli sendiri-sendiri, bisa kelebihan.
+Candra: Gue usul kita buat satu daftar gabungan.
+Meli: Tapi jumlah pemakaian tiap kelompok harus jelas.
+Candra: Iya, nanti bendahara mencatat siapa yang sudah membayar dan berapa bagiannya.
+Meli: Simpan nota pembelian juga, supaya kalau ada sisa bisa dihitung.
+
+# 12 — Mengikuti kelas pagi setelah perjalanan jauh
+Hana: Gue baru sampai kos jam dua malam, sekarang harus masuk kelas jam tujuh.
+Rafi: Perjalanan dari rumah lo macet?
+Hana: Keretanya terlambat, lalu angkutan terakhir sudah nggak ada.
+Rafi: Kalau memang terlalu lelah, cek aturan kehadiran dan kabari dosen.
+Hana: Gue masih bisa masuk, tapi takut nggak fokus.
+Rafi: Jangan memaksakan diri kalau kondisi lo nggak aman. Atur istirahat setelah urusan pagi selesai.
+
+# 13 — Memilih narasumber tugas jurnalistik
+Vina: Untuk tugas berita kampus, kita mau wawancara siapa?
+Bagas: Panitia acara atau mahasiswa yang datang?
+Vina: Gue ingin tahu dampak acara itu buat peserta, bukan cuma pendapat penyelenggara.
+Bagas: Berarti perlu beberapa sudut pandang.
+Vina: Iya, dan kita harus memperkenalkan diri sebagai mahasiswa yang sedang mengerjakan tugas.
+Bagas: Jangan mengutip orang tanpa memastikan mereka setuju diwawancarai.
+
+# 14 — Menyelesaikan konflik satu tim
+Dewi: Dua anggota tim kita sudah nggak saling bicara sejak rapat kemarin.
+Rangga: Masalahnya soal pembagian tugas?
+Dewi: Salah satu merasa pekerjaannya selalu ditambah tanpa dibicarakan.
+Rangga: Kita perlu memperjelas siapa mengerjakan apa dan kapan perubahan boleh dilakukan.
+Dewi: Gue ingin mengajak mereka bicara bersama, tapi jangan sampai jadi ajang saling menyudutkan.
+Rangga: Mulai dari kebutuhan proyek dan dengarkan penjelasan masing-masing.
+
+# 15 — Menemukan uang di mesin fotokopi
+Fikri: Ada uang tertinggal di dekat mesin fotokopi perpustakaan.
+Nadia: Jumlahnya berapa?
+Fikri: Nggak banyak, tapi mungkin penting buat pemiliknya.
+Nadia: Serahkan ke petugas perpustakaan dan sebutkan tempat menemukannya.
+Fikri: Gue nggak perlu mengumumkan jumlahnya di grup, kan?
+Nadia: Nggak usah. Biar orang yang mengaku kehilangan bisa menjelaskan cirinya ke petugas.
+
+# 16 — Mengikuti kelas bahasa tambahan
+Ari: Kelas bahasa Jepang tingkat dasar sudah penuh.
+Fina: Lo sudah masuk daftar tunggu?
+Ari: Belum. Pendaftaran ditutup otomatis begitu kuota habis.
+Fina: Coba hubungi pusat bahasa, mungkin ada kelas lain atau pembukaan gelombang berikutnya.
+Ari: Gue butuh kelas itu untuk rencana magang.
+Fina: Sambil menunggu, lo bisa mulai belajar materi dasar dari sumber yang mereka rekomendasikan.
+
+# 17 — Menyiapkan pameran penelitian
+Miko: Poster penelitian kita terlalu penuh tulisan.
+Sari: Semua metode dan hasil ingin kita masukkan.
+Miko: Pengunjung nggak mungkin membaca paragraf panjang sambil berdiri.
+Sari: Kita pilih temuan utama, lalu siapkan penjelasan lisan untuk detailnya.
+Miko: Grafiknya juga perlu dibuat lebih mudah dibaca.
+Sari: Setuju. Kita uji dengan teman yang belum tahu penelitian ini, lihat apakah pesannya tersampaikan.
+
+# 18 — Mencari tempat parkir sepeda motor
+Dito: Area parkir motor dekat gedung komunikasi sudah penuh.
+Alya: Ada lahan tambahan di belakang gedung rektorat.
+Dito: Jauh juga kalau harus jalan ke kelas.
+Alya: Memang, tapi jangan parkir di jalur pejalan kaki.
+Dito: Iya, kemarin ada motor yang menghalangi akses kursi roda.
+Alya: Kalau area resmi selalu penuh, kita sampaikan ke pengelola agar kapasitasnya dievaluasi.
+
+# 19 — Mendapat pesan beasiswa mencurigakan
+Kevin: Gue dapat pesan katanya lolos beasiswa, tapi diminta bayar biaya administrasi.
+Nora: Dari alamat resmi kampus?
+Kevin: Akunnya pakai logo universitas, tapi alamat surelnya aneh.
+Nora: Jangan klik tautan atau kirim data pribadi dulu.
+Kevin: Gue akan cek pengumuman di situs resmi.
+Nora: Hubungi kantor beasiswa lewat kontak yang tercantum di situs, bukan nomor di pesan itu.
+
+# 20 — Menyusun daftar pustaka bersama
+Tari: Daftar pustaka laporan kita formatnya campur-campur.
+Gilang: Ada yang pakai nama lengkap, ada yang cuma inisial.
+Tari: Kita sepakati satu gaya sitasi sesuai petunjuk dosen.
+Gilang: Gue bisa rapikan dengan aplikasi pengelola referensi.
+Tari: Tetap periksa hasil otomatisnya, kadang metadata buku salah.
+Gilang: Iya, jangan sampai judul atau tahun terbitnya keliru.
+
+# 21 — Menolong teman yang tersesat saat orientasi
+Rama: Ada mahasiswa baru berdiri sendirian di depan gedung lama.
+Gita: Mungkin dia mencari ruang pengarahan.
+Rama: Gue tanya, ternyata dia belum tahu gedungnya pindah.
+Gita: Antar sampai lokasi saja kalau lo punya waktu.
+Rama: Gue juga mau tunjukkan peta kampus digital.
+Gita: Bagus. Jangan membuatnya merasa bodoh karena belum hafal tempat.
+
+# 22 — Menentukan jadwal konsultasi karier
+Yusuf: Gue ingin konsultasi soal pilihan kerja setelah lulus.
+Keisha: Pusat karier punya sesi konseling individu.
+Yusuf: Harus bawa CV?
+Keisha: Kalau sudah ada, bawa saja. Kalau belum, bisa mulai dari cerita minat dan pengalaman.
+Yusuf: Gue masih belum yakin mau kerja di bidang riset atau pemasaran.
+Keisha: Konsultasi bisa membantu memetakan pilihan, bukan memutuskan semuanya untuk lo.
+
+# 23 — Memperbaiki kesalahan cetak modul
+Tegar: Modul praktikum yang dibagikan punya halaman terbalik.
+Lina: Semua eksemplar begitu?
+Tegar: Sepertinya satu tumpukan dari percetakan.
+Lina: Foto halaman yang salah dan laporkan ke asisten praktikum.
+Tegar: Praktikum mulai besok pagi.
+Lina: Minta versi digital sementara supaya kelompok bisa membaca urutan yang benar.
+
+# 24 — Mengadakan bazar buku bekas
+Nala: Bazar buku bekas organisasi kita sepi pembeli.
+Dito: Harga sudah ditempel dengan jelas?
+Nala: Sudah, tapi orang mungkin nggak tahu buku apa saja yang tersedia.
+Dito: Buat daftar judul dan bidangnya, lalu pasang di depan meja.
+Nala: Kita juga bisa menyediakan sudut tukar buku.
+Dito: Boleh, asal aturan kondisi buku dan proses penukarannya jelas.
+
+# 25 — Menyelesaikan tugas dengan anggota yang sakit
+Rizwan: Anggota kelompok kita izin sakit sampai akhir pekan.
+Mey: Bagian yang dia pegang bagaimana?
+Rizwan: Dia belum sempat mengirim hasil wawancara.
+Mey: Jangan mendesaknya saat sedang sakit. Kita tanyakan apakah ada berkas yang sudah tersimpan dan bisa diakses.
+Rizwan: Kalau belum ada, kita bagi ulang tugasnya.
+Mey: Kabari dia bahwa kelompok akan mengatur pekerjaan sementara, supaya dia nggak merasa terbebani.
+
+# 26 — Menyewa ruang untuk latihan musik
+Lukman: Ruang latihan musik kampus harus dipesan tiga hari sebelumnya.
+Caca: Kita baru tahu sekarang, padahal tampil hari Sabtu.
+Lukman: Ada ruang komunitas di gedung mahasiswa yang bisa dipakai?
+Caca: Gue cek aturan peminjamannya.
+Lukman: Kalau nggak tersedia, kita perlu cari tempat alternatif yang tidak mengganggu kelas.
+Caca: Jangan latihan di lorong seperti minggu lalu. Suaranya mengganggu orang belajar.
+
+# 27 — Mengajukan kegiatan ke fakultas
+Sari: Proposal kegiatan sosial kita dikembalikan untuk revisi.
+Dimas: Apa yang kurang?
+Sari: Belum ada rencana evaluasi setelah kegiatan.
+Dimas: Kita bisa menambahkan cara mengukur manfaatnya bagi peserta.
+Sari: Jangan cuma menghitung jumlah orang yang hadir, ya?
+Dimas: Betul. Bisa ada umpan balik singkat dan catatan tindak lanjut, sesuai tujuan kegiatan.
+
+# 28 — Membahas pilihan tinggal di kos atau asrama
+Raka: Masa tinggal di asrama gue habis semester ini.
+Intan: Lo mau pindah ke kos?
+Raka: Masih menimbang biaya dan jarak ke kampus.
+Intan: Asrama lebih dekat, tapi aturan jam malamnya cukup ketat.
+Raka: Kos memberi kebebasan, tapi gue harus mengurus makan dan kebersihan sendiri.
+Intan: Coba hitung biaya total dan pertimbangkan kebiasaan harian lo, bukan cuma harga sewanya.
+
+# 29 — Mengurus surat kehilangan kartu mahasiswa
+Fauzan: Kartu mahasiswa gue hilang di perjalanan pulang.
+Manda: Sudah cari di tempat terakhir lo turun?
+Fauzan: Sudah, tapi belum ditemukan.
+Manda: Tanyakan prosedur pemblokiran dan penggantian ke layanan akademik.
+Fauzan: Kartu itu juga dipakai untuk akses perpustakaan.
+Manda: Pastikan aksesnya dinonaktifkan sementara kalau memang bisa, supaya tidak disalahgunakan.
+
+# 30 — Menyiapkan acara diskusi alumni
+Aqil: Alumni yang kita undang minta daftar pertanyaan sebelum acara.
+Nadya: Kita kirim semua pertanyaan atau tema besarnya saja?
+Aqil: Panitia ingin percakapan tetap mengalir.
+Nadya: Beri gambaran topik, bukan naskah yang mengunci jawaban.
+Aqil: Kita juga perlu menyisakan waktu untuk pertanyaan peserta.
+Nadya: Iya, dan tanyakan apakah beliau nyaman jika sesi direkam.
+
+# 31 — Menghadapi ruang kelas yang terlalu dingin
+Reno: AC ruang kuliah dingin banget hari ini.
+Maya: Dari tadi beberapa orang pakai jaket.
+Reno: Gue mau lapor, tapi takut dianggap remeh.
+Maya: Suhu ruang memengaruhi kenyamanan belajar. Sampaikan ke petugas dengan lokasi dan waktu.
+Reno: Bisa juga minta dosen memindahkan kelas?
+Maya: Kalau memungkinkan, tapi biarkan pengelola memeriksa dulu.
+
+# 32 — Membuat akun untuk jurnal kampus
+Bima: Gue mau mengirim tulisan ke jurnal mahasiswa, tapi akun pendaftarannya gagal.
+Lala: Ada pesan kesalahan tertentu?
+Bima: Katanya alamat surel sudah digunakan.
+Lala: Coba fitur lupa kata sandi, mungkin lo pernah mendaftar sebelumnya.
+Bima: Gue takut menekan tautan dari surel yang salah.
+Lala: Pastikan pengirim dan domainnya sesuai situs jurnal resmi sebelum membuka tautan.
+
+# 33 — Menyiapkan bahan untuk kelas lapangan
+Doni: Dosen minta kita membawa sepatu tertutup untuk observasi besok.
+Mira: Lokasinya di area pengolahan sampah, ya?
+Doni: Iya, katanya jalurnya agak licin.
+Mira: Bawa juga alat tulis dan pelindung yang diwajibkan.
+Doni: Gue belum tahu apakah masker disediakan.
+Mira: Tanyakan ke dosen atau asisten. Jangan mengandalkan perkiraan soal perlengkapan keselamatan.
+
+# 34 — Mengatur giliran presentasi individu
+Niko: Gue dapat giliran presentasi pertama besok.
+Vera: Lo lebih suka pertama atau terakhir?
+Niko: Sebenarnya pertama bikin deg-degan, tapi setidaknya nggak menunggu lama.
+Vera: Coba latihan pembukaan beberapa kali, lalu siapkan catatan kata kunci.
+Niko: Gue sering bicara terlalu cepat kalau gugup.
+Vera: Tandai jeda di naskah dan tarik napas sebelum masuk ke poin berikutnya.
+
+# 35 — Menerima kiriman paket di sekretariat
+Gita: Paket alat tulis organisasi datang, tapi sekretariat tutup.
+Rama: Kurir bisa menitipkan ke pos keamanan?
+Gita: Bisa, asal ada nama penerima dan nomor kontak.
+Rama: Pastikan paketnya dicatat saat diterima.
+Gita: Gue juga akan minta foto kondisi luar paket.
+Rama: Bagus, terutama kalau ada barang yang mudah rusak atau jumlahnya banyak.
+
+# 36 — Membicarakan akses bahan kuliah
+Eko: Dosen mengunggah bahan kuliah dalam format yang susah dibaca pembaca layar.
+Mila: Ada mahasiswa yang menyampaikan kendala itu?
+Eko: Teman kita sudah mencoba, tapi tabelnya tidak terbaca.
+Mila: Kita bisa bantu menyampaikan masalahnya dan meminta versi yang lebih aksesibel.
+Eko: Jangan sampai kita mengubah materi tanpa persetujuan dosen.
+Mila: Betul. Tawarkan bantuan teknis, lalu biarkan dosen menentukan versi resminya.
+
+# 37 — Memilih tema penelitian kelompok
+Hana: Kelompok kita punya tiga usulan tema penelitian.
+Rafi: Yang tentang transportasi kampus paling mudah dikumpulkan datanya.
+Hana: Tapi tema kesehatan mental juga dianggap penting oleh anggota lain.
+Rafi: Kita perlu membandingkan waktu, izin, kemampuan tim, dan etika pengumpulan datanya.
+Hana: Jangan memilih tema hanya karena terdengar menarik.
+Rafi: Setuju. Kita buat kriteria sederhana, lalu putuskan bersama.
+
+# 38 — Menghadapi pembatalan pembicara
+Tara: Pembicara utama seminar baru saja membatalkan kehadiran.
+Bagus: Alasannya apa?
+Tara: Ada tugas mendadak dari tempat kerjanya.
+Bagus: Kita perlu menghubungi pembicara cadangan secepatnya.
+Tara: Kalau belum ada yang bisa, mungkin format acara harus diubah.
+Bagus: Kabari peserta dengan jujur begitu keputusan jelas. Jangan menyebarkan kabar yang belum pasti.
+
+# 39 — Membuat kelompok belajar untuk mahasiswa baru
+Yuni: Banyak mahasiswa baru di jurusan kita kesulitan memahami mata kuliah dasar.
+Bram: Kita bisa buka kelompok belajar mingguan.
+Yuni: Gue khawatir mereka sungkan bertanya kalau pesertanya terlalu banyak.
+Bram: Mulai dari kelompok kecil dan buat suasana santai.
+Yuni: Kita juga harus jelas bahwa ini belajar bersama, bukan pengganti penjelasan dosen.
+Bram: Betul. Kalau ada materi yang belum kita pahami, cari bantuan pengajar.
+
+# 40 — Mengembalikan buku sebelum libur panjang
+Ayu: Gue baru sadar ada buku perpustakaan yang jatuh tempo besok.
+Rafi: Lo masih butuh untuk tugas?
+Ayu: Iya, tapi minggu depan gue pulang kampung.
+Rafi: Cek apakah bisa memperpanjang masa pinjam lewat akun perpustakaan.
+Ayu: Kalau ada orang yang sudah memesan, mungkin nggak bisa.
+Rafi: Kalau begitu, catat bagian penting sesuai aturan dan kembalikan tepat waktu.
+Ayu: Iya, gue nggak mau kena denda dan menghambat peminjam berikutnya.
