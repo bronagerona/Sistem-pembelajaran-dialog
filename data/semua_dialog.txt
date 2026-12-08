@@ -7656,3 +7656,340 @@ Rani: Aku mau mandi lalu tidur. Besok baru membongkar koper.
 Dimas: Aku masih ingin melihat foto-foto tadi.
 Ibu: Boleh, tetapi jangan tidur terlalu malam. Besok kita rapikan rumah bersama.
 Ayah: Liburannya selesai, tetapi ceritanya masih bisa kita kenang.
+
+
+==============================================================================
+SUMBER: dialog_tetangga_gotong_royong_alami_joni_batch8.txt
+==============================================================================
+
+# Korpus percakapan alami bahasa Indonesia untuk pembelajaran Joni
+# Batch 8: 40 percakapan multi-giliran bertema kehidupan bertetangga dan gotong royong
+# Fokus: berkenalan, saling membantu, kegiatan lingkungan, komunikasi, dan menyelesaikan masalah bersama
+# Dialog menggunakan pergiliran pembicara dan konteks percakapan, bukan pasangan tanya-jawab tunggal.
+# Setiap percakapan dipisahkan satu baris kosong.
+# Data ini untuk pembelajaran dan evaluasi dialog, bukan bank jawaban atau template respons tetap.
+
+# 001 — Tetangga baru
+Bu Mira: Sepertinya rumah sebelah sudah ditempati, ya?
+Pak Rudi: Iya, tadi pagi saya melihat ada mobil pindahan.
+Bu Mira: Nanti sore kita mampir sebentar untuk berkenalan.
+Pak Rudi: Boleh. Kita bawa sesuatu atau datang biasa saja?
+Bu Mira: Bawa kue sederhana saja. Tidak perlu merepotkan mereka.
+Pak Rudi: Setuju. Siapa tahu mereka juga masih sibuk membereskan rumah.
+
+# 002 — Memperkenalkan diri
+Pak Rudi: Selamat sore. Kami tetangga dari rumah depan.
+Pak Arman: Oh, silakan masuk. Saya Arman, baru pindah kemarin.
+Bu Mira: Saya Mira. Kalau ada yang perlu ditanyakan soal lingkungan sini, jangan sungkan.
+Bu Sari: Terima kasih sudah mampir. Kami masih belum hafal jalan sekitar.
+Pak Rudi: Nanti kami tunjukkan letak warung dan tempat pembuangan sampah.
+Pak Arman: Wah, itu akan sangat membantu.
+
+# 003 — Meminjam tangga
+Bu Sari: Pak Rudi, maaf mengganggu. Boleh pinjam tangga sebentar?
+Pak Rudi: Tentu. Mau dipakai untuk apa?
+Bu Sari: Lampu teras mati dan posisinya agak tinggi.
+Pak Rudi: Saya ambilkan. Hati-hati saat menggunakannya, ya.
+Bu Sari: Terima kasih. Nanti sore saya kembalikan.
+Pak Rudi: Tidak perlu buru-buru, yang penting disimpan di tempat aman.
+
+# 004 — Mengembalikan barang pinjaman
+Bu Sari: Ini tangganya, Pak. Terima kasih sudah meminjamkan.
+Pak Rudi: Sama-sama. Lampunya sudah bisa menyala?
+Bu Sari: Sudah. Ternyata hanya bohlamnya yang putus.
+Pak Rudi: Syukurlah bukan masalah kabel.
+Bu Sari: Saya sudah bersihkan juga bagian kaki tangganya.
+Pak Rudi: Wah, terima kasih. Lain kali kalau perlu, bilang saja.
+
+# 005 — Jadwal kerja bakti
+Pak Arman: Permisi, kerja bakti biasanya diadakan hari apa?
+Pak Rudi: Biasanya Minggu pagi, dua minggu sekali.
+Bu Mira: Minggu ini kita membersihkan selokan dan memangkas tanaman liar.
+Pak Arman: Saya ikut. Perlu membawa alat sendiri?
+Pak Rudi: Kalau punya cangkul atau sapu lidi boleh dibawa, tetapi peralatan umum juga tersedia.
+Pak Arman: Baik, saya siapkan sarung tangan dan sekop kecil.
+
+# 006 — Mengajak warga yang jarang keluar
+Bu Mira: Saya belum pernah melihat penghuni rumah pojok ikut kegiatan lingkungan.
+Bu Sari: Mungkin mereka belum tahu jadwalnya.
+Pak Rudi: Kita antar undangan saja. Jangan langsung beranggapan mereka tidak mau ikut.
+Bu Mira: Betul. Bisa jadi mereka bekerja pada akhir pekan.
+Bu Sari: Kalau begitu, kita tanyakan waktu yang paling cocok bagi mereka.
+Pak Rudi: Yang penting mereka merasa diajak, bukan dipaksa.
+
+# 007 — Kerja bakti dimulai
+Pak Rudi: Selamat pagi. Kita mulai dari selokan dekat gerbang dulu.
+Pak Arman: Saya bawa dua sekop. Siapa yang mau menggunakannya?
+Bu Mira: Saya akan mengumpulkan daun dan sampah di sisi jalan.
+Bu Sari: Saya siapkan kantong sampah besar di dekat pos.
+Pak Rudi: Bagus. Pisahkan sampah yang bisa didaur ulang.
+Pak Arman: Kalau semua bekerja bersama, sepertinya cepat selesai.
+
+# 008 — Selokan tersumbat
+Pak Arman: Air di bagian sini tidak mengalir sama sekali.
+Pak Rudi: Sepertinya ada tumpukan daun dan plastik di bawah.
+Bu Mira: Kita bersihkan pelan-pelan. Jangan memasukkan tangan tanpa sarung tangan.
+Bu Sari: Saya punya pengait panjang di rumah. Saya ambil dulu.
+Pak Arman: Terima kasih. Setelah bersih, kita periksa apakah airnya sudah lancar.
+Pak Rudi: Kalau masih tersumbat, kita laporkan ke petugas lingkungan.
+
+# 009 — Anak-anak ikut membantu
+Dina: Bu, aku boleh ikut mengumpulkan daun?
+Bu Mira: Boleh, tetapi jangan mendekati selokan yang sedang dibersihkan.
+Raka: Aku bisa memasukkan daun kering ke kantong.
+Pak Rudi: Bagus. Pilih tugas yang aman dan jangan mengangkat benda berat.
+Dina: Setelah ini kita boleh menyiram tanaman?
+Bu Mira: Tentu. Itu pekerjaan yang cocok untuk kalian.
+
+# 010 — Menyiapkan konsumsi kerja bakti
+Bu Sari: Saya membawa air minum dan pisang untuk semua.
+Bu Mira: Wah, terima kasih. Saya juga membuat singkong rebus.
+Pak Rudi: Kita letakkan di meja pos supaya semua bisa mengambil setelah istirahat.
+Pak Arman: Saya bantu membagikan gelas.
+Bu Sari: Jangan lupa sisakan untuk warga yang masih bekerja di ujung jalan.
+Bu Mira: Betul. Kita makan bersama setelah pekerjaan selesai.
+
+# 011 — Sampah dibuang sembarangan
+Pak Rudi: Pagi tadi ada kantong sampah ditinggalkan di dekat taman.
+Bu Mira: Mungkin pengangkut sampah belum lewat.
+Pak Arman: Saya lihat kantongnya sudah robek dan isinya berserakan.
+Bu Sari: Kita bersihkan dulu, lalu pasang pengingat jadwal pembuangan.
+Pak Rudi: Sebaiknya kita sampaikan lewat grup warga dengan bahasa yang baik.
+Bu Mira: Setuju. Jangan sampai pesannya terdengar seperti menuduh seseorang.
+
+# 012 — Suara musik terlalu keras
+Bu Mira: Musik dari rumah belakang terdengar sampai kamar saya.
+Bu Sari: Mungkin mereka sedang mengadakan acara.
+Pak Rudi: Kalau sudah larut, kita bisa menyampaikan dengan sopan.
+Bu Mira: Saya tidak ingin membuat mereka tersinggung.
+Pak Rudi: Sampaikan bahwa suaranya terdengar cukup keras dan ada warga yang sedang beristirahat.
+Bu Sari: Benar. Kita cari jalan tengah, bukan memperbesar masalah.
+
+# 013 — Meminta maaf karena berisik
+Pak Arman: Saya dengar kemarin suara dari rumah kami cukup mengganggu.
+Bu Mira: Sedikit terdengar, tetapi tidak apa-apa. Kami tahu sedang ada acara keluarga.
+Pak Arman: Maaf, kami tidak sadar musiknya terlalu keras.
+Pak Rudi: Terima kasih sudah memahami. Kalau ada acara lagi, mungkin volumenya bisa dikurangi setelah malam.
+Pak Arman: Tentu. Kami akan lebih memperhatikan tetangga.
+Bu Mira: Senang kalau bisa saling mengerti.
+
+# 014 — Membantu tetangga yang sakit
+Bu Sari: Saya dengar Bu Mira sedang kurang sehat.
+Pak Rudi: Iya, sejak kemarin beliau demam.
+Bu Sari: Saya mau mengantarkan sup. Apakah ada makanan yang perlu dihindari?
+Pak Rudi: Sebaiknya tanyakan dulu kepada keluarganya.
+Bu Sari: Baik. Saya kirim pesan sebelum memasak.
+Pak Rudi: Perhatian kecil seperti itu pasti berarti bagi mereka.
+
+# 015 — Menitipkan rumah
+Pak Arman: Pak Rudi, minggu depan keluarga kami pergi tiga hari.
+Pak Rudi: Semoga perjalanannya lancar. Ada yang bisa kami bantu?
+Pak Arman: Kalau sempat, boleh tolong perhatikan rumah? Kami khawatir ada paket datang.
+Bu Mira: Tentu. Tinggalkan nomor yang bisa dihubungi kalau ada sesuatu.
+Pak Arman: Ini nomor saya. Kami juga akan meminta kurir menghubungi sebelum mengantar.
+Pak Rudi: Baik, kami bantu sebisanya.
+
+# 016 — Paket salah alamat
+Bu Mira: Ada paket atas nama orang yang tidak saya kenal di depan rumah.
+Pak Rudi: Coba lihat alamat lengkapnya. Mungkin salah satu nomor rumah.
+Bu Mira: Tertulis nomor dua belas, padahal rumah saya nomor dua puluh satu.
+Pak Arman: Rumah saya nomor dua belas. Mungkin paket itu milik kami.
+Bu Mira: Kalau begitu saya antar ke rumah Bapak, ya.
+Pak Arman: Terima kasih sudah memeriksa dulu.
+
+# 017 — Anak kehilangan bola
+Raka: Bu, bola sepakku tidak ada di halaman.
+Bu Mira: Terakhir kamu bermain di mana?
+Raka: Dekat taman. Setelah itu aku dipanggil masuk.
+Pak Rudi: Tadi saya melihat bola di dekat bangku taman. Mungkin tertinggal di sana.
+Raka: Aku cari sekarang, Pak.
+Bu Mira: Ajak temanmu dan jangan menyeberang jalan sendirian.
+Raka: Baik, Bu. Terima kasih sudah membantu.
+
+# 018 — Menjaga anak sebentar
+Bu Sari: Bu Mira, bolehkah Dina menunggu di rumah Ibu sekitar setengah jam?
+Bu Mira: Tentu. Ibu harus pergi ke mana?
+Bu Sari: Saya perlu mengambil obat di apotek. Anak saya sedang tidur.
+Bu Mira: Tidak masalah. Dina bisa bermain dengan Raka di ruang depan.
+Bu Sari: Terima kasih. Saya akan segera kembali.
+Bu Mira: Hati-hati di jalan. Kabari kalau ada perubahan.
+
+# 019 — Berbagi hasil kebun
+Pak Rudi: Pohon mangga di halaman sedang banyak buahnya.
+Bu Mira: Kelihatannya sudah matang beberapa.
+Pak Rudi: Saya petik sebagian. Mau dibagi dengan tetangga?
+Bu Sari: Wah, tentu. Nanti saya juga kirim sayur dari kebun kecil di belakang.
+Bu Mira: Kita bisa saling bertukar saja. Tidak perlu dihitung.
+Pak Rudi: Begini enaknya punya tetangga yang akrab.
+
+# 020 — Membuat jadwal ronda
+Pak Arman: Apakah ronda malam masih berjalan di lingkungan ini?
+Pak Rudi: Masih, tetapi jadwalnya perlu diperbarui karena beberapa warga pindah.
+Bu Mira: Kita buat daftar sukarela dan sesuaikan dengan jam kerja masing-masing.
+Pak Arman: Saya bisa ikut pada Jumat malam.
+Pak Rudi: Baik, nanti kita bicarakan bersama saat pertemuan warga.
+Bu Sari: Pastikan juga petugas punya nomor penting jika terjadi keadaan darurat.
+
+# 021 — Lampu jalan mati
+Dina: Bu, jalan dekat taman gelap sekali tadi malam.
+Bu Mira: Lampu jalannya mungkin rusak.
+Pak Rudi: Saya akan laporkan ke pengurus lingkungan agar diteruskan ke petugas terkait.
+Pak Arman: Saya bisa mengambil foto titik lampu yang mati.
+Bu Sari: Sebaiknya beri tanda lokasi yang jelas supaya mudah ditemukan.
+Pak Rudi: Terima kasih. Semakin lengkap laporannya, semakin mudah ditindaklanjuti.
+
+# 022 — Air di rumah mati
+Bu Sari: Air di rumah saya tidak keluar sejak pagi.
+Bu Mira: Di rumah saya masih mengalir. Mungkin gangguan hanya di beberapa rumah.
+Pak Rudi: Coba periksa keran utama dan tanyakan kepada rumah sebelah.
+Bu Sari: Saya sudah memeriksanya. Sepertinya bukan dari instalasi rumah.
+Pak Arman: Saya dengar ada perbaikan pipa di jalan utama.
+Bu Mira: Kita cari informasi dari petugas supaya tahu perkiraan waktunya.
+
+# 023 — Mengadakan pertemuan warga
+Pak Rudi: Kita perlu membahas jadwal kebersihan dan perbaikan pos.
+Bu Mira: Bagaimana kalau pertemuannya Sabtu sore?
+Pak Arman: Saya bisa hadir setelah pukul empat.
+Bu Sari: Tolong sampaikan juga kepada warga yang tidak memakai grup pesan.
+Pak Rudi: Baik, undangan akan ditempel di papan pengumuman dan dibagikan langsung.
+Bu Mira: Usahakan pembahasannya singkat supaya semua punya kesempatan berbicara.
+
+# 024 — Perbedaan pendapat saat rapat
+Pak Arman: Menurut saya, uang kas sebaiknya dipakai untuk memperbaiki pos dulu.
+Bu Sari: Saya justru merasa saluran air lebih mendesak.
+Pak Rudi: Dua-duanya penting. Mari kita lihat kondisi dan perkiraan biayanya.
+Bu Mira: Kalau dana belum cukup, kita bisa menentukan pekerjaan yang paling berisiko jika ditunda.
+Pak Arman: Saya setuju. Kita putuskan berdasarkan kebutuhan, bukan keinginan masing-masing.
+Bu Sari: Baik, saya bisa membantu mencatat hasil pembahasannya.
+
+# 025 — Mengumpulkan dana lingkungan
+Bu Mira: Pengurus mengusulkan iuran untuk memperbaiki taman.
+Pak Arman: Apakah jumlahnya sudah ditentukan?
+Pak Rudi: Belum. Kita perlu menghitung biaya tanaman, tanah, dan peralatan.
+Bu Sari: Bagaimana kalau warga boleh menyumbang sesuai kemampuan?
+Bu Mira: Bisa, asalkan penggunaan uang dicatat dan dilaporkan secara terbuka.
+Pak Rudi: Betul. Semua warga berhak tahu dana digunakan untuk apa.
+
+# 026 — Acara peringatan kemerdekaan
+Raka: Tahun ini ada lomba lagi, Pak?
+Pak Rudi: Ada. Kita sedang menyiapkan permainan untuk anak-anak dan orang dewasa.
+Dina: Aku ingin ikut lomba makan kerupuk.
+Bu Mira: Boleh, tetapi kita lihat jadwalnya dulu.
+Pak Arman: Saya bersedia membantu memasang hiasan di jalan.
+Bu Sari: Saya bisa mengurus makanan ringan untuk panitia.
+Pak Rudi: Terima kasih. Kita bagi tugas supaya persiapannya tidak menumpuk pada satu orang.
+
+# 027 — Latihan untuk lomba
+Dina: Raka, kamu sudah latihan membawa kelereng dengan sendok?
+Raka: Sudah, tetapi sering jatuh sebelum sampai garis akhir.
+Bu Mira: Tidak perlu terlalu serius. Yang penting kalian bermain dengan gembira.
+Pak Rudi: Coba berjalan perlahan dan lihat jalur di depan.
+Dina: Kalau kalah, kita tetap dapat hadiah?
+Bu Mira: Mungkin tidak menang hadiah, tetapi kalian tetap mendapat pengalaman.
+Raka: Aku mau mencoba lagi besok.
+
+# 028 — Hujan saat acara lingkungan
+Pak Arman: Awan gelap sekali. Sepertinya sebentar lagi hujan.
+Pak Rudi: Tenda utama sudah dipasang, tetapi perlengkapan lomba masih di luar.
+Bu Mira: Kita pindahkan makanan dan pengeras suara ke balai warga.
+Bu Sari: Saya akan mengajak anak-anak berteduh dulu.
+Pak Arman: Kalau hujannya tidak berhenti, acaranya kita lanjutkan di dalam.
+Pak Rudi: Setuju. Kita utamakan keselamatan dan jaga peralatan agar tidak basah.
+
+# 029 — Tetangga baru punya bayi
+Bu Sari: Saya dengar keluarga Pak Arman baru dikaruniai bayi.
+Bu Mira: Iya, bayinya perempuan. Mereka pasti masih menyesuaikan diri.
+Pak Rudi: Kita sebaiknya tidak datang beramai-ramai.
+Bu Sari: Saya ingin mengirim makanan, tetapi perlu tahu apakah ada pantangan.
+Bu Mira: Tanyakan dulu kepada keluarganya dan kirim saat mereka siap menerima.
+Pak Rudi: Perhatian itu baik, selama kita juga menghormati waktu istirahat mereka.
+
+# 030 — Meminta bantuan mengangkat lemari
+Pak Arman: Pak Rudi, apakah Bapak punya waktu sebentar?
+Pak Rudi: Ada. Ada yang bisa saya bantu?
+Pak Arman: Saya perlu menggeser lemari ke ruang belakang, tetapi terlalu berat kalau sendiri.
+Pak Rudi: Saya panggil Pak Dedi juga. Lebih aman kalau diangkat bertiga.
+Bu Mira: Kosongkan dulu isi lemari supaya tidak terlalu berat.
+Pak Arman: Benar juga. Saya keluarkan barang-barangnya dulu.
+
+# 031 — Menemukan kucing yang tersesat
+Dina: Bu, ada kucing duduk di depan pagar sejak tadi.
+Bu Mira: Sepertinya bukan kucing yang biasa berkeliaran di sini.
+Pak Rudi: Ada kalung kecil di lehernya. Coba lihat apakah ada nomor telepon.
+Dina: Ada tulisan nama dan nomor. Aku bacakan, ya.
+Bu Mira: Kita hubungi pemiliknya. Jangan langsung membawanya jauh dari tempat ditemukan.
+Pak Rudi: Semoga pemiliknya segera datang.
+
+# 032 — Menyelesaikan kesalahpahaman
+Bu Mira: Bu Sari, saya ingin menjelaskan soal pesan di grup kemarin.
+Bu Sari: Saya juga merasa sebaiknya kita bicara langsung.
+Bu Mira: Saya tidak bermaksud menyindir keluarga Ibu tentang sampah di depan rumah.
+Bu Sari: Saya salah memahami pesannya karena sedang terburu-buru membaca.
+Bu Mira: Tidak apa-apa. Lain kali kalau ada masalah, kita bisa saling bertanya dulu.
+Bu Sari: Setuju. Saya senang kita membicarakannya baik-baik.
+
+# 033 — Menolong saat banjir kecil
+Pak Rudi: Air mulai masuk ke halaman rumah paling ujung.
+Pak Arman: Saluran di dekat tikungan mungkin tidak mampu menampung air.
+Bu Mira: Kita bantu pindahkan barang dari lantai bawah, tetapi jangan masuk ke arus yang deras.
+Bu Sari: Saya akan menghubungi warga yang tinggal di rumah itu.
+Pak Rudi: Kalau air terus naik, kita minta bantuan petugas dan pindah ke tempat aman.
+Pak Arman: Saya siapkan senter dan perlengkapan darurat.
+
+# 034 — Berbagi informasi kesehatan
+Bu Sari: Puskesmas mengadakan pemeriksaan kesehatan gratis hari Sabtu.
+Bu Mira: Untuk warga lanjut usia juga?
+Bu Sari: Iya, ada pemeriksaan tekanan darah dan konsultasi dasar.
+Pak Rudi: Sebaiknya informasi ini disampaikan kepada warga yang jarang membuka grup.
+Pak Arman: Saya bisa mencetak beberapa pengumuman untuk ditempel.
+Bu Mira: Bagus. Mungkin ada tetangga yang membutuhkan tetapi belum tahu.
+
+# 035 — Membantu tetangga lansia
+Pak Rudi: Saya melihat Pak Hasan kesulitan membawa belanjaannya.
+Bu Mira: Beliau tinggal sendiri sejak anaknya bekerja di luar kota.
+Pak Arman: Kita bisa menawarkan bantuan mengantar belanja setiap beberapa hari.
+Bu Sari: Sebaiknya tanyakan dulu apakah beliau nyaman dibantu.
+Pak Rudi: Betul. Kita tidak ingin membuat beliau merasa kehilangan kemandirian.
+Bu Mira: Saya akan menyapanya sore ini dan menanyakan kebutuhannya.
+
+# 036 — Mengatur parkir saat acara
+Pak Arman: Besok keluarga saya mengadakan acara kecil di rumah.
+Pak Rudi: Apakah akan ada banyak kendaraan tamu?
+Pak Arman: Mungkin sekitar sepuluh mobil dan beberapa motor.
+Bu Mira: Sebaiknya sebagian kendaraan diarahkan ke halaman kosong yang sudah diizinkan pemiliknya.
+Pak Arman: Saya akan memberi tahu tamu agar tidak menutup akses rumah tetangga.
+Pak Rudi: Terima kasih sudah mengabari lebih awal.
+
+# 037 — Memelihara taman bersama
+Bu Mira: Tanaman di taman mulai layu karena beberapa hari tidak disiram.
+Dina: Aku bisa menyiramnya sepulang sekolah.
+Pak Rudi: Boleh, tetapi gunakan air secukupnya dan jangan bermain dekat jalan.
+Bu Sari: Kita buat jadwal bergiliran agar tidak hanya satu orang yang merawat.
+Pak Arman: Saya bisa menyiram pada hari kerja sebelum berangkat.
+Bu Mira: Bagus. Kalau dirawat bersama, taman ini akan tetap nyaman untuk semua.
+
+# 038 — Mengadakan bazar kecil
+Bu Sari: Bagaimana kalau bulan depan kita mengadakan bazar makanan warga?
+Bu Mira: Menarik. Banyak warga yang punya usaha rumahan.
+Pak Rudi: Kita perlu tempat, meja, dan aturan kebersihan.
+Pak Arman: Saya bisa membantu mengurus izin penggunaan lapangan.
+Dina: Anak-anak boleh menjual hasil kerajinan juga?
+Bu Sari: Boleh, asalkan ada orang dewasa yang mendampingi.
+Bu Mira: Acara seperti ini bisa membuat warga saling mengenal sekaligus mendukung usaha kecil.
+
+# 039 — Mengucapkan terima kasih setelah dibantu
+Pak Arman: Saya ingin berterima kasih kepada semua yang membantu kemarin.
+Pak Rudi: Tidak perlu sungkan. Kami senang bisa membantu.
+Bu Mira: Yang penting sekarang rumah Bapak sudah kembali rapi.
+Bu Sari: Kalau suatu hari kami membutuhkan bantuan, semoga Bapak juga tidak sungkan.
+Pak Arman: Tentu. Hidup bertetangga memang sebaiknya saling menjaga.
+Pak Rudi: Benar. Kita tidak harus selalu punya banyak waktu atau uang untuk saling menolong.
+
+# 040 — Menjaga kerukunan
+Dina: Bu, kenapa tetangga harus saling mengenal?
+Bu Mira: Supaya kita lebih mudah saling membantu dan memahami keadaan satu sama lain.
+Raka: Kalau ada yang berbeda pendapat, apa harus selalu setuju?
+Pak Rudi: Tidak harus. Kita boleh berbeda pendapat, tetapi tetap berbicara dengan sopan.
+Dina: Jadi yang penting tidak saling mengejek atau memaksakan kehendak?
+Bu Mira: Betul. Lingkungan yang nyaman dibangun dari rasa hormat dan kepedulian.
+Raka: Aku mau ikut menjaga taman dan menyapa tetangga setiap hari.
