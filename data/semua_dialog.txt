@@ -1,0 +1,3 @@
+# GABUNGAN KORPUS DIALOG JONI
+# Gabungan file sumber .txt dari workflow belajar-dialog.
+# Setiap bagian diberi nama file asal; file sumber asli tetap dipertahankan.
