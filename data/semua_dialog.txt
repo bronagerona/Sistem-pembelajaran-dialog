@@ -8362,3 +8362,375 @@ Istri: Tidak perlu membuat janji besar. Hal kecil yang konsisten sudah cukup.
 Suami: Setuju. Kita mulai dari besok pagi.
 Istri: Selamat malam. Terima kasih sudah mendengarkan.
 Suami: Selamat malam. Aku senang kita membicarakannya.
+
+
+==============================================================================
+SUMBER: dialog_suami_istri_alami_joni_batch10.txt
+==============================================================================
+
+# Korpus dialog alami suami dan istri untuk pembelajaran Joni
+# Batch 10: 40 percakapan multi-giliran
+# Fokus: dinamika pasangan dalam rutinitas, tanggung jawab, dan perubahan hidup.
+# Setiap percakapan dipisahkan satu baris kosong.
+
+# 001 — Kunci rumah yang tertinggal
+Istri: Kamu melihat kunci cadangan? Aku tidak menemukannya di laci.
+Suami: Terakhir aku memakainya waktu tukang datang. Sepertinya belum kukembalikan.
+Istri: Coba ingat, kamu taruh di mana setelah itu?
+Suami: Mungkin di meja dekat pintu. Aku periksa tas kerja dulu.
+Istri: Aku cek meja dan rak sepatu. Kalau ketemu, kita tentukan tempat tetap.
+Suami: Setuju. Jangan sampai setiap kali perlu kita malah mencari-cari.
+Istri: Ketemu di saku jaketmu. Besok kita pasang gantungan khusus.
+
+# 002 — Giliran mencuci pakaian
+Suami: Keranjang pakaian sudah penuh lagi. Aku kira kemarin kamu yang mencuci.
+Istri: Aku sudah mencuci handuk, tapi pakaian kita belum sempat.
+Suami: Sepertinya kita sama-sama mengira yang lain akan mengerjakannya.
+Istri: Kita buat jadwal sederhana saja, bukan berarti harus kaku.
+Suami: Bagaimana kalau aku mencuci hari Rabu dan kamu hari Sabtu?
+Istri: Boleh, tapi kalau salah satu sedang sibuk, kita saling memberi tahu.
+Suami: Sepakat. Yang penting tidak saling menunggu tanpa bicara.
+
+# 003 — Piring dari acara kantor
+Istri: Ada tiga kotak makanan kotor di mobil. Kamu lupa membawanya masuk?
+Suami: Aduh, iya. Itu wadah dari acara kantor kemarin.
+Istri: Kalau terlalu lama, baunya bisa susah hilang.
+Suami: Aku cuci sekarang. Maaf, kemarin pulang sudah terlalu malam.
+Istri: Tidak apa-apa, tapi lain kali langsung keluarkan sebelum masuk rumah.
+Suami: Aku akan biasakan. Kamu tidak perlu mengingatkan terus.
+Istri: Terima kasih. Aku juga akan mengembalikan wadah pinjaman ke pemiliknya besok.
+
+# 004 — Salah membeli kebutuhan dapur
+Suami: Aku beli kecap seperti yang kamu minta, tapi ternyata yang asin.
+Istri: Aku sebenarnya minta kecap manis. Tidak apa-apa, yang ini tetap bisa dipakai.
+Suami: Aku kurang teliti membaca labelnya.
+Istri: Lain kali kalau mereknya tidak ada, foto raknya dan tanyakan saja.
+Suami: Ide bagus. Daripada menebak-nebak dan salah beli.
+Istri: Aku juga akan menulis jenis barangnya lebih jelas di daftar belanja.
+Suami: Berarti kita sama-sama memperbaiki cara belanja.
+
+# 005 — Tetangga menawarkan kucing
+Istri: Tetangga depan mau menitipkan kucingnya untuk kita adopsi.
+Suami: Lucu memang, tapi kita sudah siap merawat hewan?
+Istri: Aku belum yakin. Kita sering pulang malam dan kadang bepergian.
+Suami: Kita perlu menghitung biaya makan, vaksin, dan siapa yang mengurusnya.
+Istri: Mungkin lebih baik kita bantu mencarikan rumah yang cocok dulu.
+Suami: Setuju. Jangan mengambil keputusan hanya karena kasihan sesaat.
+Istri: Aku akan bicara dengan tetangga dan tetap membantu mencari adopter.
+
+# 006 — Menata ulang lemari bersama
+Suami: Lemari kita sudah sulit ditutup. Sepertinya terlalu banyak barang.
+Istri: Ada pakaian yang sudah bertahun-tahun tidak kita pakai.
+Suami: Kita pilah akhir pekan ini. Yang masih bagus bisa disumbangkan.
+Istri: Tapi jangan buang barang milikku tanpa bertanya, ya.
+Suami: Tentu. Kita masing-masing menentukan barang sendiri.
+Istri: Barang yang masih ragu kita simpan di satu kotak dulu.
+Suami: Kalau enam bulan tidak dicari, baru kita pertimbangkan lagi.
+
+# 007 — Suara televisi terlalu keras
+Istri: Bisa kecilkan televisinya sedikit? Aku sedang menelepon.
+Suami: Oh, maaf. Aku tidak sadar volumenya keras.
+Istri: Tidak apa-apa. Aku juga seharusnya bilang dari tadi.
+Suami: Teleponnya penting?
+Istri: Iya, aku sedang menjelaskan sesuatu kepada adikku.
+Suami: Aku pakai earphone saja kalau mau lanjut menonton.
+Istri: Terima kasih. Setelah telepon selesai, kita bisa menonton bersama.
+
+# 008 — Menentukan siapa yang menyetir
+Suami: Besok kita berangkat pagi ke rumah paman. Kamu mau menyetir?
+Istri: Aku bisa, tapi kalau berangkat terlalu pagi aku biasanya masih mengantuk.
+Suami: Aku saja yang menyetir saat berangkat. Nanti pulangnya kita lihat kondisi.
+Istri: Jangan memaksakan diri kalau kamu lelah.
+Suami: Kita berhenti istirahat kalau mulai mengantuk.
+Istri: Baik. Lebih baik terlambat sedikit daripada mengambil risiko.
+Suami: Aku siapkan air minum dan kita berangkat setelah sarapan.
+
+# 009 — Membahas kebiasaan menyimpan barang
+Istri: Kenapa obeng selalu kembali ke laci dapur?
+Suami: Karena laci itu paling dekat waktu aku memperbaiki sesuatu.
+Istri: Tapi aku jadi kesulitan mencari alat masak kecil di sana.
+Suami: Benar juga. Kita sediakan kotak perkakas di lemari dekat ruang belakang.
+Istri: Tolong kembalikan alat ke tempatnya setelah dipakai.
+Suami: Siap. Aku juga akan memberi label pada kotaknya.
+Istri: Jadi kita tidak saling menyalahkan saat barang hilang.
+
+# 010 — Janji menghadiri acara sekolah keponakan
+Suami: Kakakku mengingatkan pertunjukan anaknya hari Sabtu.
+Istri: Bukankah hari itu kita sudah berjanji memperbaiki pagar?
+Suami: Iya. Aku lupa kedua rencana itu bertepatan.
+Istri: Pagar bisa dikerjakan hari Minggu. Pertunjukannya mungkin hanya sekali.
+Suami: Kamu tidak keberatan kalau pekerjaan rumah ditunda?
+Istri: Tidak. Kita kabari tukang pagar dan pastikan jadwal barunya.
+Suami: Baik, aku senang kita bisa menyesuaikan tanpa terburu-buru.
+
+# 011 — Menjaga pola makan berbeda
+Istri: Aku ingin mengurangi makanan pedas, tapi kamu suka sekali sambal.
+Suami: Kita tidak harus makan menu yang persis sama.
+Istri: Bisa masak lauk dasarnya sama, sambalnya disajikan terpisah.
+Suami: Itu mudah. Aku juga bisa menambahkan sambal sendiri.
+Istri: Jadi aku tidak perlu membuat dua masakan.
+Suami: Setuju. Kita cari cara yang praktis untuk kebutuhan masing-masing.
+Istri: Besok aku masak sayur bening dan ikan. Sambalnya kamu siapkan.
+
+# 012 — Memperbaiki keran tanpa terburu-buru
+Suami: Keran kamar mandi menetes lagi. Aku mau membongkarnya malam ini.
+Istri: Kamu yakin punya alat dan waktu? Besok pagi kita sama-sama harus berangkat.
+Suami: Aku cuma ingin menghentikan tetesannya.
+Istri: Kalau belum yakin, lebih baik tutup aliran air dan panggil tukang besok.
+Suami: Benar. Aku tidak mau malah membuat pipa rusak.
+Istri: Kita catat bagian yang bocor supaya mudah dijelaskan.
+Suami: Oke. Malam ini kita istirahat saja.
+
+# 013 — Membuat tradisi akhir bulan
+Istri: Bagaimana kalau setiap akhir bulan kita jalan pagi ke tempat yang belum pernah dikunjungi?
+Suami: Menarik. Tidak harus jauh atau mengeluarkan banyak uang.
+Istri: Iya, bisa ke taman kota atau pasar pagi.
+Suami: Kita bergantian memilih tempat supaya tidak selalu aku yang menentukan.
+Istri: Kalau hujan, kita ganti dengan sarapan di rumah.
+Suami: Setuju. Aku suka punya kegiatan kecil yang bisa kita nantikan.
+Istri: Aku tulis idenya di kalender.
+
+# 014 — Perbedaan standar kebersihan
+Suami: Menurutku meja ini masih cukup bersih. Kenapa harus langsung dilap?
+Istri: Karena ada remah makanan dan bekas kopi.
+Suami: Aku kadang tidak melihat hal-hal kecil seperti itu.
+Istri: Aku juga tidak ingin terus merasa harus membersihkan semuanya.
+Suami: Kita bagi tugas setelah makan. Aku bersihkan meja dan kamu urus piring?
+Istri: Boleh. Kalau sedang capek, kita bilang dan saling menggantikan.
+Suami: Jadi rumah tetap terurus tanpa membuat salah satu merasa terbebani.
+
+# 015 — Menghadapi perubahan jadwal kerja
+Suami: Mulai bulan depan aku masuk lebih pagi dan pulang lebih cepat.
+Istri: Berarti jam makan malam kita bisa berubah.
+Suami: Aku ingin mencoba menjemputmu beberapa hari kalau waktunya cocok.
+Istri: Jangan sampai perjalananmu jadi terlalu melelahkan.
+Suami: Kita coba dulu satu atau dua kali seminggu.
+Istri: Baik. Kalau aku ada kegiatan, aku kabari dari pagi.
+Suami: Kita sesuaikan setelah melihat rutinitas barunya.
+
+# 016 — Mengembalikan barang pinjaman teman
+Istri: Bor listrik yang kamu pinjam dari Dimas belum dikembalikan?
+Suami: Belum. Aku menunggu dia ada di rumah.
+Istri: Sudah hampir dua minggu. Mungkin dia juga membutuhkannya.
+Suami: Aku hubungi sekarang dan tanyakan kapan bisa kuantar.
+Istri: Kalau dia sedang tidak di rumah, titipkan ke orang yang dia percaya.
+Suami: Benar. Aku seharusnya tidak menunggu sampai dia menagih.
+Istri: Kita juga harus menjaga barang pinjaman tetap dalam kondisi baik.
+
+# 017 — Mengatur suhu pendingin ruangan
+Suami: Kenapa pendingin ruangan dinaikkan suhunya?
+Istri: Aku kedinginan tadi malam, sementara kamu tidur nyenyak.
+Suami: Aku memang lebih nyaman kalau ruangan agak dingin.
+Istri: Kita cari angka tengah dan siapkan selimut tambahan.
+Suami: Boleh. Kalau masih berbeda, kita atur arah hembusan udaranya.
+Istri: Jangan langsung mengubah pengaturan saat yang lain sedang tidur.
+Suami: Sepakat. Kita cari kenyamanan bersama.
+
+# 018 — Pasangan lupa hari penting
+Istri: Kamu ingat hari ini tanggal berapa?
+Suami: Tanggal dua belas. Ada sesuatu yang harus kuingat?
+Istri: Hari ini genap lima tahun sejak kita pindah ke rumah ini.
+Suami: Astaga, aku benar-benar lupa. Maaf.
+Istri: Aku tidak mengharapkan hadiah. Aku hanya ingin mengenang hari itu.
+Suami: Malam ini kita pesan makanan dari tempat yang dulu membantu kita pindahan?
+Istri: Boleh. Kita lihat foto-foto waktu rumah ini masih kosong.
+Suami: Aku akan cari album digitalnya.
+
+# 019 — Membagi perhatian saat bertamu
+Suami: Tadi saat di rumah teman, kamu lebih banyak duduk sendiri.
+Istri: Aku tidak terlalu mengenal teman-teman kantormu, jadi bingung mau ikut bicara.
+Suami: Maaf, aku terlalu asyik membahas pekerjaan.
+Istri: Aku senang kamu punya teman dekat, tapi sesekali ajak aku masuk ke obrolan.
+Suami: Lain kali aku akan mengenalkanmu dan mencari topik yang bisa kita bicarakan bersama.
+Istri: Aku juga bisa mulai bertanya supaya tidak hanya menunggu.
+Suami: Kita saling membantu, bukan membiarkan salah satu merasa jadi orang luar.
+
+# 020 — Mengurus tanaman yang layu
+Istri: Tanaman di teras mulai layu. Sepertinya kita terlalu sering lupa menyiram.
+Suami: Aku menyiramnya kemarin, tapi mungkin tidak cukup.
+Istri: Beberapa tanaman justru tidak suka terlalu banyak air.
+Suami: Kita cari tahu kebutuhan masing-masing, jangan disiram dengan cara yang sama.
+Istri: Aku bisa membuat catatan kecil di dekat rak tanaman.
+Suami: Aku bantu memindahkan yang perlu mendapat lebih banyak matahari.
+Istri: Bagus. Kita rawat pelan-pelan, tidak perlu membeli tanaman baru dulu.
+
+# 021 — Memilih hadiah untuk satu sama lain
+Suami: Ulang tahunmu sebentar lagi. Kamu ingin sesuatu yang khusus?
+Istri: Aku lebih suka kita melakukan kegiatan bersama daripada membeli barang.
+Suami: Ada tempat membuat keramik yang pernah kamu ceritakan.
+Istri: Wah, aku masih ingin mencobanya.
+Suami: Aku cari jadwal kelas untuk dua orang.
+Istri: Jangan lupa periksa apakah perlu reservasi.
+Suami: Siap. Kali ini hadiahnya pengalaman, bukan barang yang menumpuk di rumah.
+
+# 022 — Perbedaan kebiasaan bangun pagi
+Istri: Alarmmu berbunyi lima kali sebelum kamu bangun.
+Suami: Aku sering tidak sadar menekan tombol tunda.
+Istri: Aku jadi ikut terbangun dan sulit tidur lagi.
+Suami: Maaf. Aku coba pasang alarm jauh dari tempat tidur.
+Istri: Atau gunakan satu alarm dengan suara yang cukup terdengar.
+Suami: Baik. Aku juga akan tidur lebih awal supaya tidak bergantung pada tombol tunda.
+Istri: Kita coba beberapa hari dan lihat apakah lebih nyaman.
+
+# 023 — Menyambut teman menginap
+Suami: Temanku dari luar kota bertanya apakah boleh menginap satu malam.
+Istri: Kapan dia datang?
+Suami: Jumat malam. Aku belum menjawab karena ingin memastikan denganmu.
+Istri: Jumat aku pulang agak malam, tapi tidak masalah kalau dia datang setelah aku tiba.
+Suami: Aku bisa menjemputnya di stasiun dan menunggu di luar dulu.
+Istri: Pastikan dia tahu kita punya kegiatan Sabtu pagi.
+Suami: Oke. Aku akan menjelaskan rencana kita sejak awal.
+
+# 024 — Ketika rumah terasa terlalu penuh
+Istri: Aku merasa rumah ini makin sempit, padahal barang kita tidak bertambah banyak.
+Suami: Mungkin karena ruang kerja sekarang juga dipakai menyimpan kardus.
+Istri: Kita perlu mengosongkan satu sudut agar bisa bergerak lebih leluasa.
+Suami: Kardus yang masih bagus bisa kita lipat dan simpan di gudang.
+Istri: Barang yang tidak terpakai sebaiknya segera disalurkan.
+Suami: Kita sisihkan waktu dua jam hari Minggu.
+Istri: Setuju. Tidak perlu menata semuanya sekaligus.
+
+# 025 — Membicarakan perjalanan tanpa kabar
+Istri: Kalau kamu pulang terlambat, tolong kabari. Kemarin aku menunggu tanpa tahu kamu di mana.
+Suami: Aku minta maaf. Kendaraanku bermasalah dan baterai ponsel habis.
+Istri: Aku tidak marah karena kamu terlambat. Aku khawatir karena tidak ada kabar.
+Suami: Seharusnya aku pinjam telepon bengkel untuk menghubungimu.
+Istri: Kalau keadaan darurat, aku mengerti. Tapi kalau memungkinkan, beri kabar singkat.
+Suami: Aku akan simpan nomor penting di dompet juga.
+Istri: Terima kasih. Aku ingin tahu kamu aman, bukan mengawasi setiap langkahmu.
+
+# 026 — Menentukan batas belanja daring
+Suami: Paket datang lagi. Kamu membeli apa?
+Istri: Peralatan dapur kecil. Yang lama sudah tidak berfungsi.
+Suami: Aku tidak keberatan, cuma kita perlu tahu pengeluaran bulanan.
+Istri: Betul. Aku juga tidak sadar beberapa pesanan kecil kalau digabung jumlahnya lumayan.
+Suami: Bagaimana kalau kita catat belanja daring dalam satu daftar?
+Istri: Boleh. Kita beri jeda sehari sebelum membeli barang yang bukan kebutuhan mendesak.
+Suami: Cara itu bisa membantu mengurangi pembelian impulsif.
+
+# 027 — Menghadapi komentar yang menyakitkan
+Suami: Tadi candaanmu tentang pekerjaanku membuatku tidak nyaman.
+Istri: Aku tidak bermaksud merendahkan. Tapi aku paham kalau terdengar begitu.
+Suami: Aku sedang berusaha memperbaiki keadaan di kantor, jadi topik itu cukup sensitif.
+Istri: Maaf. Aku seharusnya bertanya dulu, bukan menjadikannya bahan bercanda.
+Suami: Terima kasih sudah memahami.
+Istri: Kalau ada hal lain yang membuatmu tidak nyaman, katakan saja.
+Suami: Begitu juga sebaliknya. Kita perlu tahu batas masing-masing.
+
+# 028 — Menyiapkan rumah sebelum bepergian
+Istri: Kita berangkat dua hari lagi. Sudah cek semua yang perlu dimatikan?
+Suami: Kompor dan keran sudah. Aku belum memeriksa stopkontak.
+Istri: Cabut perangkat yang tidak perlu, tapi biarkan kulkas tetap menyala.
+Suami: Aku juga akan meminta tetangga mengambil paket kalau datang.
+Istri: Jangan lupa memberi nomor kontak kita jika ada keadaan darurat.
+Suami: Kita buat daftar pemeriksaan di dekat pintu.
+Istri: Setelah selesai, kita bisa berangkat tanpa terus khawatir.
+
+# 029 — Membahas rencana punya anak tanpa tekanan
+Suami: Tadi ada yang bertanya lagi soal rencana kita punya anak.
+Istri: Aku lelah menjawab pertanyaan yang sama.
+Suami: Aku juga. Menurutku itu keputusan pribadi kita.
+Istri: Aku ingin kita membicarakannya saat berdua, bukan karena orang lain mendesak.
+Suami: Setuju. Kita bisa menjelaskan bahwa kami akan menentukan waktunya sendiri.
+Istri: Dan kita tidak perlu memberi rincian tentang keputusan pribadi kita.
+Suami: Aku akan membantu menjawab kalau pertanyaan itu muncul lagi.
+
+# 030 — Membuat kesepakatan tentang tamu mendadak
+Suami: Sepupuku bilang mungkin mampir sore ini. Katanya sebentar saja.
+Istri: Aku sedang merapikan pekerjaan dan rumah belum siap menerima tamu.
+Suami: Aku belum memastikan dia datang. Mau aku minta dia memberi kabar lebih dulu?
+Istri: Iya. Aku tidak ingin menolak, tapi kita perlu waktu untuk bersiap.
+Suami: Kalau dia sudah dekat, kita bisa bertemu di kedai dekat rumah.
+Istri: Itu pilihan bagus. Kita tetap bisa menyambutnya tanpa mengacaukan jadwal.
+Suami: Lain kali aku akan bertanya kepadamu sebelum menyanggupi.
+
+# 031 — Membicarakan suara saat tidur
+Istri: Kamu tahu kalau kadang mendengkur cukup keras?
+Suami: Serius? Aku tidak pernah sadar.
+Istri: Beberapa malam aku sampai pindah posisi karena sulit tidur.
+Suami: Kalau begitu, aku coba memperhatikan pola tidur dan menjaga kondisi tubuh.
+Istri: Kalau terus mengganggu, mungkin sebaiknya diperiksa.
+Suami: Baik. Aku tidak ingin tidurmu terganggu terus.
+Istri: Kita cari solusi bersama, bukan saling menyalahkan.
+
+# 032 — Mengatur ulang rencana keuangan
+Suami: Tabungan untuk memperbaiki dapur belum bertambah sesuai target.
+Istri: Bulan lalu ada biaya kendaraan yang tidak kita perkirakan.
+Suami: Apa kita tunda renovasinya beberapa bulan?
+Istri: Menurutku iya. Dapur masih bisa dipakai, jadi tidak mendesak.
+Suami: Kita periksa lagi anggaran dan tentukan target baru.
+Istri: Jangan mengambil dari dana darurat hanya supaya rencana awal tidak berubah.
+Suami: Setuju. Lebih baik lambat daripada membuat keuangan kita rapuh.
+
+# 033 — Belajar menerima bantuan
+Istri: Aku sudah memesan jasa bersih-bersih untuk hari Sabtu.
+Suami: Kenapa tidak bilang dulu? Aku bisa membantu membersihkan.
+Istri: Aku tahu, tapi akhir-akhir ini kita sama-sama kelelahan.
+Suami: Aku sempat berpikir kita harus mengerjakan semuanya sendiri.
+Istri: Meminta bantuan bukan berarti kita tidak mampu mengurus rumah.
+Suami: Benar juga. Kita pilih layanan yang sesuai anggaran dan jelaskan bagian yang perlu dibersihkan.
+Istri: Setelah itu kita bisa memakai waktu luang untuk beristirahat.
+
+# 034 — Menyikapi barang pemberian yang tidak disukai
+Suami: Bibi memberiku kemeja, tapi ukurannya terlalu besar.
+Istri: Kamu ingin menukarnya?
+Suami: Aku tidak enak. Beliau memilihnya dengan sungguh-sungguh.
+Istri: Kita bisa berterima kasih dulu, lalu tanyakan apakah toko menyediakan penukaran ukuran.
+Suami: Kalau tidak bisa, mungkin bisa diberikan kepada saudara yang cocok.
+Istri: Yang penting jangan membuat beliau merasa pemberiannya tidak dihargai.
+Suami: Aku akan menyampaikan dengan sopan.
+
+# 035 — Menentukan cara merayakan hari raya
+Istri: Tahun ini keluargaku dan keluargamu sama-sama ingin kita datang pada hari pertama.
+Suami: Kita tidak mungkin berada di dua tempat sekaligus.
+Istri: Tahun lalu kita ke rumah keluargamu lebih dulu.
+Suami: Bagaimana kalau tahun ini kita bergantian, atau membagi kunjungan pada hari berbeda?
+Istri: Kita bicarakan dengan kedua keluarga lebih awal supaya tidak ada yang merasa diabaikan.
+Suami: Aku akan menghubungi keluargaku. Kamu bicara dengan keluargamu?
+Istri: Baik. Kita cari jadwal yang adil dan tidak terlalu melelahkan.
+
+# 036 — Menemukan hobi yang bisa dilakukan bersama
+Suami: Aku melihat kelas memasak akhir pekan. Sepertinya menarik.
+Istri: Kamu ingin ikut?
+Suami: Iya, tapi aku lebih suka kalau kita mencobanya bersama.
+Istri: Aku mau, asal kelasnya untuk pemula. Aku belum pernah membuat roti.
+Suami: Justru itu serunya. Kita belajar dari awal.
+Istri: Cari jadwal yang tidak bentrok dengan kegiatan lain.
+Suami: Aku periksa dulu. Kalau cocok, kita daftar berdua.
+
+# 037 — Menyelesaikan salah paham soal uang tunai
+Istri: Uang di amplop belanja berkurang, padahal aku belum menggunakannya.
+Suami: Aku mengambil sedikit untuk membayar parkir dan lupa bilang.
+Istri: Aku sempat mengira ada pengeluaran yang tidak tercatat.
+Suami: Maaf. Seharusnya aku mencatat atau memberi tahu.
+Istri: Tidak masalah mengambilnya, kita hanya perlu tahu ke mana uang itu pergi.
+Suami: Mulai sekarang aku simpan struk kecil di amplop itu.
+Istri: Aku juga akan mencatat saat mengambil uang untuk kebutuhan rumah.
+
+# 038 — Memberi kabar tentang keputusan besar
+Suami: Aku diminta menjadi koordinator proyek selama enam bulan.
+Istri: Itu tanggung jawab besar. Kamu tertarik menerimanya?
+Suami: Tertarik, tapi jam kerjanya mungkin lebih panjang.
+Istri: Kita perlu membicarakan dampaknya pada waktu di rumah.
+Suami: Aku ingin mengambilnya karena bisa menambah pengalaman.
+Istri: Aku mendukung kalau kamu memang menginginkannya. Kita atur ulang rutinitas bersama.
+Suami: Aku akan minta penjelasan beban kerja sebelum memberi jawaban.
+
+# 039 — Menyimpan kenangan keluarga
+Istri: Foto-foto lama orang tuaku mulai rusak di album.
+Suami: Kita pindai supaya ada salinan digital.
+Istri: Aku ingin menyimpan versi aslinya juga, bukan hanya file.
+Suami: Kita beli album bebas asam dan simpan di tempat kering.
+Istri: Bisa bantu aku mengurutkan berdasarkan tahun?
+Suami: Tentu. Kita mungkin menemukan foto yang belum pernah kita lihat.
+Istri: Aku senang kalau kita bisa merawat kenangan keluarga bersama.
+
+# 040 — Mengakhiri perdebatan dengan kesepakatan
+Suami: Sepertinya tadi kita berputar-putar membahas warna cat ruang tamu.
+Istri: Karena kita sama-sama punya pilihan dan tidak ada yang mau mengalah.
+Suami: Bagaimana kalau kita ambil dua sampel, lalu lihat langsung di dinding?
+Istri: Ide bagus. Warna di layar memang sering berbeda.
+Suami: Kita tidak perlu memutuskan malam ini.
+Istri: Betul. Besok saat cahaya masuk, kita lihat lagi bersama.
+Suami: Aku senang kita menemukan cara, bukan sekadar menentukan siapa yang menang.
+Istri: Rumah ini milik kita berdua. Keputusannya juga sebaiknya begitu.
