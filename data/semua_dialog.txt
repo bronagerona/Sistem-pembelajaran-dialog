@@ -22035,3 +22035,40 @@ Bima: Aku sering buru-buru karena takut waktunya habis.
 Salsa: Coba tandai dulu informasi yang diketahui dan apa yang ditanyakan. Kita latihan beberapa soal tanpa menghitung waktu dulu.
 Bima: Boleh. Aku ingin tahu salahku di mana, bukan cuma melihat angkanya.
 Salsa: Nanti kita cocokkan juga dengan pembahasan dari guru.
+
+
+==============================================================================
+SUMBER: dialog_saudara_alami_joni_batch30.txt
+==============================================================================
+
+# Batch 30 — Percakapan Alami Antar Saudara
+
+# 1 — Adik menjawab ketus
+Mira: Dek, Ibu minta kamu bantu angkat belanjaan. Bisa sekarang?
+Dito: Ya nanti, Kak. Aku juga lagi ada urusan.
+Mira: Aku cuma tanya, bukan menyuruh semuanya ditinggalkan.
+Dito: Dari tadi semua orang minta tolong. Aku belum sempat menyelesaikan tugasku.
+Mira: Kalau begitu bilang baik-baik. Aku nggak tahu kamu sedang dikejar tenggat.
+Dito: Iya, maaf tadi jawabku ketus. Aku tinggal menyelesaikan satu bagian, setelah itu aku bantu.
+Mira: Oke. Aku taruh belanjaannya di dapur dulu supaya nggak menghalangi jalan.
+Dito: Makasih, Kak. Nanti aku yang rapikan.
+
+# 2 — Saling diam setelah bertengkar
+Reno: Kak, makan malamnya sudah di meja. Kamu belum keluar kamar.
+Tari: Aku belum lapar.
+Reno: Kamu masih marah soal tadi siang?
+Tari: Aku kesal karena kamu langsung memakai motorku tanpa bilang. Aku sudah punya janji.
+Reno: Aku kira kamu belum jadi pergi. Harusnya aku tanya dulu.
+Tari: Aku juga tadi membentak. Tapi aku ingin kamu mengerti kenapa aku kesal.
+Reno: Aku paham sekarang. Besok aku antar motornya ke tempatmu dan lain kali aku izin dulu.
+Tari: Ya sudah. Kita makan dulu. Aku nggak mau masalah ini berlarut-larut.
+
+# 3 — Kakak merasa tidak didengar
+Lala: Kamu sudah bicara dengan Ayah soal rencana pindah kamar?
+Fikri: Sudah, tapi Ayah malah menyuruhku mengalah lagi.
+Lala: Kamu merasa selalu diminta mengalah karena aku lebih tua?
+Fikri: Iya. Aku nggak keberatan berbagi, tapi pendapatku seperti nggak pernah ditanya.
+Lala: Aku baru sadar kamu memendam itu. Aku bisa bicara dengan Ayah, tapi sebaiknya kamu juga sampaikan sendiri.
+Fikri: Aku takut nanti dibilang membantah.
+Lala: Kita jelaskan baik-baik. Kamu punya alasan yang masuk akal, bukan sekadar ingin menang.
+Fikri: Kalau kamu ada di situ, mungkin aku lebih berani ngomong.
