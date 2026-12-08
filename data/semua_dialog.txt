@@ -9349,3 +9349,332 @@ Bu Sari: Kadang kalau sudah ramai, kita ikut menambah-nambahkan.
 Bu Rina: Padahal belum tentu yang kita dengar benar.
 Bu Sari: Lain kali kalau mulai begitu, ingatkan aku, ya.
 Bu Rina: Siap. Kita boleh ngobrol dan tertawa, tapi jangan sampai merugikan orang lain.
+
+
+==============================================================================
+SUMBER: dialog_istri_tetangga_ngerumpi_alami_joni_batch13.txt
+==============================================================================
+
+# Korpus percakapan alami bahasa Indonesia untuk pembelajaran Joni
+# Batch 13: 40 percakapan istri dan tetangga yang sedang mengobrol dan bergunjing
+# Fokus: obrolan sehari-hari antaribu, cerita kecil lingkungan, rasa penasaran, humor, dan batas antara bercanda dengan menyebarkan kabar.
+# Setiap percakapan mempertahankan urutan giliran pembicara dan dipisahkan satu baris kosong.
+
+# 001 — Jemuran yang selalu paling cepat kering
+Bu Nita: Bu, jemuran Bu Yayah itu selalu sudah diangkat sebelum jam sembilan.
+Bu Wulan: Iya, padahal matahari baru mulai panas.
+Bu Nita: Aku sampai curiga beliau bangun jam tiga pagi.
+Bu Wulan: Hahaha, mungkin memang rajin. Atau mesin cucinya selesai lebih cepat.
+Bu Nita: Aku yang bangun jam enam saja kadang masih ada baju menumpuk.
+Bu Wulan: Jangan dibandingkan. Rumah orang beda-beda, tenaga juga beda.
+
+# 002 — Suami yang selalu mengantar istri
+Bu Wulan: Tadi aku lihat Pak Dimas mengantar istrinya ke pasar lagi.
+Bu Nita: Hampir setiap pagi, ya. Padahal pasar dekat.
+Bu Wulan: Romantis juga, atau jangan-jangan sekalian cari sarapan.
+Bu Nita: Bisa dua-duanya. Suamiku kalau diajak ke pasar malah pura-pura tidak dengar.
+Bu Wulan: Coba tawari dibelikan bubur kesukaannya. Siapa tahu langsung siap.
+
+# 003 — Kipas angin baru di pos ronda
+Bu Rara: Pos ronda sekarang ada kipas angin baru.
+Bu Nita: Katanya sumbangan dari warga, tapi ada yang bilang cuma satu keluarga yang bayar.
+Bu Rara: Kalau begitu, kenapa tidak ditulis saja nama penyumbangnya?
+Bu Nita: Mungkin mereka tidak ingin disebut-sebut.
+Bu Rara: Yang penting sekarang bapak-bapak tidak kepanasan saat jaga malam.
+Bu Nita: Betul. Daripada sibuk menghitung siapa menyumbang berapa.
+
+# 004 — Ibu yang mendadak ikut senam
+Bu Wulan: Bu Lela sekarang rajin ikut senam pagi, ya?
+Bu Nita: Iya. Dulu dia paling susah diajak keluar rumah.
+Bu Wulan: Katanya karena ada instruktur baru yang masih muda.
+Bu Nita: Hahaha, jangan-jangan itu yang bikin semangat.
+Bu Wulan: Bisa juga karena ingin sehat. Kita jangan asal menggoda.
+Bu Nita: Aku mau ikut minggu depan. Biar ada teman ngobrol juga.
+
+# 005 — Kursi plastik yang berpindah-pindah
+Bu Nita: Kursi plastik di depan rumah Pak Udin kok pindah ke rumah Bu Ramlah?
+Bu Wulan: Mungkin dipinjam untuk acara keluarga.
+Bu Nita: Kemarin kulihat ada juga di rumah Pak RT.
+Bu Wulan: Berarti kursinya keliling kampung.
+Bu Nita: Hahaha, jangan-jangan lebih sering jalan daripada pemiliknya.
+Bu Wulan: Selama dikembalikan, kursi itu sudah jadi aset bersama.
+
+# 006 — Tetangga yang suka memutar lagu lama
+Bu Rara: Setiap sore rumah Bu Yuni memutar lagu tahun delapan puluhan.
+Bu Nita: Aku hafal beberapa lagunya gara-gara sering terdengar.
+Bu Rara: Katanya beliau sedang mengenang masa muda.
+Bu Nita: Aku malah ikut bernyanyi kalau sedang menyapu.
+Bu Rara: Berarti bukan cuma beliau yang menikmati.
+Bu Nita: Iya, asal volumenya jangan sampai satu gang ikut konser.
+
+# 007 — Kacamata hitam saat ke warung
+Bu Wulan: Tadi Bu Rosi ke warung pakai kacamata hitam besar sekali.
+Bu Nita: Aku lihat. Gayanya seperti mau pergi ke bandara.
+Bu Wulan: Padahal cuma beli kecap.
+Bu Nita: Mungkin matanya sensitif terhadap cahaya.
+Bu Wulan: Aku sempat mau menggoda, tapi takut beliau tersinggung.
+Bu Nita: Kalau sudah akrab, bercanda boleh. Tapi jangan sampai menjadikan penampilan orang bahan tertawaan.
+
+# 008 — Belanja bulanan yang datang bertumpuk
+Bu Nita: Tadi kurir menurunkan banyak kardus di rumah Bu Reni.
+Bu Wulan: Mungkin belanja bulanan daring.
+Bu Nita: Aku penasaran apa semuanya barang rumah tangga.
+Bu Wulan: Bisa saja ada stok makanan, popok, atau kebutuhan lain.
+Bu Nita: Kalau aku belanja sebanyak itu, suamiku pasti tanya kapan habisnya.
+Bu Wulan: Hahaha, yang penting anggarannya sudah disiapkan.
+
+# 009 — Pintu rumah yang selalu tertutup
+Bu Rara: Rumah Bu Sinta sekarang pagarnya selalu tertutup rapat.
+Bu Nita: Mungkin beliau ingin lebih aman. Dulu juga pernah ada orang asing masuk gang.
+Bu Rara: Ada yang bilang beliau sedang tidak mau bergaul.
+Bu Nita: Padahal kalau bertemu tetap menyapa.
+Bu Rara: Benar. Jangan menilai keramahan orang dari pagar rumahnya.
+Bu Nita: Aku malah mau pasang kunci tambahan setelah dengar soal orang asing itu.
+
+# 010 — Suara alat musik dari rumah belakang
+Bu Wulan: Semalam terdengar suara gitar dari rumah belakang.
+Bu Nita: Anak Pak Darto sedang belajar, katanya.
+Bu Wulan: Awalnya fals sekali, tapi lama-lama lumayan.
+Bu Nita: Aku sampai hafal lagu yang dia latih.
+Bu Wulan: Ada tetangga yang mengeluh, ya?
+Bu Nita: Belum. Kalau latihannya tidak sampai larut, menurutku masih wajar.
+
+# 011 — Sandal tamu yang tertukar
+Bu Nita: Waktu pengajian kemarin, sandal Bu Ijah tertukar.
+Bu Wulan: Pantas tadi beliau bertanya di grup siapa yang membawa sandal biru.
+Bu Nita: Ada yang bercanda mungkin sandalnya ikut pulang karena nyaman.
+Bu Wulan: Hahaha. Tapi kasihan juga kalau harus mencari-cari.
+Bu Nita: Aku punya sandal yang mirip. Jangan-jangan yang tertukar punyaku.
+Bu Wulan: Coba cek dulu sebelum ikut menuduh sandal orang.
+
+# 012 — Ibu yang sering membawa bekal
+Bu Rara: Bu Murni selalu membawa kotak bekal kalau duduk di taman.
+Bu Nita: Aku kira untuk cucunya, ternyata untuk dirinya sendiri.
+Bu Rara: Katanya supaya tidak jajan sembarangan.
+Bu Nita: Pintar juga. Aku kalau keluar sebentar malah sering beli gorengan.
+Bu Rara: Aku dengar beliau sedang mengatur pola makan.
+Bu Nita: Kalau begitu, jangan kita goda dengan menawarkan gorengan terus.
+
+# 013 — Tetangga yang mengganti nama Wi-Fi
+Bu Wulan: Nama Wi-Fi rumah Pak Reza sekarang lucu sekali.
+Bu Nita: Yang tertulis "JanganNebengLagi" itu?
+Bu Wulan: Iya. Ada yang merasa tersindir.
+Bu Nita: Mungkin sebelumnya banyak yang minta kata sandi.
+Bu Wulan: Aku juga pernah numpang waktu internet rumah mati.
+Bu Nita: Kalau begitu kita jangan ikut tersinggung. Mungkin memang sudah waktunya semua punya sendiri.
+
+# 014 — Kue ulang tahun yang terlalu besar
+Bu Nita: Kue ulang tahun Bu Rika kemarin besar sekali.
+Bu Wulan: Aku lihat fotonya. Sepertinya cukup untuk satu RT.
+Bu Nita: Ada yang bilang berlebihan untuk acara kecil.
+Bu Wulan: Mungkin keluarganya memang suka merayakan.
+Bu Nita: Aku justru senang melihat mereka kompak.
+Bu Wulan: Iya. Selama tidak merepotkan orang lain, biarkan orang menikmati acaranya.
+
+# 015 — Tetangga yang sering salah menyebut nama
+Bu Rara: Bu Tini tadi memanggilku Bu Nani lagi.
+Bu Nita: Hahaha, padahal kalian sudah bertetangga bertahun-tahun.
+Bu Rara: Aku sudah mengingatkan berkali-kali.
+Bu Nita: Mungkin beliau memang susah mengingat nama.
+Bu Rara: Aku tidak marah, cuma lucu saja. Kemarin malah memanggil tukang sayur dengan nama Pak RT.
+Bu Nita: Waduh, semoga tukang sayurnya tidak ikut dipilih jadi ketua RT.
+
+# 016 — Sepeda baru anak tetangga
+Bu Wulan: Anak Bu Sari sekarang punya sepeda baru.
+Bu Nita: Warnanya merah, bagus sekali.
+Bu Wulan: Ada yang bilang terlalu mahal untuk anak kecil.
+Bu Nita: Mungkin hadiah ulang tahun dari kakek-neneknya.
+Bu Wulan: Bisa jadi. Anak itu kelihatan senang sekali.
+Bu Nita: Ya sudah, yang penting sepedanya dipakai dengan aman dan tidak ngebut di gang.
+
+# 017 — Obrolan di depan tukang sayur
+Bu Nita: Tadi ibu-ibu ramai sekali di depan tukang sayur.
+Bu Wulan: Biasanya belanja sayur cuma sebentar, tapi obrolannya bisa satu jam.
+Bu Nita: Aku datang mau beli cabai, pulang-pulang malah tahu jadwal piknik warga.
+Bu Wulan: Hahaha, informasi kampung memang sering beredar di sana.
+Bu Nita: Asal jangan sampai harga cabainya terlupakan.
+Bu Wulan: Betul. Nanti pulang membawa cerita, tapi lupa membawa belanjaan.
+
+# 018 — Tetangga yang mendadak punya kolam ikan
+Bu Rara: Pak Hadi membuat kolam ikan kecil di halaman.
+Bu Nita: Aku lihat. Katanya untuk mengisi waktu luang.
+Bu Rara: Ada yang bilang itu persiapan membuka usaha ikan hias.
+Bu Nita: Belum tentu. Mungkin cuma hobi.
+Bu Rara: Aku ingin melihat ikannya, tapi takut mengganggu.
+Bu Nita: Kalau bertemu, minta izin saja. Biasanya orang senang menunjukkan hasil hobinya.
+
+# 019 — Perubahan jam buka warung
+Bu Wulan: Warung Bu Ema sekarang baru buka jam sembilan.
+Bu Nita: Mungkin beliau sedang mengurus orang tua di rumah.
+Bu Wulan: Ada yang mengira warungnya sepi.
+Bu Nita: Bisa jadi alasannya bukan itu. Kita tidak tahu.
+Bu Wulan: Aku cuma takut datang terlalu pagi dan tokonya masih tutup.
+Bu Nita: Besok kirim pesan dulu kalau perlu membeli sesuatu.
+
+# 020 — Baju seragam yang tidak seragam
+Bu Nita: Waktu kerja bakti, warna kaus warga ternyata macam-macam.
+Bu Wulan: Padahal katanya sudah disepakati warna hijau.
+Bu Nita: Ada yang lupa, ada yang bilang tidak punya.
+Bu Wulan: Yang penting mereka tetap datang membantu.
+Bu Nita: Tapi ada satu orang pakai kaus pesta yang penuh payet.
+Bu Wulan: Hahaha, mungkin salah baca undangan. Setidaknya dia paling mudah ditemukan.
+
+# 021 — Tetangga yang selalu membawa pulang wadah
+Bu Rara: Bu Siska kalau datang membawa wadah sendiri.
+Bu Nita: Bagus dong, tidak perlu pakai plastik sekali pakai.
+Bu Rara: Katanya ada yang menganggap beliau terlalu perhitungan.
+Bu Nita: Padahal bisa jadi beliau sedang mengurangi sampah.
+Bu Rara: Aku jadi ingin meniru.
+Bu Nita: Ayo. Nanti kalau ada makanan berlebih, kita bawa wadah masing-masing.
+
+# 022 — Gosip soal rumah yang akan dijual
+Bu Wulan: Aku dengar rumah pojok mau dijual.
+Bu Nita: Pemiliknya sendiri yang bilang?
+Bu Wulan: Belum. Ada papan kecil yang katanya dipasang kemarin.
+Bu Nita: Kalau begitu mungkin benar, tapi kita belum tahu alasannya.
+Bu Wulan: Aku cuma berharap pembelinya nanti ramah.
+Bu Nita: Kita sambut saja siapa pun yang pindah ke sini.
+
+# 023 — Ibu yang sering menerima telepon
+Bu Nita: Bu Rukmini tadi lama sekali menelepon di teras.
+Bu Wulan: Mungkin bicara dengan anaknya yang merantau.
+Bu Nita: Ada yang bilang beliau sedang ada masalah keluarga.
+Bu Wulan: Bisa saja cuma ngobrol biasa. Jangan menebak dari lamanya telepon.
+Bu Nita: Benar. Aku juga sering telepon adikku sampai lupa waktu.
+Bu Wulan: Nah, berarti kita punya kebiasaan yang sama.
+
+# 024 — Sepatu olahraga di depan rumah
+Bu Rara: Sepatu olahraga Pak Bowo sekarang selalu ada di luar rumah.
+Bu Nita: Beliau mulai rajin lari pagi.
+Bu Rara: Istrinya bilang baru seminggu, tapi semangatnya seperti atlet.
+Bu Nita: Baguslah kalau konsisten.
+Bu Rara: Aku dengar beliau mengajak beberapa bapak ikut.
+Bu Nita: Kalau ada kelompok jalan santai untuk ibu-ibu, kabari aku juga.
+
+# 025 — Tetangga yang punya hobi merajut
+Bu Wulan: Bu Tati membagikan foto hasil rajutannya di grup.
+Bu Nita: Cantik sekali tas kecilnya.
+Bu Wulan: Ada yang bercanda sekarang beliau bisa buka toko.
+Bu Nita: Siapa tahu benar-benar jadi usaha sampingan.
+Bu Wulan: Aku ingin pesan satu, tapi takut merepotkan.
+Bu Nita: Tanya saja apakah beliau menerima pesanan. Itu justru bisa mendukung hobinya.
+
+# 026 — Kucing yang selalu duduk di motor
+Bu Nita: Kucing oren itu selalu tidur di jok motor Pak Anton.
+Bu Wulan: Pantas Pak Anton sering mengelap jok sebelum berangkat.
+Bu Nita: Ada yang bilang kucing itu sengaja memilih motor paling mahal.
+Bu Wulan: Hahaha, mungkin karena joknya hangat.
+Bu Nita: Pemiliknya tidak pernah mengusir.
+Bu Wulan: Berarti mereka sudah punya kesepakatan diam-diam.
+
+# 027 — Tetangga yang tidak pernah ikut foto bersama
+Bu Rara: Setiap acara warga, Bu Yuli selalu menghindar saat foto bersama.
+Bu Nita: Mungkin tidak suka difoto.
+Bu Rara: Ada yang bilang beliau sedang tidak akur dengan panitia.
+Bu Nita: Belum tentu. Aku sendiri kadang tidak suka difoto kalau belum siap.
+Bu Rara: Iya, seharusnya kita tanya dulu sebelum memasukkan orang ke foto.
+Bu Nita: Betul. Tidak semua orang nyaman wajahnya dibagikan ke grup.
+
+# 028 — Suara blender terlalu pagi
+Bu Wulan: Pagi-pagi sekali rumah Bu Nani sudah berisik dengan blender.
+Bu Nita: Mungkin menyiapkan jus untuk anak-anak.
+Bu Wulan: Tetangga sebelah sempat mengeluh.
+Bu Nita: Kalau memang terlalu pagi, bisa disampaikan baik-baik.
+Bu Wulan: Aku tidak enak ikut campur.
+Bu Nita: Tidak perlu ikut memperkeruh. Kalau yang terganggu sudah bicara, beri kesempatan mereka menyelesaikannya.
+
+# 029 — Ibu yang selalu tahu kabar terbaru
+Bu Nita: Bu Reni itu seperti pusat berita satu gang.
+Bu Wulan: Hahaha, dia tahu siapa yang pulang kampung dan siapa yang baru beli kulkas.
+Bu Nita: Kadang informasinya cepat sekali sampai.
+Bu Wulan: Tapi pernah juga salah menyebut hari acara.
+Bu Nita: Nah, itu sebabnya jangan langsung percaya semua kabar.
+Bu Wulan: Kita cek ke sumbernya, apalagi kalau menyangkut hal penting.
+
+# 030 — Perdebatan soal tanaman di batas pagar
+Bu Rara: Tanaman rambat Bu Yati sudah masuk ke pagar rumah sebelah.
+Bu Nita: Pantas kemarin kedua pemilik rumah bicara agak serius.
+Bu Rara: Ada yang bilang mereka sudah lama tidak akur.
+Bu Nita: Bisa jadi baru kali ini membahas tanaman itu.
+Bu Rara: Menurutmu siapa yang harus memangkas?
+Bu Nita: Sebaiknya mereka sepakati langsung. Kita tidak perlu menjadi juri dari teras.
+
+# 031 — Tetangga yang membawa pulang banyak mangga
+Bu Wulan: Bu Ningsih pulang dari rumah saudaranya membawa satu keranjang mangga.
+Bu Nita: Wah, panen dari kebun keluarga mungkin.
+Bu Wulan: Beberapa ibu bertanya kenapa tidak dibagikan.
+Bu Nita: Mungkin mangga itu memang untuk keluarganya.
+Bu Wulan: Aku jadi merasa tidak enak sudah berharap diberi.
+Bu Nita: Hahaha, kalau ingin mangga, beli saja. Jangan sampai hadiah yang belum datang jadi bahan omelan.
+
+# 032 — Kabar tentang anak yang masuk sekolah favorit
+Bu Nita: Katanya anak Bu Rika diterima di sekolah yang diincarnya.
+Bu Wulan: Wah, selamat kalau begitu.
+Bu Nita: Ada yang membicarakan biaya masuknya.
+Bu Wulan: Itu urusan keluarga mereka. Kita cukup ikut senang.
+Bu Nita: Aku ingin bertanya tips persiapannya, anakku tahun depan mendaftar.
+Bu Wulan: Nah, itu pertanyaan yang berguna. Bukan bertanya berapa uang yang dikeluarkan.
+
+# 033 — Tetangga yang tiba-tiba memelihara ayam
+Bu Rara: Kok sekarang terdengar ayam berkokok dari rumah belakang?
+Bu Nita: Pak Karman katanya memelihara dua ekor.
+Bu Rara: Ada yang takut nanti jadi banyak.
+Bu Nita: Mungkin beliau sedang mencoba beternak kecil-kecilan.
+Bu Rara: Kalau baunya mengganggu bagaimana?
+Bu Nita: Kalau sudah ada masalah nyata, bicarakan soal kebersihan dan jarak kandang. Jangan mendahului dengan prasangka.
+
+# 034 — Ibu yang sering berganti gaya rambut
+Bu Wulan: Bu Lusi baru potong rambut lagi.
+Bu Nita: Bulan lalu juga baru dicat cokelat, kan?
+Bu Wulan: Iya. Katanya sedang ingin mencoba gaya baru.
+Bu Nita: Aku suka. Kelihatannya segar.
+Bu Wulan: Ada yang bilang beliau sedang ingin menarik perhatian seseorang.
+Bu Nita: Hahaha, bisa saja cuma ingin tampil beda. Kita jangan membuat cerita dari potongan rambut.
+
+# 035 — Tetangga yang suka meminjam bumbu
+Bu Nita: Bu Ina tadi datang meminjam garam lagi.
+Bu Wulan: Sering juga, ya. Minggu lalu pinjam gula.
+Bu Nita: Aku sempat berpikir beliau tidak pernah belanja bumbu.
+Bu Wulan: Mungkin sedang kehabisan saat memasak. Aku juga pernah begitu.
+Bu Nita: Iya, cuma kalau terlalu sering, sebaiknya sekalian belanja sendiri.
+Bu Wulan: Betul. Tapi tidak perlu mengomel di belakangnya.
+
+# 036 — Grup pesan warga yang terlalu ramai
+Bu Rara: Grup warga semalam sampai ratusan pesan.
+Bu Nita: Gara-gara foto kucing yang masuk pos ronda?
+Bu Rara: Bukan, awalnya soal jadwal fogging, lalu melebar ke cerita lama.
+Bu Nita: Aku sampai melewatkan pengumuman penting.
+Bu Rara: Ada yang saling sindir juga.
+Bu Nita: Mungkin admin perlu mengingatkan supaya grup dipakai sesuai keperluan.
+
+# 037 — Tetangga yang pulang membawa piala
+Bu Wulan: Pak Deni pulang membawa piala besar kemarin.
+Bu Nita: Katanya menang lomba memancing.
+Bu Wulan: Ada yang mengira beliau ikut lomba tingkat kota.
+Bu Nita: Bisa jadi lomba komunitas saja.
+Bu Wulan: Aku ingin tahu ikan apa yang didapat.
+Bu Nita: Tanya saja. Cerita memancing biasanya panjang, siapkan waktu minum teh.
+
+# 038 — Kunjungan mendadak saudara jauh
+Bu Nita: Rumah Bu Yani ramai sejak pagi. Katanya saudara jauh datang tanpa kabar.
+Bu Wulan: Wah, pasti beliau sibuk menyiapkan makanan.
+Bu Nita: Ada yang bilang saudaranya kurang sopan karena datang mendadak.
+Bu Wulan: Mungkin memang kurang nyaman, tapi kita tidak tahu hubungan keluarga mereka.
+Bu Nita: Aku pernah didatangi saudara mendadak juga. Senang, tapi rumah jadi berantakan.
+Bu Wulan: Hahaha, dua perasaan itu bisa datang bersamaan.
+
+# 039 — Cerita yang berubah setelah berpindah mulut
+Bu Rara: Kemarin aku bilang Bu Tami mau ikut bazar, sekarang kabarnya jadi mau pindah rumah.
+Bu Nita: Kok bisa sejauh itu berubahnya?
+Bu Rara: Mungkin ada yang salah dengar, lalu ditambah-tambah.
+Bu Nita: Itu sebabnya kabar dari mulut ke mulut harus hati-hati.
+Bu Rara: Aku akan luruskan di grup kecil yang sudah terlanjur mendengar.
+Bu Nita: Bagus. Jangan malu mengakui kalau informasi yang kita sampaikan keliru.
+
+# 040 — Teh sore dan batas bergunjing
+Bu Wulan: Seru juga ngobrol sore begini. Tadi kita hampir membahas macam-macam orang.
+Bu Nita: Iya, kadang cerita kecil bisa melebar tanpa terasa.
+Bu Wulan: Menurutmu, kapan obrolan berubah jadi gosip yang tidak baik?
+Bu Nita: Kalau kita mulai menebak hal pribadi, menyebarkan kabar yang belum jelas, atau menertawakan kekurangan orang.
+Bu Wulan: Berarti masih boleh cerita soal kejadian lucu, asal tidak mempermalukan orang.
+Bu Nita: Betul. Ayo habiskan teh kita, sebelum suamiku pulang dan bertanya kenapa gelasnya belum dicuci.
