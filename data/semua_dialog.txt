@@ -19612,3 +19612,365 @@ Raka: Sudah gue catat. Gue mau selesaikan beberapa halaman tiap hari.
 Putri: Gue juga mau mengunjungi nenek di luar kota.
 Raka: Asyik. Semoga perjalanan lo lancar.
 Putri: Makasih. Sampai ketemu lagi setelah liburan.
+
+
+==============================================================================
+SUMBER: dialog_murid_sekolah_alami_joni_batch23.txt
+==============================================================================
+
+# Batch 23 — Percakapan Alami Murid-Murid di Sekolah
+
+# 1 — Menentukan giliran presentasi
+Rara: Lo mau jadi orang pertama yang presentasi?
+Dimas: Gue bisa, tapi slide pembuka belum selesai.
+Rara: Bagian gue sudah beres. Kalau lo mau, gue bantu cek urutannya.
+Dimas: Boleh. Gue cuma takut pembukaannya terlalu panjang.
+Rara: Coba jelaskan inti topiknya dalam dua kalimat, baru masuk ke contoh.
+Dimas: Oke, nanti lo kasih tanda kalau gue mulai melebar.
+Rara: Siap. Habis itu giliran gue menjelaskan hasil pengamatan.
+
+# 2 — Penghapus tertinggal di ruang musik
+Fikri: Ada yang lihat penghapus kecil warna hijau?
+Nala: Tadi gue lihat di dekat piano.
+Fikri: Punya gue, kayaknya jatuh waktu latihan.
+Nala: Ruang musik sekarang dikunci. Coba tanya Pak Dedi yang pegang kuncinya.
+Fikri: Gue tunggu beliau selesai mengajar.
+Nala: Kalau ternyata bukan punya lo, serahkan saja ke meja barang temuan.
+Fikri: Iya, gue nggak mau asal ambil barang orang.
+
+# 3 — Memilih buku untuk resensi
+Keira: Lo sudah pilih buku buat tugas resensi?
+Bagas: Baru baca dua bab dari novel yang dipinjamkan perpustakaan.
+Keira: Menarik nggak sejauh ini?
+Bagas: Menarik, tapi bahasanya agak sulit. Gue harus baca pelan-pelan.
+Keira: Justru bisa jadi bahan ulasan. Lo bisa bahas gaya bahasanya juga.
+Bagas: Bener. Gue catat kesan tiap bab biar nggak lupa saat menulis.
+
+# 4 — Antrean panjang di koperasi
+Rizal: Antrean koperasi panjang banget. Gue cuma mau beli sampul buku.
+Tami: Bel istirahat tinggal lima menit.
+Rizal: Kalau nggak keburu, buku gue harus dibungkus besok.
+Tami: Coba tanya penjaga apakah bisa bayar sekarang dan ambil barang setelah jam pelajaran.
+Rizal: Jangan sampai malah mengganggu orang yang antre.
+Tami: Tanya baik-baik saja. Kalau nggak bisa, ya tunggu waktu berikutnya.
+Rizal: Oke, gue coba.
+
+# 5 — Menyusun alat untuk percobaan
+Niko: Gelas ukur yang diminta Bu Sari sudah ada?
+Aurel: Ada dua, tapi satu skalanya sudah pudar.
+Niko: Jangan dipakai untuk mengukur. Hasilnya bisa keliru.
+Aurel: Gue tandai dulu supaya kelompok lain nggak ikut mengambilnya.
+Niko: Kita laporkan ke laboran dan minta alat pengganti.
+Aurel: Sambil menunggu, kita baca lagi prosedur percobaannya.
+Niko: Setuju. Jangan mulai sebelum semua alat aman dipakai.
+
+# 6 — Suara rekaman untuk tugas bahasa
+Caca: Rekaman dialog bahasa Inggris kita banyak suara motor lewat.
+Reno: Tadi kita rekam dekat gerbang, ternyata ramai terus.
+Caca: Mau ulang di ruang kelas kosong?
+Reno: Boleh, asal kita minta izin dulu. Ada kelas yang mungkin sedang ujian.
+Caca: Gue sudah tanya ketua kelas, ruang sebelah kosong sampai jam dua.
+Reno: Bagus. Kali ini ponsel didekatkan ke tengah meja supaya suara kita seimbang.
+Caca: Dan jangan lupa matikan notifikasi.
+
+# 7 — Jadwal latihan paduan suara
+Mira: Latihan paduan suara dipindah ke Kamis, ya?
+Tio: Iya, aula dipakai untuk rapat guru hari Rabu.
+Mira: Kamis gue ada les sampai jam empat.
+Tio: Coba kabari pelatih. Mungkin lo bisa ikut sesi pemanasan lebih awal.
+Mira: Gue nggak mau minta perlakuan khusus kalau jadwalnya memang sudah ditetapkan.
+Tio: Setidaknya kasih tahu dari sekarang, supaya mereka bisa mengatur suara bagian lo.
+Mira: Oke, gue kirim pesan setelah pulang.
+
+# 8 — Salah paham saat permainan
+Adit: Tadi lo marah waktu gue nggak mengoper bola?
+Reno: Bukan marah. Gue kira lo sengaja mengabaikan gue.
+Adit: Gue nggak lihat posisi lo karena tertutup anak-anak lain.
+Reno: Oh, gue terlalu cepat menyimpulkan.
+Adit: Santai. Lain kali panggil nama gue kalau mau minta operan.
+Reno: Siap. Kita lanjut main setelah minum?
+Adit: Ayo, tapi kali ini jangan lupa pemanasan lagi.
+
+# 9 — Mencari sumber untuk tugas sejarah
+Intan: Artikel yang lo kirim itu sumbernya jelas nggak?
+Fauzan: Gue belum periksa penulisnya. Cuma lihat judulnya cocok.
+Intan: Kita jangan langsung pakai. Tanggal terbit dan sumber datanya perlu dicek.
+Fauzan: Gue cari versi dari situs museum atau perpustakaan.
+Intan: Gue bandingkan dengan buku pelajaran. Kalau ada perbedaan, kita catat.
+Fauzan: Bagus. Biar tugas kita bukan cuma menyalin tulisan dari internet.
+
+# 10 — Jadwal latihan teater berbenturan
+Luthfi: Latihan teater hari Jumat bentrok sama jadwal bimbingan matematika gue.
+Sasa: Lo sudah bilang ke sutradara?
+Luthfi: Belum. Takut dikira nggak serius.
+Sasa: Kalau lo diam saja, mereka malah mengira lo sengaja absen.
+Luthfi: Gue bisa datang setelah bimbingan, tapi mungkin terlambat setengah jam.
+Sasa: Jelaskan saja. Kita bisa atur adegan lo dilatih belakangan.
+Luthfi: Oke, gue kabari sekarang.
+
+# 11 — Memperbaiki keran tempat cuci tangan
+Dewi: Keran dekat kelas kita menetes terus.
+Rafi: Tadi gue lihat lantainya sampai licin.
+Dewi: Kita pasang tanda hati-hati dulu?
+Rafi: Iya, lalu lapor petugas sekolah. Jangan coba membongkar kerannya sendiri.
+Dewi: Gue ambil papan peringatan dari ruang kebersihan.
+Rafi: Gue temani lapor ke kantor. Takut ada yang terpeleset sebelum diperbaiki.
+
+# 12 — Teman tidak membawa kacamata
+Seno: Tulisan di papan kelihatan buram banget hari ini.
+Alya: Kacamata lo ketinggalan?
+Seno: Iya, tadi buru-buru berangkat.
+Alya: Mau tukar tempat duduk sementara? Kursi depan kosong.
+Seno: Boleh, tapi gue izin dulu sama guru.
+Alya: Kalau masih susah melihat, jangan dipaksakan. Bilang saja supaya penjelasannya bisa lo ikuti.
+Seno: Makasih, ya.
+
+# 13 — Membuat jadwal belajar menjelang ujian
+Gita: Lo belajar semua mata pelajaran sekaligus malam ini?
+Raka: Rencananya begitu, tapi baru buka buku matematika saja sudah pusing.
+Gita: Mungkin bagi waktunya per mata pelajaran, jangan maraton.
+Raka: Gue paling lemah di kimia. Sepertinya perlu waktu lebih banyak.
+Gita: Sisihkan sesi pendek buat latihan soal, lalu istirahat sebentar.
+Raka: Lo mau belajar bareng hari Sabtu?
+Gita: Bisa. Kita saling tanya, bukan cuma duduk membaca sendiri.
+
+# 14 — Hasil karya tidak dipilih
+Nadia: Poster gue nggak dipilih buat pameran sekolah.
+Vino: Lo kecewa?
+Nadia: Lumayan. Gue sudah mengerjakannya beberapa malam.
+Vino: Juri kasih komentar apa?
+Nadia: Katanya idenya bagus, tapi tulisannya terlalu kecil.
+Vino: Itu masukan yang bisa dipakai buat karya berikutnya.
+Nadia: Iya. Gue tetap mau pajang di kelas kalau wali kelas mengizinkan.
+
+# 15 — Mengatur perjalanan pulang bersama
+Bram: Lo pulang naik angkot yang lewat pasar?
+Yuni: Biasanya, tapi hari ini jalannya ditutup karena ada perbaikan.
+Bram: Gue juga lewat sana. Kita cari rute lain dari halte depan.
+Yuni: Jangan buru-buru naik kendaraan yang nggak jelas trayeknya.
+Bram: Betul. Kita tanya petugas halte atau orang dewasa yang bertugas.
+Yuni: Gue kabari rumah kalau pulangnya mungkin lebih lama.
+Bram: Gue juga. Biar keluarga nggak khawatir.
+
+# 16 — Menyiapkan pameran kelas
+Siska: Meja untuk pameran karya kelas kita kurang satu.
+Doni: Ruang sebelah punya meja lipat, tapi harus minta izin.
+Siska: Gue tanya wali kelas dulu.
+Doni: Pajangannya juga jangan menutupi jalur keluar.
+Siska: Iya, kita ukur jarak antar meja sebelum menata barang.
+Doni: Gue bawa label nama karya. Lo siapkan daftar pembuatnya.
+Siska: Oke, nanti kita cek bersama sebelum pengunjung datang.
+
+# 17 — Menanggapi komentar yang menyakitkan
+Manda: Gue masih kepikiran komentar soal rambut gue tadi.
+Riko: Yang bilang gaya rambut lo aneh itu?
+Manda: Iya. Gue tahu mungkin dia bercanda, tapi rasanya nggak enak.
+Riko: Lo berhak bilang kalau candaan itu bikin lo nggak nyaman.
+Manda: Gue takut suasananya jadi makin canggung.
+Riko: Bisa disampaikan berdua saja, nggak perlu mempermalukan dia di depan kelas.
+Manda: Kayaknya gue akan coba bicara setelah pelajaran.
+
+# 18 — Kertas ujian kurang
+Beni: Kertas jawaban yang dibagikan cuma satu lembar, padahal soalnya banyak.
+Laras: Punya gue juga begitu.
+Beni: Apa kita boleh minta tambahan?
+Laras: Angkat tangan dan tanyakan ke pengawas. Jangan menulis di belakang lembar soal kalau belum diizinkan.
+Beni: Gue tunggu sampai beliau melihat.
+Laras: Tenang saja, waktunya bisa disesuaikan kalau memang kertasnya kurang.
+Beni: Semoga cepat dibereskan.
+
+# 19 — Membuat podcast sekolah
+Tara: Podcast tentang kegiatan sekolah mau direkam kapan?
+Irfan: Sabtu pagi, tapi narasumber dari klub lingkungan cuma bisa Jumat.
+Tara: Kita rekam wawancaranya dulu, lalu bagian pembawa acara menyusul.
+Irfan: Bisa. Tapi pertanyaannya perlu dikirim sebelumnya supaya mereka siap.
+Tara: Gue susun pertanyaan singkat dan terbuka.
+Irfan: Jangan lupa minta izin kalau rekamannya akan dipublikasikan.
+Tara: Pasti. Kita juga minta mereka menyetujui hasil akhir.
+
+# 20 — Kartu pelajar rusak
+Reno: Kartu pelajar gue patah di bagian foto.
+Mila: Masih bisa dipakai buat masuk perpustakaan?
+Reno: Petugas tadi bilang harus diganti karena nomornya mulai terkelupas.
+Mila: Coba tanya tata usaha syarat cetak ulangnya.
+Reno: Katanya perlu foto baru dan formulir.
+Mila: Jangan buang kartu lama dulu, mungkin diminta saat penggantian.
+Reno: Oke, gue simpan di dompet.
+
+# 21 — Menentukan nama tim lomba
+Ari: Nama tim lomba debat kita apa?
+Fina: Jangan yang terlalu panjang. Susah disebut pembawa acara.
+Ari: Bagaimana kalau nama yang ada hubungannya dengan ide dan diskusi?
+Fina: Kedengarannya bagus, tapi kita tanya anggota lain juga.
+Ari: Gue buat tiga pilihan di grup.
+Fina: Sertakan arti tiap nama, biar pemilihannya nggak asal keren.
+Ari: Siap. Nanti kita putuskan bersama.
+
+# 22 — Ketinggalan jadwal pengumpulan
+Nisa: Tugas seni ternyata dikumpulkan hari ini? Gue kira besok.
+Galih: Pengumumannya berubah kemarin setelah jam pulang.
+Nisa: Pantes gue nggak lihat. Karya gue belum diberi lapisan akhir.
+Galih: Coba jelaskan ke guru dan tanyakan apakah boleh menyusulkan.
+Nisa: Gue akan jujur, bukan bilang file-nya hilang.
+Galih: Iya. Lain kali cek pengumuman kelas sebelum pulang.
+Nisa: Gue pasang pengingat juga.
+
+# 23 — Menolong adik kelas tersesat
+Rafi: Anak kelas tujuh itu kelihatan muter-muter dari tadi.
+Citra: Mungkin dia mencari ruang UKS.
+Rafi: Gue tanya, ya. Eh, ternyata dia mau ke ruang konseling.
+Citra: Lokasinya memang agak tersembunyi di lorong belakang.
+Rafi: Kita antar sampai depan, tapi biarkan dia bicara sendiri dengan petugas.
+Citra: Setuju. Jangan tanya masalah pribadinya.
+Rafi: Semoga setelah ini dia hafal jalannya.
+
+# 24 — Memilih lagu untuk acara sekolah
+Miko: Panitia minta kelas kita mengusulkan lagu pembuka.
+Sari: Pilih yang liriknya cocok untuk acara sekolah dan semua umur.
+Miko: Ada usulan lagu yang temponya ceria.
+Sari: Coba dengarkan lirik lengkapnya dulu, jangan cuma bagian reff.
+Miko: Benar juga. Kita perlu memastikan izin penggunaan musiknya juga.
+Sari: Gue cari beberapa pilihan yang sesuai.
+Miko: Nanti kita putar cuplikannya saat rapat kelas.
+
+# 25 — Menghadapi kerja kelompok yang tidak seimbang
+Tika: Dua orang di kelompok kita belum mengerjakan bagiannya.
+Farel: Mereka belum balas pesan sejak kemarin.
+Tika: Gue nggak mau langsung mengadu, tapi tenggatnya dekat.
+Farel: Ajak bicara saat istirahat dan tanyakan kendalanya.
+Tika: Kalau mereka kesulitan, tugasnya bisa dibagi ulang dengan jelas.
+Farel: Tapi semua tetap harus bertanggung jawab atas bagian masing-masing.
+Tika: Setuju. Kita catat kesepakatan supaya nggak rancu lagi.
+
+# 26 — Pintu kelas sulit ditutup
+Jovan: Pintu kelas susah ditutup. Bagian bawahnya seperti tersangkut.
+Ema: Jangan didorong keras-keras. Engselnya bisa rusak.
+Jovan: Gue ganjal dulu supaya nggak menutup sendiri.
+Ema: Lebih baik lapor penjaga sekolah. Jangan utak-atik engselnya.
+Jovan: Gue pasang kertas pemberitahuan di pintu.
+Ema: Pastikan jalur keluar tetap terbuka. Kita tunggu petugas datang.
+
+# 27 — Diskusi tentang kegiatan sosial
+Lia: OSIS mengajak kelas kita ikut bersih-bersih taman kota.
+Daffa: Gue tertarik, tapi belum tahu perlu izin orang tua atau nggak.
+Lia: Pasti ada informasi resmi dari pembina. Kita baca dulu.
+Daffa: Gue juga mau tahu siapa yang mendampingi dan bagaimana transportasinya.
+Lia: Pertanyaan bagus. Jangan daftar sebelum semua detail jelas.
+Daffa: Kalau aman dan jadwalnya cocok, gue ikut.
+Lia: Gue juga. Kegiatan begitu bisa berguna buat lingkungan.
+
+# 28 — Meminjam kalkulator saat latihan
+Oki: Kalkulator lo bisa gue pinjam buat latihan?
+Vera: Bisa, tapi tombol persen kadang macet.
+Oki: Nggak masalah. Gue cuma mau cek hasil hitungan.
+Vera: Jangan ubah pengaturannya, ya. Gue belum tahu cara mengembalikannya.
+Oki: Siap. Ini sudah selesai, makasih.
+Vera: Sama-sama. Kalau mau, besok kita bawa kalkulator masing-masing saat latihan.
+
+# 29 — Membahas rencana setelah lulus
+Dian: Lo sudah punya bayangan mau lanjut ke mana setelah lulus?
+Hafiz: Masih berubah-ubah. Gue tertarik desain, tapi keluarga menyarankan akuntansi.
+Dian: Lo sudah cari tahu mata pelajaran dan kegiatan di dua jurusan itu?
+Hafiz: Baru lihat informasi di internet. Belum ngobrol sama orang yang belajar di sana.
+Dian: Ada kakak kelas yang bisa ditanya. Mungkin dia bisa cerita pengalaman sebenarnya.
+Hafiz: Gue akan coba. Gue juga perlu ngobrol baik-baik sama keluarga.
+Dian: Yang penting keputusan akhirnya sesuai minat dan kemampuan lo.
+
+# 30 — Kucing sekolah masuk kelas
+Mela: Kucing yang biasa di taman masuk kelas lagi.
+Yusuf: Dia tidur di bawah meja guru.
+Mela: Jangan kasih makanan sembarangan. Kita nggak tahu dia punya pantangan atau tidak.
+Yusuf: Gue bisa minta bantuan petugas yang biasa merawatnya.
+Mela: Sementara buka pintu sedikit supaya dia bisa keluar kalau mau.
+Yusuf: Jangan dikejar. Nanti dia malah panik.
+Mela: Betul. Kita lanjut belajar setelah kelas kembali tenang.
+
+# 31 — Membagi peran dalam simulasi sidang
+Nadim: Untuk simulasi sidang, siapa yang mau jadi moderator?
+Prita: Gue bisa, tapi belum pernah memimpin diskusi sebesar itu.
+Nadim: Gue bantu susun urutan bicara dan aturan waktunya.
+Prita: Bagus. Gue juga perlu latihan menghentikan pembicaraan kalau mulai keluar topik.
+Nadim: Kita coba simulasi singkat sepulang sekolah.
+Prita: Ajak dua teman lain jadi peserta, biar terasa seperti suasana sebenarnya.
+Nadim: Oke, gue hubungi mereka.
+
+# 32 — Menyampaikan kritik pada majalah sekolah
+Reno: Artikel gue dikomentari terlalu banyak istilah sulit.
+Ayu: Menurut lo masuk akal?
+Reno: Iya, pembaca kelas lain mungkin nggak paham.
+Ayu: Lo bisa jelaskan istilahnya atau mengganti dengan kata yang lebih sederhana.
+Reno: Gue takut maknanya berubah.
+Ayu: Coba baca keras-keras. Kalau kalimatnya terasa kaku, cari susunan lain.
+Reno: Boleh juga. Gue revisi sebelum dikirim ke editor.
+
+# 33 — Perubahan jadwal upacara
+Fahmi: Upacara besok jadi di lapangan atau di aula?
+Niken: Pengumuman terakhir bilang di aula karena ramalan hujan.
+Fahmi: Grup kelas masih menyebarkan jadwal lama.
+Niken: Kirim foto pengumuman resmi, jangan cuma meneruskan kabar.
+Fahmi: Gue cek papan informasi dulu supaya nggak salah.
+Niken: Bagus. Kalau ada perubahan lagi, wali kelas biasanya memberi tahu.
+Fahmi: Gue tunggu konfirmasi sebelum menyebarkan pesan.
+
+# 34 — Menemukan kesalahan pada laporan
+Sinta: Di laporan kelompok, jumlah peserta tertulis tiga puluh dua, padahal daftar hadir tiga puluh.
+Bram: Wah, berarti tabelnya salah salin.
+Sinta: Gue belum mengubahnya karena mau memastikan dulu.
+Bram: Cocokkan dengan daftar asli dan tanya anggota yang mencatat.
+Sinta: Kalau sudah pasti, kita perbaiki juga bagian kesimpulannya.
+Bram: Iya, jangan cuma mengganti angka tanpa memeriksa dampaknya.
+Sinta: Gue hubungi dia sekarang.
+
+# 35 — Menunggu giliran di UKS
+Aldo: UKS lagi penuh, ya?
+Mira: Ada dua teman yang sedang istirahat karena pusing.
+Aldo: Gue cuma perlu plester untuk lecet kecil.
+Mira: Coba tanya petugas apakah bisa menunggu di luar sebentar.
+Aldo: Gue nggak mau mengganggu yang sedang diperiksa.
+Mira: Kalau lukanya makin sakit, bilang ke petugas. Jangan ditangani sendiri kalau perlu bantuan.
+Aldo: Iya, gue tunggu giliran.
+
+# 36 — Membuat peta jalur evakuasi
+Kiki: Tugas peta evakuasi sekolah ini ternyata harus berdasarkan kondisi nyata.
+Rangga: Kita nggak boleh mengira-ngira letak pintu keluar.
+Kiki: Gue mau keliling mencatat tanda jalur dan titik kumpul.
+Rangga: Minta izin guru dulu, jangan masuk ruang yang dilarang.
+Kiki: Setelah itu kita cocokkan dengan denah resmi sekolah.
+Rangga: Dan tandai jalur yang terhalang barang, supaya bisa dilaporkan.
+Kiki: Oke. Peta ini harus jelas dibaca semua murid.
+
+# 37 — Teman gugup membaca puisi
+Salsa: Besok gue harus baca puisi di depan aula. Rasanya perut gue mulas.
+Dito: Lo sudah latihan dengan suara keras?
+Salsa: Baru dalam hati. Kalau ada orang melihat, gue jadi salah-salah.
+Dito: Coba latihan di depan gue dulu. Gue nggak akan memotong.
+Salsa: Kalau gue lupa satu baris gimana?
+Dito: Berhenti sebentar, tarik napas, lalu lanjut dari bagian yang lo ingat.
+Salsa: Oke. Temani gue latihan waktu istirahat, ya.
+
+# 38 — Membahas barang hilang di kelas
+Rika: Tempat pensil gue nggak ada di laci.
+Tomi: Terakhir lo pakai kapan?
+Rika: Sebelum pelajaran olahraga. Mungkin tertinggal di ruang ganti.
+Tomi: Kita cek ke petugas, jangan masuk ruang ganti kalau sedang dipakai kelas lain.
+Rika: Gue juga akan tanya teman yang satu kelompok olahraga.
+Tomi: Semoga ketemu. Kalau belum, laporkan sebagai barang hilang.
+Rika: Iya, ada kartu nama kecil di dalamnya.
+
+# 39 — Menyiapkan kunjungan narasumber
+Bima: Besok alumni datang untuk berbagi pengalaman. Kita perlu menyiapkan apa?
+Nara: Kursi, mikrofon, dan daftar pertanyaan dari murid.
+Bima: Jangan semua pertanyaan tentang nilai dan pekerjaan saja.
+Nara: Bisa juga tanya cara menghadapi kegagalan atau memilih kegiatan.
+Bima: Kita kumpulkan pertanyaan tanpa nama dulu, supaya yang malu tetap bisa ikut.
+Nara: Ide bagus. Nanti moderator memilih pertanyaan yang paling relevan.
+Bima: Gue urus mikrofon. Lo koordinasi daftar pertanyaannya.
+
+# 40 — Hari pertama memakai kelas baru
+Tari: Kelas baru kita lebih terang, tapi suara dari lapangan kedengaran jelas.
+Iqbal: Jendelanya menghadap langsung ke lapangan olahraga.
+Tari: Gue harap nanti nggak terlalu mengganggu saat ujian.
+Iqbal: Kita lihat dulu beberapa hari. Kalau memang bising, sampaikan ke wali kelas.
+Tari: Meja dekat pintu juga agak sempit buat lewat.
+Iqbal: Besok kita atur posisi tas supaya jalurnya nggak tertutup.
+Tari: Setuju. Jangan sampai ada yang tersandung.
