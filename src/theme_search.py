@@ -33,7 +33,7 @@ THEMES = {
         "concepts": [
             {"kakak", "abang", "mas"}, {"adik", "dek"},
             {"saudara", "saudari", "bersaudara", "kakak adik"},
-            {"bertengkar", "cekcok", "berselisih", "konflik", "bertengkaran"},
+            {"bertengkar", "cekcok", "berselisih", "konflik", "bertengkaran", "diam", "mendiamkan", "tidak bicara", "adu mulut"},
             {"rukun", "akur", "berdamai", "memaafkan"}, {"iri", "cemburu", "pilih kasih"},
         ],
     },
@@ -351,7 +351,12 @@ class ThemeSearch:
             # - selain itu ditolak, meskipun label temanya sama.
             if shared_issues:
                 match_type = "langsung"
-            elif shared_concepts and word_score >= 0.24 and len(content_hits) >= 2:
+            elif shared_concepts and (
+                len(shared_concepts) >= 2 or word_score >= 0.10
+            ):
+                # Parafrasa dapat memakai kosakata berbeda. Dua kelompok
+                # konsep yang sama merupakan bukti isi; satu konsep saja
+                # tetap memerlukan dukungan istilah dengan bobot memadai.
                 match_type = "berkaitan"
             else:
                 continue
