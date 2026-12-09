@@ -80,8 +80,30 @@ class MeaningFrameV2Tests(unittest.TestCase):
     def test_menolak_perintah(self):
         self.assertIsNone(parse_statement("Jangan ganggu aku."))
 
-    def test_menolak_pertanyaan(self):
-        self.assertIsNone(parse_statement("Kamu sedang apa?"))
+    def test_menolak_pertanyaan_dengan_dan_tanpa_tanda_tanya(self):
+        for sentence in (
+            "Kamu sedang apa?",
+            "Kamu lagi apa",
+            "Siapa nama kamu",
+            "Kapan kamu pulang",
+            "Kenapa dia diam",
+            "Berapa harga tiket",
+            "Bagaimana caranya",
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertIsNone(parse_statement(sentence))
+
+    def test_menolak_ungkapan_santai_yang_bukan_pola_pernyataan(self):
+        for sentence in (
+            "Lagi apa",
+            "Makasih ya",
+            "Terima kasih",
+            "Wah keren",
+            "Aduh sakit",
+            "Hehe lucu",
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertIsNone(parse_statement(sentence))
 
     def test_menolak_penanda_berulang(self):
         self.assertIsNone(parse_statement("Aku belum sudah pergi"))
