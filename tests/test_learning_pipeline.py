@@ -1,3 +1,4 @@
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -20,6 +21,50 @@ def load_corpus():
 
 
 class LearningPipelineTests(unittest.TestCase):
+    def test_parser_korpus_inti_mempertahankan_metadata_dan_urutan(self):
+        sample = """# KORPUS INTI JONI
+# FORMAT: 1
+
+# RECORD
+# ID: P000001
+# JENIS: PASANGAN
+# TEMA: Umum
+# SUMBER: pasangan_lama.txt
+# JUDUL: Pasangan pertama
+
+Instruction: Halo.
+Response: Hai.
+
+# RECORD
+# ID: D000001
+# JENIS: PERCAKAPAN
+# TEMA: Keluarga
+# SUMBER: dialog_keluarga.txt
+# JUDUL: Obrolan keluarga
+
+Ibu: Sudah makan?
+Anak: Belum, Bu.
+Ibu: Makan dulu, ya.
+"""
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "korpus_inti_joni.txt"
+            path.write_text(sample, encoding="utf-8")
+            pairs, conversations = parse_core(path)
+
+        self.assertEqual(len(pairs), 1)
+        self.assertEqual(pairs[0]["source_file"], "pasangan_lama.txt")
+        self.assertEqual(len(conversations), 1)
+        self.assertEqual(conversations[0]["theme"], "Keluarga")
+        self.assertEqual(conversations[0]["source_file"], "dialog_keluarga.txt")
+        self.assertEqual(
+            conversations[0]["turns"],
+            [
+                {"speaker": "Ibu", "text": "Sudah makan?"},
+                {"speaker": "Anak", "text": "Belum, Bu."},
+                {"speaker": "Ibu", "text": "Makan dulu, ya."},
+            ],
+        )
+
     def test_seluruh_korpus_dapat_dibaca_dari_satu_sumber(self):
         pairs, conversations = load_corpus()
         self.assertGreaterEqual(len(pairs), 500)
