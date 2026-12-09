@@ -43,22 +43,45 @@ class MeaningFrameV2Tests(unittest.TestCase):
         self.assertEqual(frame.subject, "mereka")
         self.assertEqual(frame.predicate, "bekerja")
 
-    def test_pola_sederhana(self):
+    def test_pola_sederhana_dengan_pronomina(self):
         frame = parse_statement("Mereka bekerja.")
         self.assertEqual(frame.subject, "Mereka")
         self.assertEqual(frame.predicate, "bekerja")
+
+    def test_pronomina_tanpa_penanda(self):
+        for sentence, subject, predicate in (
+            ("Aku lapar.", "Aku", "lapar"),
+            ("Dia sakit.", "Dia", "sakit"),
+            ("Kami pulang.", "Kami", "pulang"),
+        ):
+            with self.subTest(sentence=sentence):
+                frame = parse_statement(sentence)
+                self.assertEqual(frame.subject, subject)
+                self.assertEqual(frame.predicate, predicate)
+
+    def test_subjek_nomina_tanpa_penanda_ditolak(self):
+        for sentence in (
+            "Adik saya sakit.",
+            "Ibu saya memasak.",
+            "Anak tetangga bermain bola.",
+            "Rumah itu besar.",
+            "Hari ini ibu memasak.",
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertIsNone(parse_statement(sentence))
+
+    def test_subjek_multi_kata_dengan_penanda(self):
+        frame = parse_statement("Anak tetangga akan bermain bola.")
+        self.assertEqual(frame.subject, "Anak tetangga")
+        self.assertEqual(frame.aspect, "akan")
+        self.assertEqual(frame.predicate, "bermain")
+        self.assertEqual(frame.complement, "bola")
 
     def test_menolak_perintah(self):
         self.assertIsNone(parse_statement("Jangan ganggu aku."))
 
     def test_menolak_pertanyaan(self):
         self.assertIsNone(parse_statement("Kamu sedang apa?"))
-
-    def test_tidak_mengarang_batas_subjek_multi_kata(self):
-        # Tanpa penanda, parser belum dapat memastikan batas frasa subjek.
-        frame = parse_statement("Adik saya sakit.")
-        self.assertEqual(frame.subject, "Adik")
-        self.assertEqual(frame.predicate, "saya")
 
     def test_menolak_penanda_berulang(self):
         self.assertIsNone(parse_statement("Aku belum sudah pergi"))
