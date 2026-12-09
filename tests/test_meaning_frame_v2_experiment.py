@@ -80,7 +80,82 @@ class MeaningFrameV2Tests(unittest.TestCase):
     def test_menolak_perintah(self):
         self.assertIsNone(parse_statement("Jangan ganggu aku."))
 
+    def test_variasi_pernyataan_sehari_hari(self):
+        cases = (
+            ("Saya sudah makan.", "Saya", "makan", "sudah", "", False),
+            ("Gue nggak ngerti.", "Gue", "ngerti", "", "", True),
+            ("Kita mau ngobrol.", "Kita", "ngobrol", "", "mau", False),
+            ("Anak itu sedang tidur.", "Anak itu", "tidur", "sedang", "", False),
+            ("Adik saya tidak masuk sekolah.", "Adik saya", "masuk", "", "", True),
+            ("Malam ini kami berkumpul.", "kami", "berkumpul", "", "", False),
+            ("Aku sedih banget.", "Aku", "sedih", "", "", False),
+            ("Dia takut.", "Dia", "takut", "", "", False),
+        )
+        for sentence, subject, predicate, aspect, modal, negated in cases:
+            with self.subTest(sentence=sentence):
+                frame = parse_statement(sentence)
+                self.assertIsNotNone(frame)
+                self.assertEqual(frame.subject, subject)
+                self.assertEqual(frame.predicate, predicate)
+                self.assertEqual(frame.aspect, aspect)
+                self.assertEqual(frame.modal, modal)
+                self.assertEqual(frame.negated, negated)
+
+    def test_menolak_perintah_dan_fragmen_umum(self):
+        for sentence in (
+            "Tolong ambilkan air.",
+            "Jangan pergi sekarang.",
+            "Silakan duduk.",
+            "Ayo kita makan.",
+            "Yuk ngobrol.",
+            "Selamat pagi.",
+            "Capek banget.",
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertIsNone(parse_statement(sentence))
+
     def test_menolak_pertanyaan_dengan_dan_tanpa_tanda_tanya(self):
+        for sentence in (
+            "Kamu sedang apa?",
+            "Kamu lagi apa",
+            "Siapa nama kamu",
+            "Apakah kamu sudah makan",
+            "Kapan kamu pulang",
+            "Kenapa dia diam",
+            "Berapa harga tiket",
+            "Bagaimana caranya",
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertIsNone(parse_statement(sentence))
+
+    def test_menolak_ungkapan_santai_yang_bukan_pola_pernyataan(self):
+        for sentence in (
+            "Lagi apa",
+            "Makasih ya",
+            "Terima kasih",
+            "Wah keren",
+            "Aduh sakit",
+            "Hehe lucu",
+        ):
+            with self.subTest(sentence=sentence):
+                self.assertIsNone(parse_statement(sentence))
+
+    def test_menolak_penanda_berulang(self):
+        self.assertIsNone(parse_statement("Aku belum sudah pergi"))
+        self.assertIsNone(parse_statement("Aku tidak nggak pergi"))
+
+    def test_menolak_input_tidak_lengkap(self):
+        self.assertIsNone(parse_statement(""))
+        self.assertIsNone(parse_statement("Aku"))
+
+    def test_menolak_input_bukan_teks(self):
+        with self.assertRaises(TypeError):
+            parse_statement(None)
+
+
+if __name__ == "__main__":
+    unittest.main()
+
         for sentence in (
             "Kamu sedang apa?",
             "Kamu lagi apa",
