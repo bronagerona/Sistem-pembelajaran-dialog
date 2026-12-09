@@ -25,6 +25,39 @@ class LearningPipelineTests(unittest.TestCase):
         ))
 
 
+    def test_batch14_mempertahankan_500_transkrip_unik_dan_lima_variasi(self):
+        conversations = parse_conversations(
+            ROOT / "data/dialog_istri_tetangga_ngerumpi_alami_joni_batch14.txt",
+            "Tetangga",
+        )
+        self.assertEqual(len(conversations), 500)
+
+        transcripts = {
+            tuple(
+                (
+                    turn["speaker"].casefold(),
+                    " ".join(turn["text"].casefold().split()),
+                )
+                for turn in item["turns"]
+            )
+            for item in conversations
+        }
+        self.assertEqual(
+            len(transcripts),
+            500,
+            "Batch 14 tidak boleh memuat transkrip percakapan duplikat.",
+        )
+
+        topics = {}
+        for item in conversations:
+            topic, separator, variation = item["title"].partition(" — ")
+            self.assertTrue(separator, item["title"])
+            topics.setdefault(topic, set()).add(variation)
+
+        self.assertEqual(len(topics), 100)
+        self.assertTrue(all(len(variations) == 5 for variations in topics.values()))
+
+
     def test_batch30_memperluas_tema_yang_sudah_ada(self):
         batches = {
             "dialog_sekolah_alami_joni_batch30.txt": "Sekolah",
