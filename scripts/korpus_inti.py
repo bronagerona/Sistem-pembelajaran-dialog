@@ -31,6 +31,7 @@ def parse_core(path: Path) -> tuple[list[dict], list[dict]]:
     malformed: list[str] = []
 
     for number, chunk in enumerate(chunks[1:], start=1):
+        chunk = chunk.lstrip("\n")
         header, separator, body = chunk.partition("\n\n")
         if not separator:
             malformed.append(f"record {number}: pemisah metadata dan isi tidak ada")
