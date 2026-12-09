@@ -16,7 +16,7 @@ Aturan ini berlaku untuk seluruh perubahan kode, data, eksperimen, pengujian, da
 ## 3. Aturan proses pembelajaran
 - Pembelajaran korpus tidak berjalan otomatis.
 - Workflow pembelajaran dijalankan secara manual dan boleh digunakan kapan pun data valid tersedia; tidak ada batas minimal 5.000 entri.
-- Data sumber tidak boleh dihapus atau ditimpa oleh proses pembentukan indeks.
+- Data sumber tidak boleh dihapus atau ditimpa oleh proses pembentukan indeks.\n- Pensiun sumber lama hanya boleh dilakukan melalui workflow migrasi satu kali yang terpisah, setelah seluruh data digabung, dibaca ulang, dibandingkan dengan sumber, dan tes berhasil; workflow harus membuat pull request untuk ditinjau.\n- Setelah migrasi disetujui, `data/korpus_inti_joni.txt` menjadi satu-satunya sumber korpus; pembentukan indeks hanya membaca berkas ini dan tidak mengubahnya.
 - Percakapan multi-giliran harus mempertahankan urutan pembicara dan seluruh giliran yang valid.
 - Kegagalan validasi harus menghentikan proses penyimpanan hasil belajar.
 

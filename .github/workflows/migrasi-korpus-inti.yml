@@ -1,0 +1,48 @@
+name: Migrasi Korpus Inti Joni
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  migrasi:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil repositori
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tes sebelum migrasi
+        run: python -m unittest discover -s tests -v
+      - name: Gabungkan dan validasi seluruh korpus
+        run: python scripts/migrasi_korpus_inti.py --delete-sources
+      - name: Tes setelah migrasi
+        run: python -m unittest discover -s tests -v
+      - name: Bangun ulang indeks dari korpus inti
+        run: python scripts/belajar_dialog.py --core-input data/korpus_inti_joni.txt
+      - name: Pastikan hanya korpus inti yang tersisa
+        run: |
+          test -f data/korpus_inti_joni.txt
+          test -f data/pengetahuan_dialog.json
+          test -z "$(find data -maxdepth 1 -type f -name '*.txt' ! -name 'korpus_inti_joni.txt' -print -quit)"
+      - name: Buat pull request hasil migrasi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          BRANCH="migrasi-korpus-inti-${GITHUB_RUN_ID}"
+          git checkout -b "$BRANCH"
+          git add -A data
+          git commit -m "Gabungkan seluruh sumber ke korpus inti Joni"
+          git push --set-upstream origin "$BRANCH"
+          gh pr create --base main --head "$BRANCH" \
+            --title "Migrasi seluruh korpus ke satu korpus inti" \
+            --body "Menggabungkan seluruh pasangan Instruction/Response dan percakapan multi-giliran ke data/korpus_inti_joni.txt. Metadata tema, sumber, judul, isi, dan urutan pembicara dipertahankan. Validasi dan tes dijalankan sebelum dan sesudah migrasi. Sumber lama baru dihapus setelah perbandingan isi berhasil."
