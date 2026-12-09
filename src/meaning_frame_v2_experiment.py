@@ -77,7 +77,13 @@ def parse_statement(text: str) -> MeaningFrame | None:
     words = WORD_PATTERN.findall(stripped)
     if len(words) < 2:
         return None
-    if words[0].casefold() in IMPERATIVE_STARTS:
+    folded_words = [word.casefold() for word in words]
+    # Pertanyaan tanpa tanda tanya tetap ditolak dari parser pernyataan.
+    if any(word in QUESTION_WORDS for word in folded_words):
+        return None
+    if folded_words[0] in ASPECTS or folded_words[0] in CASUAL_ONLY_STARTS:
+        return None
+    if folded_words[0] in IMPERATIVE_STARTS:
         return None
 
     words, time_context = _strip_leading_time(words)
