@@ -11,6 +11,10 @@ Indonesia dengan aturan yang sengaja konservatif.
   "Besok", "Hari ini", dan "Malam ini".
 - "Lagi" diterima sebagai penanda aspek percakapan.
 - Kalimat perintah yang diawali "Jangan", "Tolong", atau "Silakan" ditolak.
+- Pertanyaan dengan atau tanpa tanda tanya ditolak, termasuk pola "Kamu lagi apa"
+  dan "Siapa nama kamu".
+- Ungkapan santai yang diawali interjeksi/penanda terbatas seperti "Makasih",
+  "Wah", "Aduh", atau "Hehe" ditolak, bukan dipaksa menjadi kerangka pernyataan.
 - Tanpa penanda gramatikal, kalimat hanya diterima jika subjek awal adalah
   pronomina dari daftar terbatas. Contoh "Mereka bekerja" diterima.
 - Subjek nomina tanpa penanda ditolak, misalnya "Adik saya sakit",
@@ -19,7 +23,7 @@ Indonesia dengan aturan yang sengaja konservatif.
 
 ## Batasan
 
-- Daftar pronomina, keterangan waktu, dan penanda bersifat terbatas.
+- Daftar pronomina, keterangan waktu, penanda pertanyaan, dan ungkapan santai bersifat terbatas.
 - Tokenisasi menghilangkan tanda baca dan belum mengenali kelas kata.
 - Predikat belum diverifikasi sebagai verba atau adjektiva.
 - Penanda yang muncul di dalam frasa lain dapat tetap menimbulkan salah
