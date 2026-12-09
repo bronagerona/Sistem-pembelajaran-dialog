@@ -216,6 +216,7 @@ class ThemeSearch:
         if memory.get("format") != "joni-dialog-memory":
             raise ValueError("Format memori dialog Joni tidak dikenal.")
         self.conversations = memory.get("conversations", [])
+        self.pair_contexts = memory.get("pair_contexts", [])
         self._document_frequency = Counter()
         for conversation in self.conversations:
             tokens = _normalize(self._content(conversation))
@@ -249,6 +250,45 @@ class ThemeSearch:
                 })
         detected.sort(key=lambda item: item["score"], reverse=True)
         return detected
+
+    def search_pair_contexts(self, query: str, limit: int = 5) -> list[dict]:
+        """Cari pasangan lama sebagai konteks pengetahuan, bukan jawaban siap pakai."""
+        tokens = _normalize(query)
+        if not tokens:
+            return []
+        detected = self.detect_themes(query)
+        if not detected:
+            return []
+        best_score = detected[0]["score"]
+        active_themes = {
+            item["theme"] for item in detected
+            if item["score"] >= max(1.5, best_score * 0.75)
+        }
+        query_terms = _root_tokens(query) - _STOPWORDS
+        ranked = []
+        for pair in self.pair_contexts:
+            theme = pair.get("theme", "Umum")
+            if theme not in active_themes:
+                continue
+            content = pair.get("instruction", "") + " " + pair.get("response", "")
+            content_terms = _root_tokens(content)
+            shared = query_terms.intersection(content_terms)
+            if not shared:
+                continue
+            # Pasangan hanya dipaparkan sebagai bahan konteks yang perlu
+            # ditafsirkan bersama percakapan; bukan respons otomatis.
+            score = len(shared) / max(1, len(query_terms))
+            ranked.append({
+                "score": round(score, 6),
+                "theme": theme,
+                "record_id": pair.get("record_id"),
+                "source_file": pair.get("source_file"),
+                "instruction": pair.get("instruction", ""),
+                "response_context": pair.get("response", ""),
+                "use": "konteks_pengetahuan_bukan_jawaban",
+            })
+        ranked.sort(key=lambda item: item["score"], reverse=True)
+        return ranked[:max(1, int(limit))]
 
     def search(self, query: str, limit: int = 5) -> list[dict]:
         tokens = _normalize(query)
