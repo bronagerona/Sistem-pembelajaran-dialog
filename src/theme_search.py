@@ -351,12 +351,10 @@ class ThemeSearch:
             # - selain itu ditolak, meskipun label temanya sama.
             if shared_issues:
                 match_type = "langsung"
-            elif shared_concepts and (
-                len(shared_concepts) >= 2 or word_score >= 0.10
-            ):
-                # Parafrasa dapat memakai kosakata berbeda. Dua kelompok
-                # konsep yang sama merupakan bukti isi; satu konsep saja
-                # tetap memerlukan dukungan istilah dengan bobot memadai.
+            elif shared_concepts and len(content_hits) >= 2 and word_score >= 0.10:
+                # Konsep membantu menemukan parafrasa, tetapi tidak cukup
+                # sendirian: tetap harus ada sedikitnya dua istilah isi
+                # yang cocok agar hasil satu-tema tidak menjadi positif palsu.
                 match_type = "berkaitan"
             else:
                 continue
