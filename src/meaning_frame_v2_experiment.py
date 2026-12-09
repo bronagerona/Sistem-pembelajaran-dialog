@@ -14,6 +14,11 @@ ASPECTS = {"sudah", "sedang", "lagi", "akan", "belum"}
 NEGATIONS = {"tidak", "tak", "nggak", "enggak", "gak"}
 MODALS = {"bisa", "dapat", "ingin", "mau", "harus", "boleh", "perlu"}
 IMPERATIVE_STARTS = {"jangan", "tolong", "silakan"}
+# Tanpa penanda, batas subjek hanya diterima untuk pronomina yang eksplisit.
+PRONOUN_SUBJECTS = {
+    "aku", "saya", "gue", "gua", "kamu", "engkau", "anda",
+    "dia", "ia", "beliau", "kami", "kita", "mereka", "kalian", "lo",
+}
 LEADING_TIME = {
     ("besok",), ("kemarin",), ("tadi",), ("nanti",), ("sekarang",),
     ("barusan",), ("hari", "ini"), ("malam", "ini"),
@@ -23,7 +28,7 @@ NON_PREDICATE_STARTS = {
     "dan", "atau", "tetapi", "karena", "kalau", "bahwa",
     "yang", "di", "ke", "dari", "untuk", "dengan",
 }
-WORD_PATTERN = re.compile(r"[^\W\d_]+", re.UNICODE)
+WORD_PATTERN = re.compile(r"[^\\W\\d_]+", re.UNICODE)
 
 
 @dataclass(frozen=True)
@@ -51,9 +56,9 @@ def _strip_leading_time(words: list[str]) -> tuple[list[str], str]:
 def parse_statement(text: str) -> MeaningFrame | None:
     """Urai pola pernyataan terbatas; kembalikan None jika batas unsur kabur.
 
-    Subjek multi-kata hanya diterima bila diikuti penanda aspek, negasi,
-    atau modal yang dikenali. Tanpa penanda, hanya pola dua token yang
-    didukung. Keterangan waktu awal dibatasi pada daftar eksplisit.
+    Subjek multi-kata diterima jika diikuti penanda aspek, negasi, atau
+    modal yang dikenali. Tanpa penanda, hanya pronomina eksplisit yang
+    diterima sebagai subjek; subjek nomina ditolak karena batasnya ambigu.
     """
     if not isinstance(text, str):
         raise TypeError("text harus berupa teks.")
@@ -84,8 +89,7 @@ def parse_statement(text: str) -> MeaningFrame | None:
     negated = False
 
     if marker_index is None:
-        # Tanpa penanda, batas subjek multi-kata tidak dapat dipastikan.
-        if len(words) < 2:
+        if words[0].casefold() not in PRONOUN_SUBJECTS:
             return None
         subject = words[0]
         predicate_index = 1
