@@ -22,6 +22,15 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertTrue(result)
         self.assertEqual(result[0]["theme"], "Saudara")
 
+    def test_frasa_konsep_kakak_adik_memerlukan_kedua_unsur(self):
+        from src.theme_search import THEMES, _concepts_for, _normalize
+
+        satu_kata = _concepts_for(_normalize("Adik latihan sepak bola"), THEMES["Saudara"])
+        frasa_lengkap = _concepts_for(_normalize("Kakak dan adik"), THEMES["Saudara"])
+
+        self.assertNotIn(2, satu_kata)
+        self.assertIn(2, frasa_lengkap)
+
     def test_mengenali_tema_perdagangan(self):
         search = self.make_search([])
         result = search.detect_themes("Di mana saya bisa membeli sayuran dengan harga murah?")
