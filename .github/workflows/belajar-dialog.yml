@@ -21,7 +21,7 @@ jobs:
           test -f data/korpus_inti_joni.txt
           python -m unittest discover -s tests -v
       - name: Bangun memori dari satu korpus inti
-        run: python scripts/belajar_dialog.py --core-input data/korpus_inti_joni.txt
+        run: PYTHONPATH=. python scripts/belajar_dialog.py --core-input data/korpus_inti_joni.txt
       - name: Tes hasil pembelajaran
         run: python -m unittest discover -s tests -v
       - name: Simpan hasil belajar
