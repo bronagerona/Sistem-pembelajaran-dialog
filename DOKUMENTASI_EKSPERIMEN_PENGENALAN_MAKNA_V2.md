@@ -12,7 +12,11 @@ Indonesia dengan aturan yang sengaja konservatif.
 - "Lagi" diterima sebagai penanda aspek setelah subjek, misalnya "Aku lagi belajar".
 - Kalimat perintah yang diawali "Jangan", "Tolong", atau "Silakan" ditolak.
 - Pertanyaan dengan atau tanpa tanda tanya ditolak, termasuk "Kamu lagi apa",
-  "Siapa nama kamu", dan "Berapa harga tiket".
+  "Siapa nama kamu", "Apakah kamu sudah makan", dan "Berapa harga tiket".
+- Variasi pernyataan sehari-hari dan pernyataan emosi sederhana ikut diuji,
+  misalnya "Gue nggak ngerti", "Anak itu sedang tidur", dan "Aku sedih banget".
+- Perintah dan fragmen umum seperti "Tolong ambilkan air", "Ayo kita makan",
+  dan "Capek banget" harus ditolak oleh parser pernyataan.
 - Ungkapan santai terbatas seperti "Makasih ya", "Wah keren", "Aduh sakit",
   dan "Hehe lucu" ditolak jika tidak cocok dengan pola pernyataan.
 - Tanpa penanda gramatikal, kalimat hanya diterima jika subjek awal adalah
