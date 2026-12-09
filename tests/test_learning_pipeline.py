@@ -1,3 +1,4 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -5,6 +6,7 @@ from pathlib import Path
 from scripts.belajar_dialog import build_index, parse_conversations, parse_pairs
 from scripts.korpus_inti import parse_core
 from scripts.migrasi_korpus_inti import CONVERSATION_SOURCES
+from src.theme_search import ThemeSearch
 
 ROOT = Path(__file__).resolve().parents[1]
 CORE = ROOT / "data/korpus_inti_joni.txt"
@@ -129,6 +131,33 @@ Ibu: Makan dulu, ya.
         self.assertNotIn("idf", memory)
         self.assertNotIn("examples", memory)
         self.assertNotIn("bm25", memory["method"].casefold())
+
+    def test_pasangan_lama_disimpan_dan_dicari_hanya_sebagai_konteks(self):
+        pairs = [{
+            "instruction": "Tetangga memutar musik keras malam hari",
+            "response": "Warga membicarakan suara musik yang mengganggu",
+            "theme": "Tetangga",
+            "source_file": "pasangan_lama.txt",
+            "record_id": "P000001",
+        }]
+        memory = build_index(pairs, [])
+        self.assertEqual(len(memory["pair_contexts"]), 1)
+        self.assertEqual(
+            memory["pair_contexts"][0]["use"],
+            "konteks_pengetahuan_bukan_jawaban",
+        )
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "memory.json"
+            path.write_text(json.dumps(memory, ensure_ascii=False), encoding="utf-8")
+            search = ThemeSearch(path)
+            results = search.search_pair_contexts(
+                "Bagaimana menghadapi tetangga yang musiknya keras malam hari?"
+            )
+        self.assertTrue(results)
+        self.assertEqual(results[0]["record_id"], "P000001")
+        self.assertEqual(results[0]["use"], "konteks_pengetahuan_bukan_jawaban")
+        self.assertIn("response_context", results[0])
+        self.assertNotIn("answer", results[0])
 
     def test_memori_tidak_mengubah_urutan_giliran(self):
         conversations = [{
