@@ -2,61 +2,51 @@ import unittest
 from pathlib import Path
 
 from scripts.belajar_dialog import build_index, parse_conversations, parse_pairs
+from scripts.korpus_inti import parse_core
+from scripts.migrasi_korpus_inti import CONVERSATION_SOURCES
 
 ROOT = Path(__file__).resolve().parents[1]
+CORE = ROOT / "data/korpus_inti_joni.txt"
+
+
+def load_corpus():
+    if CORE.exists():
+        return parse_core(CORE)
+    pairs = parse_pairs(ROOT / "data/dialog_alami_joni_500.txt")
+    conversations = []
+    for filename, theme in CONVERSATION_SOURCES.items():
+        conversations.extend(parse_conversations(ROOT / "data" / filename, theme))
+    return pairs, conversations
 
 
 class LearningPipelineTests(unittest.TestCase):
-    def test_korpus_pasangan_dan_percakapan_dapat_dibaca(self):
-        pairs = parse_pairs(ROOT / "data/dialog_alami_joni_500.txt")
-        conversations = parse_conversations(
-            ROOT / "data/dialog_keluarga_alami_joni_batch6.txt"
-        )
+    def test_seluruh_korpus_dapat_dibaca_dari_satu_sumber(self):
+        pairs, conversations = load_corpus()
         self.assertGreaterEqual(len(pairs), 500)
         self.assertGreater(len(conversations), 0)
         self.assertTrue(all(len(item["turns"]) >= 2 for item in conversations))
-        themed = parse_conversations(
-            ROOT / "data/dialog_keluarga_alami_joni_batch6.txt", "Keluarga"
-        )
-        self.assertTrue(all(item["theme"] == "Keluarga" for item in themed))
-        self.assertTrue(all(
-            item["source_file"] == "dialog_keluarga_alami_joni_batch6.txt"
-            for item in themed
-        ))
-
+        self.assertTrue(all(item.get("source_file") for item in conversations))
 
     def test_batch14_mempertahankan_500_transkrip_unik_dan_lima_variasi(self):
-        conversations = parse_conversations(
-            ROOT / "data/dialog_istri_tetangga_ngerumpi_alami_joni_batch14.txt",
-            "Tetangga",
-        )
+        _, all_conversations = load_corpus()
+        conversations = [
+            item for item in all_conversations
+            if item["source_file"] == "dialog_istri_tetangga_ngerumpi_alami_joni_batch14.txt"
+        ]
         self.assertEqual(len(conversations), 500)
-
         transcripts = {
-            tuple(
-                (
-                    turn["speaker"].casefold(),
-                    " ".join(turn["text"].casefold().split()),
-                )
-                for turn in item["turns"]
-            )
+            tuple((turn["speaker"].casefold(), " ".join(turn["text"].casefold().split()))
+                  for turn in item["turns"])
             for item in conversations
         }
-        self.assertEqual(
-            len(transcripts),
-            500,
-            "Batch 14 tidak boleh memuat transkrip percakapan duplikat.",
-        )
-
+        self.assertEqual(len(transcripts), 500)
         topics = {}
         for item in conversations:
             topic, separator, variation = item["title"].partition(" — ")
             self.assertTrue(separator, item["title"])
             topics.setdefault(topic, set()).add(variation)
-
         self.assertEqual(len(topics), 100)
         self.assertTrue(all(len(variations) == 5 for variations in topics.values()))
-
 
     def test_batch30_memperluas_tema_yang_sudah_ada(self):
         batches = {
@@ -67,12 +57,12 @@ class LearningPipelineTests(unittest.TestCase):
             "dialog_perdagangan_alami_joni_batch30.txt": "Perdagangan",
             "dialog_umum_alami_joni_batch30.txt": "Umum",
         }
+        _, all_conversations = load_corpus()
         total = 0
         for filename, theme in batches.items():
-            conversations = parse_conversations(ROOT / "data" / filename, theme)
+            conversations = [x for x in all_conversations if x["source_file"] == filename]
             self.assertEqual(len(conversations), 3, filename)
             self.assertTrue(all(item["theme"] == theme for item in conversations))
-            self.assertTrue(all(item["source_file"] == filename for item in conversations))
             self.assertTrue(all(len(item["turns"]) >= 6 for item in conversations))
             total += len(conversations)
         self.assertEqual(total, 18)
@@ -80,9 +70,7 @@ class LearningPipelineTests(unittest.TestCase):
     def test_memori_hanya_membangun_konteks_percakapan_tema(self):
         pairs = [{"instruction": "Aku lapar", "response": "Sudah makan?"}]
         conversations = [{
-            "id": 1,
-            "title": "Makan malam",
-            "theme": "Keluarga",
+            "id": 1, "title": "Makan malam", "theme": "Keluarga",
             "turns": [
                 {"speaker": "Ibu", "text": "Makan malam sudah siap."},
                 {"speaker": "Anak", "text": "Aku lapar."},
@@ -99,9 +87,7 @@ class LearningPipelineTests(unittest.TestCase):
 
     def test_memori_tidak_mengubah_urutan_giliran(self):
         conversations = [{
-            "id": 1,
-            "title": "Obrolan",
-            "theme": "Umum",
+            "id": 1, "title": "Obrolan", "theme": "Umum",
             "turns": [
                 {"speaker": "A", "text": "Halo."},
                 {"speaker": "B", "text": "Hai."},
