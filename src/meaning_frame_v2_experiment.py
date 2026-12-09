@@ -23,7 +23,7 @@ NON_PREDICATE_STARTS = {
     "dan", "atau", "tetapi", "karena", "kalau", "bahwa",
     "yang", "di", "ke", "dari", "untuk", "dengan",
 }
-WORD_PATTERN = re.compile(r"[^\\W\\d_]+", re.UNICODE)
+WORD_PATTERN = re.compile(r"[^\W\d_]+", re.UNICODE)
 
 
 @dataclass(frozen=True)
