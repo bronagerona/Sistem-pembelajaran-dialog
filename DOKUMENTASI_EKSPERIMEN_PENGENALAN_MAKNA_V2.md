@@ -9,29 +9,27 @@ Indonesia dengan aturan yang sengaja konservatif.
   yang dikenali.
 - Keterangan waktu awal dikenali dari daftar eksplisit, misalnya
   "Besok", "Hari ini", dan "Malam ini".
-- "Lagi" diterima sebagai penanda aspek percakapan.
+- "Lagi" diterima sebagai penanda aspek setelah subjek, misalnya "Aku lagi belajar".
 - Kalimat perintah yang diawali "Jangan", "Tolong", atau "Silakan" ditolak.
-- Pertanyaan dengan atau tanpa tanda tanya ditolak, termasuk pola "Kamu lagi apa"
-  dan "Siapa nama kamu".
-- Ungkapan santai yang diawali interjeksi/penanda terbatas seperti "Makasih",
-  "Wah", "Aduh", atau "Hehe" ditolak, bukan dipaksa menjadi kerangka pernyataan.
+- Pertanyaan dengan atau tanpa tanda tanya ditolak, termasuk "Kamu lagi apa",
+  "Siapa nama kamu", dan "Berapa harga tiket".
+- Ungkapan santai terbatas seperti "Makasih ya", "Wah keren", "Aduh sakit",
+  dan "Hehe lucu" ditolak jika tidak cocok dengan pola pernyataan.
 - Tanpa penanda gramatikal, kalimat hanya diterima jika subjek awal adalah
   pronomina dari daftar terbatas. Contoh "Mereka bekerja" diterima.
 - Subjek nomina tanpa penanda ditolak, misalnya "Adik saya sakit",
-  "Ibu saya memasak", dan "Anak tetangga bermain bola". Parser tidak
-  menebak batas subjek dan predikat pada pola tersebut.
+  "Ibu saya memasak", dan "Anak tetangga bermain bola".
 
 ## Batasan
 
-- Daftar pronomina, keterangan waktu, penanda pertanyaan, dan ungkapan santai bersifat terbatas.
+- Daftar pronomina, keterangan waktu, kata tanya, dan ungkapan santai terbatas.
+- Penolakan setiap kata tanya di dalam kalimat dapat menolak pernyataan yang
+  memuat klausa tanya tidak langsung.
 - Tokenisasi menghilangkan tanda baca dan belum mengenali kelas kata.
 - Predikat belum diverifikasi sebagai verba atau adjektiva.
-- Penanda yang muncul di dalam frasa lain dapat tetap menimbulkan salah
-  analisis; ini bukan parser bahasa Indonesia umum.
 - `complement` hanya sisa token setelah predikat, belum diklasifikasikan
   sebagai objek atau keterangan.
-- Parser tidak membaca korpus, tidak mencari konteks, dan tidak membuat
-  jawaban.
+- Parser tidak membaca korpus, tidak mencari konteks, dan tidak membuat jawaban.
 
 Eksperimen ini berdiri sendiri. Ia tidak mengubah mesin pencarian tema,
 penghubung konteks Joni, korpus inti, atau mesin utama. Kelulusan tes hanya
