@@ -33,7 +33,7 @@ THEMES = {
         "concepts": [
             {"kakak", "abang", "mas"}, {"adik", "dek"},
             {"saudara", "saudari", "bersaudara", "kakak adik"},
-            {"bertengkar", "cekcok", "berselisih", "konflik", "bertengkaran"},
+            {"bertengkar", "cekcok", "berselisih", "konflik", "bertengkaran", "diam", "mendiamkan", "tidak bicara", "adu mulut"},
             {"rukun", "akur", "berdamai", "memaafkan"}, {"iri", "cemburu", "pilih kasih"},
         ],
     },
@@ -185,13 +185,14 @@ def _phrase_tokens(phrase: str) -> set[str]:
 
 
 def _concepts_for(tokens: set[str], theme_data: dict) -> set[int]:
+    """Cocokkan sinonim; frasa majemuk harus hadir dengan seluruh unsurnya."""
     found = set()
     for index, group in enumerate(theme_data["concepts"]):
-        group_tokens = set()
         for phrase in group:
-            group_tokens.update(_normalize(phrase))
-        if tokens.intersection(group_tokens):
-            found.add(index)
+            phrase_tokens = _normalize(phrase)
+            if phrase_tokens and phrase_tokens.issubset(tokens):
+                found.add(index)
+                break
     return found
 
 
@@ -351,7 +352,10 @@ class ThemeSearch:
             # - selain itu ditolak, meskipun label temanya sama.
             if shared_issues:
                 match_type = "langsung"
-            elif shared_concepts and word_score >= 0.24 and len(content_hits) >= 2:
+            elif shared_concepts and len(content_hits) >= 2 and word_score >= 0.10:
+                # Konsep membantu menemukan parafrasa, tetapi tidak cukup
+                # sendirian: tetap harus ada sedikitnya dua istilah isi
+                # yang cocok agar hasil satu-tema tidak menjadi positif palsu.
                 match_type = "berkaitan"
             else:
                 continue

@@ -22,6 +22,15 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertTrue(result)
         self.assertEqual(result[0]["theme"], "Saudara")
 
+    def test_frasa_konsep_kakak_adik_memerlukan_kedua_unsur(self):
+        from src.theme_search import THEMES, _concepts_for, _normalize
+
+        satu_kata = _concepts_for(_normalize("Adik latihan sepak bola"), THEMES["Saudara"])
+        frasa_lengkap = _concepts_for(_normalize("Kakak dan adik"), THEMES["Saudara"])
+
+        self.assertNotIn(2, satu_kata)
+        self.assertIn(2, frasa_lengkap)
+
     def test_mengenali_tema_perdagangan(self):
         search = self.make_search([])
         result = search.detect_themes("Di mana saya bisa membeli sayuran dengan harga murah?")
@@ -258,6 +267,49 @@ class ThemeSearchTests(unittest.TestCase):
         self.assertEqual(results[0]["title"], "Mencari waktu bersama di akhir pekan")
         self.assertEqual(results[0]["match_type"], "langsung")
         self.assertIn("waktu_anak_pekerjaan", results[0]["matched_issues"])
+
+
+    def test_parafrasa_diam_setelah_adu_mulut_ditemukan_melalui_konsep(self):
+        search = self.make_search([
+            {"id": 1, "title": "Pulang setelah bertengkar", "theme": "Saudara",
+             "turns": [{"speaker": "A", "text": "Kakak dan adik masih saling diam sejak kemarin."},
+                       {"speaker": "B", "text": "Mereka akhirnya membicarakan penyebab adu mulut itu."}]},
+        ])
+        results = search.search("Kakak dan adik masih saling diam sejak adu mulut kemarin")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Pulang setelah bertengkar")
+        self.assertEqual(results[0]["match_type"], "berkaitan")
+
+    def test_dua_konsep_serupa_dapat_mengatasi_perbedaan_kosakata(self):
+        search = self.make_search([
+            {"id": 1, "title": "Suara musik terlalu keras", "theme": "Tetangga",
+             "turns": [{"speaker": "A", "text": "Musik dari rumah sebelah terdengar sampai larut malam."},
+                       {"speaker": "B", "text": "Coba sampaikan baik-baik agar volumenya dikecilkan."}]},
+        ])
+        results = search.search("Suara dari rumah sebelah mengusik ketenangan warga pada malam hari")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Suara musik terlalu keras")
+        self.assertEqual(results[0]["match_type"], "berkaitan")
+
+    def test_satu_konsep_tetap_memerlukan_bukti_istilah(self):
+        search = self.make_search([
+            {"id": 1, "title": "Memilih topik skripsi", "theme": "Kampus",
+             "turns": [{"speaker": "A", "text": "Mahasiswa sedang mencari topik skripsi."},
+                       {"speaker": "B", "text": "Pilih penelitian yang menarik."}]},
+        ])
+        results = search.search("Mahasiswa mencari gagasan untuk penelitian akhir")
+        self.assertTrue(results)
+        self.assertEqual(results[0]["title"], "Memilih topik skripsi")
+        self.assertEqual(results[0]["match_type"], "berkaitan")
+
+    def test_tema_sama_tanpa_kecocokan_konsep_tetap_ditolak(self):
+        search = self.make_search([
+            {"id": 1, "title": "Pengumuman lomba sains", "theme": "Sekolah",
+             "turns": [{"speaker": "A", "text": "Sekolah mengadakan lomba sains."},
+                       {"speaker": "B", "text": "Murid mendaftar sebelum Jumat."}]},
+        ])
+        results = search.search("Siswa merasa cemas saat menghadapi tes di kelas")
+        self.assertEqual(results, [])
 
 if __name__ == "__main__":
     unittest.main()

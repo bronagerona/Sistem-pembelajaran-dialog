@@ -55,7 +55,9 @@ def diagnose(engine, case):
             reason = "ditolak_gerbang_masalah_spesifik"
         elif not content_hits and not shared_concepts and not shared_issues:
             reason = "tidak_ada_bukti_kata_konsep_atau_masalah"
-        elif not shared_issues and not (shared_concepts and word_score >= 0.24):
+        elif not shared_issues and not (
+            shared_concepts and len(content_hits) >= 2 and word_score >= 0.10
+        ):
             reason = "bukti_berkaitan_di_bawah_ambang"
         else:
             reason = "seharusnya_lolos"
