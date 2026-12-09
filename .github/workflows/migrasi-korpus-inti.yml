@@ -26,7 +26,7 @@ jobs:
       - name: Tes setelah migrasi
         run: python -m unittest discover -s tests -v
       - name: Bangun ulang indeks dari korpus inti
-        run: python scripts/belajar_dialog.py --core-input data/korpus_inti_joni.txt
+        run: PYTHONPATH=. python scripts/belajar_dialog.py --core-input data/korpus_inti_joni.txt
       - name: Pastikan hanya korpus inti yang tersisa
         run: |
           test -f data/korpus_inti_joni.txt
