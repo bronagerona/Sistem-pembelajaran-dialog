@@ -15,7 +15,7 @@ NEGATIONS = {"tidak", "tak", "nggak", "enggak", "gak"}
 MODALS = {"bisa", "dapat", "ingin", "mau", "harus", "boleh", "perlu"}
 IMPERATIVE_STARTS = {"jangan", "tolong", "silakan"}
 QUESTION_WORDS = {
-    "apa", "siapa", "kapan", "dimana", "kemana", "kenapa",
+    "apa", "apakah", "siapa", "kapan", "dimana", "kemana", "kenapa",
     "mengapa", "bagaimana", "berapa",
 }
 CASUAL_ONLY_STARTS = {
