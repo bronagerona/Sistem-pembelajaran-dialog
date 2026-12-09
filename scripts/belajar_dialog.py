@@ -110,6 +110,19 @@ def build_index(pairs: list[dict], conversations: list[dict] | None = None) -> d
             "conversation_turns": sum(len(item["turns"]) for item in full_conversations),
         },
         "conversations": full_conversations,
+        # Pasangan disimpan sebagai konteks pengetahuan; mesin tidak
+        # mengeluarkan kolom response sebagai jawaban siap pakai.
+        "pair_contexts": [
+            {
+                "record_id": item.get("record_id"),
+                "theme": item.get("theme", "Umum"),
+                "source_file": item.get("source_file", ""),
+                "instruction": item["instruction"],
+                "response": item["response"],
+                "use": "konteks_pengetahuan_bukan_jawaban",
+            }
+            for item in pairs
+        ],
     }
 
 
