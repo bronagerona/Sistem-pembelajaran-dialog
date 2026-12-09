@@ -26,7 +26,7 @@ class JoniContextProviderTests(unittest.TestCase):
                 "title": "Musik tetangga pada malam hari",
                 "theme": "Tetangga",
                 "turns": [
-                    {"speaker": "A", "text": "Tetangga memutar musik keras malam hari."},
+                    {"speaker": "A", "text": "Tetangga berisik malam hari karena suara musik terlalu keras."},
                     {"speaker": "B", "text": "Sebaiknya bicarakan baik-baik agar volumenya dikurangi."},
                 ],
             }],
