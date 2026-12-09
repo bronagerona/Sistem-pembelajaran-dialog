@@ -22,7 +22,7 @@ jobs:
       - name: Tes sebelum migrasi
         run: python -m unittest discover -s tests -v
       - name: Gabungkan dan validasi seluruh korpus
-        run: python scripts/migrasi_korpus_inti.py --delete-sources
+        run: PYTHONPATH=. python scripts/migrasi_korpus_inti.py --delete-sources
       - name: Tes setelah migrasi
         run: python -m unittest discover -s tests -v
       - name: Bangun ulang indeks dari korpus inti
