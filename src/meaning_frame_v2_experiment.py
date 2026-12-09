@@ -14,6 +14,13 @@ ASPECTS = {"sudah", "sedang", "lagi", "akan", "belum"}
 NEGATIONS = {"tidak", "tak", "nggak", "enggak", "gak"}
 MODALS = {"bisa", "dapat", "ingin", "mau", "harus", "boleh", "perlu"}
 IMPERATIVE_STARTS = {"jangan", "tolong", "silakan"}
+QUESTION_WORDS = {
+    "apa", "siapa", "kapan", "dimana", "kemana", "kenapa",
+    "mengapa", "bagaimana", "berapa",
+}
+CASUAL_ONLY_STARTS = {
+    "makasih", "terima", "wah", "aduh", "hehe", "wkwk",
+}
 # Tanpa penanda, batas subjek hanya diterima untuk pronomina yang eksplisit.
 PRONOUN_SUBJECTS = {
     "aku", "saya", "gue", "gua", "kamu", "engkau", "anda",
